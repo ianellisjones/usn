@@ -1,18 +1,18 @@
 {
-  "generated": "2026-11-29T22:56:37.860655+00:00",
+  "generated": "2026-11-30T16:34:04.544788+00:00",
   "news_count": 0,
-  "dvids_count": 2,
+  "dvids_count": 17,
   "news": [],
   "dvids": [
     {
-      "id": "news:580348",
-      "title": "U.S. Forces Disable Commercial Vessel During Blockade Enforcement Against Iran",
-      "desc": "TAMPA, Fla. – U.S. Central Command (CENTCOM) disabled a commercial vessel in the Gulf of Oman, Nov. 26, after the crew attempted to run the U.S. naval blockade, despite multiple warnings, following departure from an Iranian port.",
-      "type": "news",
-      "branch": "Joint",
-      "unit_name": "U.S. Central Command Public Affairs",
-      "timestamp": "2026-11-27T16:14:21+00:00",
-      "url": "https://www.dvidshub.net/news/580348/us-forces-disable-commercial-vessel-during-blockade-enforcement-against-iran",
+      "id": "image:10123390",
+      "title": "Religious Service aboard Theodore Roosevelt",
+      "desc": "U.S Sailors assigned to Nimitz-class aircraft carrier...",
+      "type": "image",
+      "branch": "Navy",
+      "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
+      "timestamp": "2026-11-30T15:48:19+00:00",
+      "url": "https://www.dvidshub.net/image/10123390/religious-service-aboard-theodore-roosevelt",
       "thumbnail_url": "",
       "commands": [
         "CENTCOM"
@@ -20,17 +20,62 @@
       "location_display": ""
     },
     {
-      "id": "news:580341",
-      "title": "USS Delbert D. Black Concludes Port Visit to Cape Town Following Thanksgiving with U.S. Ambassador L. Brent Bozell III",
-      "desc": "CAPE TOWN, South Africa — The Arleigh Burke-class guided-missile destroyer USS Delbert D. Black (DDG 119) departed Cape Town, South Africa, Nov. 27, 2026, following a scheduled, routine port visit to conduct resupply and refueling operations.",
-      "type": "news",
+      "id": "image:10122457",
+      "title": "Award Ceremony aboard USS Gonzalez (DDG 66)",
+      "desc": "A U.S. Sailor makes an announcement during an awards...",
+      "type": "image",
       "branch": "Navy",
-      "unit_name": "U.S. Naval Forces Europe-Africa/U.S. Sixth Fleet",
-      "timestamp": "2026-11-27T15:49:28+00:00",
-      "url": "https://www.dvidshub.net/news/580341/uss-delbert-d-black-concludes-port-visit-cape-town-following-thanksgiving-with-us-ambassador-l-brent-bozell-iii",
+      "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
+      "timestamp": "2026-11-30T15:27:06+00:00",
+      "url": "https://www.dvidshub.net/image/10122457/award-ceremony-aboard-uss-gonzalez-ddg-66",
       "thumbnail_url": "",
       "commands": [
-        "EUCOM"
+        "CENTCOM"
+      ],
+      "location_display": ""
+    },
+    {
+      "id": "image:10122459",
+      "title": "Award Ceremony aboard USS Gonzalez (DDG 66)",
+      "desc": "A U.S. Sailor, right, frocks a newly appointed petty...",
+      "type": "image",
+      "branch": "Navy",
+      "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
+      "timestamp": "2026-11-30T15:25:59+00:00",
+      "url": "https://www.dvidshub.net/image/10122459/award-ceremony-aboard-uss-gonzalez-ddg-66",
+      "thumbnail_url": "",
+      "commands": [
+        "CENTCOM"
+      ],
+      "location_display": ""
+    },
+    {
+      "id": "image:10122460",
+      "title": "Award Ceremony aboard USS Gonzalez (DDG 66)",
+      "desc": "A U.S. Sailor, left, frocks a newly appointed petty...",
+      "type": "image",
+      "branch": "Navy",
+      "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
+      "timestamp": "2026-11-30T15:25:39+00:00",
+      "url": "https://www.dvidshub.net/image/10122460/award-ceremony-aboard-uss-gonzalez-ddg-66",
+      "thumbnail_url": "",
+      "commands": [
+        "CENTCOM"
+      ],
+      "location_display": ""
+    },
+    {
+      "id": "image:10122461",
+      "title": "Award Ceremony aboard USS Gonzalez (DDG 66)",
+      "desc": "A U.S. Sailor, left, frocks a newly appointed petty...",
+      "type": "image",
+      "branch": "Navy",
+      "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
+      "timestamp": "2026-11-30T15:24:42+00:00",
+      "url": "https://www.dvidshub.net/image/10122461/award-ceremony-aboard-uss-gonzalez-ddg-66",
+      "thumbnail_url": "",
+      "commands": [
+        "CENTCOM"
       ],
       "location_display": ""
     }
