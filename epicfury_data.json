@@ -1,33 +1,78 @@
 {
-  "generated": "2026-12-04T05:43:33.602677+00:00",
+  "generated": "2026-12-04T19:39:50.433444+00:00",
   "news_count": 0,
-  "dvids_count": 2,
+  "dvids_count": 16,
   "news": [],
   "dvids": [
     {
-      "id": "video:1031614",
-      "title": "Frocking Ceremony aboard Theodore Roosevelt",
-      "desc": "Nimitz-class aircraft carrier USS Theodore Roosevelt (CVN 71) conducts a frocking ceremony on the flight deck, Dec. 2, 2026. Theodore Roosevelt is deployed to the U.S. 5th Fleet area of operations to support maritime security and stability in the Middle East. (U.S. Navy video)",
-      "type": "video",
+      "id": "news:580738",
+      "title": "USS Delbert D. Black completes passing exercise with Navy of Equatorial Guinea",
+      "desc": "Arleigh Burke-class guided-missile destroyer USS Delbert D. Black (DDG 119) completed a passing exercise with the Navy of Equatorial Guinea multi-mission frigate EGNS Wele Nzas (F 073) in the Gulf of Guinea, Dec. 4.",
+      "type": "news",
       "branch": "Navy",
-      "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
-      "timestamp": "2026-12-03T11:47:03+00:00",
-      "url": "https://www.dvidshub.net/video/1031614/frocking-ceremony-aboard-theodore-roosevelt",
+      "unit_name": "U.S. Naval Forces Europe-Africa/U.S. Sixth Fleet",
+      "timestamp": "2026-12-04T18:15:09+00:00",
+      "url": "https://www.dvidshub.net/news/580738/uss-delbert-d-black-completes-passing-exercise-with-navy-equatorial-guinea",
       "thumbnail_url": "",
       "commands": [
-        "CENTCOM"
+        "EUCOM"
       ],
       "location_display": ""
     },
     {
-      "id": "news:580472",
-      "title": "Sweden officers and NCOs learn division level intelligence tips from New York Army Guard experts",
-      "desc": "LATHAM, New York –Ten Swedish intelligence soldiers spent Nov. 16 to 25 with New York Army National Guard experts learning how the United States Army conducts division-level intelligence in 2026.\n\nThe New York Army National Guard intelligence Soldiers who acted as instructors came from the 27th Infa",
-      "type": "news",
-      "branch": "Joint",
-      "unit_name": "New York National Guard",
-      "timestamp": "2026-12-01T15:29:51+00:00",
-      "url": "https://www.dvidshub.net/news/580472/sweden-officers-and-ncos-learn-division-level-intelligence-tips-new-york-army-guard-experts",
+      "id": "image:10134169",
+      "title": "USS Delbert D. Black conducts passing exercise with Navy of Equatorial Guinea",
+      "desc": "Arleigh Burke-class guided-missile destroyer USS Delbert...",
+      "type": "image",
+      "branch": "Navy",
+      "unit_name": "USS DELBERT D BLACK (DDG 119)",
+      "timestamp": "2026-12-04T18:02:46+00:00",
+      "url": "https://www.dvidshub.net/image/10134169/uss-delbert-d-black-conducts-passing-exercise-with-navy-equatorial-guinea",
+      "thumbnail_url": "",
+      "commands": [
+        "JOINT"
+      ],
+      "location_display": ""
+    },
+    {
+      "id": "image:10134163",
+      "title": "USS Delbert D. Black conducts passing exercise with Navy of Equatorial Guinea",
+      "desc": "Arleigh Burke-class guided-missile destroyer USS Delbert...",
+      "type": "image",
+      "branch": "Navy",
+      "unit_name": "USS DELBERT D BLACK (DDG 119)",
+      "timestamp": "2026-12-04T18:02:46+00:00",
+      "url": "https://www.dvidshub.net/image/10134163/uss-delbert-d-black-conducts-passing-exercise-with-navy-equatorial-guinea",
+      "thumbnail_url": "",
+      "commands": [
+        "JOINT"
+      ],
+      "location_display": ""
+    },
+    {
+      "id": "image:10134201",
+      "title": "USS Delbert D. Black conducts passing exercise with Navy of Equatorial Guinea",
+      "desc": "From left, U.S. Navy Cmdr. Rod Hanks, commanding officer...",
+      "type": "image",
+      "branch": "Navy",
+      "unit_name": "USS DELBERT D BLACK (DDG 119)",
+      "timestamp": "2026-12-04T18:02:45+00:00",
+      "url": "https://www.dvidshub.net/image/10134201/uss-delbert-d-black-conducts-passing-exercise-with-navy-equatorial-guinea",
+      "thumbnail_url": "",
+      "commands": [
+        "JOINT"
+      ],
+      "location_display": ""
+    },
+    {
+      "id": "image:10134197",
+      "title": "USS Delbert D. Black conducts passing exercise with Navy of Equatorial Guinea",
+      "desc": "Arleigh Burke-class guided-missile destroyer USS Delbert...",
+      "type": "image",
+      "branch": "Navy",
+      "unit_name": "USS DELBERT D BLACK (DDG 119)",
+      "timestamp": "2026-12-04T18:02:45+00:00",
+      "url": "https://www.dvidshub.net/image/10134197/uss-delbert-d-black-conducts-passing-exercise-with-navy-equatorial-guinea",
       "thumbnail_url": "",
       "commands": [
         "JOINT"
