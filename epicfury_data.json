@@ -1,9 +1,39 @@
 {
-  "generated": "2026-12-06T19:08:16.212748+00:00",
+  "generated": "2026-12-06T23:00:08.001508+00:00",
   "news_count": 0,
-  "dvids_count": 6,
+  "dvids_count": 7,
   "news": [],
   "dvids": [
+    {
+      "id": "video:1031919",
+      "title": "U.S. Disables Commercial Tanker Attempting to Violate Blockade Against Iran",
+      "desc": "U.S. Central Command (CENTCOM) disabled a commercial tanker in the Gulf of Oman, Dec. 6, after the ship’s crew repeatedly disregarded directions from U.S. forces while trying to violate the naval blockade against Iran. A U.S. military aircraft disabled Angola-flagged M/T Fogas with precision munitio",
+      "type": "video",
+      "branch": "Joint",
+      "unit_name": "U.S. Central Command Public Affairs",
+      "timestamp": "2026-12-06T19:50:39+00:00",
+      "url": "https://www.dvidshub.net/video/1031919/us-disables-commercial-tanker-attempting-violate-blockade-against-iran",
+      "thumbnail_url": "",
+      "commands": [
+        "CENTCOM"
+      ],
+      "location_display": ""
+    },
+    {
+      "id": "news:580826",
+      "title": "U.S. Disables Commercial Tanker Attempting to Violate Blockade Against Iran",
+      "desc": "TAMPA, Fla. — U.S. Central Command (CENTCOM) disabled a commercial tanker in the Gulf of Oman, Dec. 6, after the ship’s crew repeatedly disregarded directions from U.S. forces while trying to violate the naval blockade against Iran.",
+      "type": "news",
+      "branch": "Joint",
+      "unit_name": "U.S. Central Command Public Affairs",
+      "timestamp": "2026-12-06T19:50:21+00:00",
+      "url": "https://www.dvidshub.net/news/580826/us-disables-commercial-tanker-attempting-violate-blockade-against-iran",
+      "thumbnail_url": "",
+      "commands": [
+        "CENTCOM"
+      ],
+      "location_display": ""
+    },
     {
       "id": "image:10136922",
       "title": "USS Delbert D. Black Arrives in Lagos, Nigeria",
@@ -46,36 +76,6 @@
       "thumbnail_url": "",
       "commands": [
         "JOINT"
-      ],
-      "location_display": ""
-    },
-    {
-      "id": "image:10136917",
-      "title": "USS Delbert D. Black Arrives in Lagos, Nigeria",
-      "desc": "U.S. Navy Sailors conducts an anchoring evolution aboard...",
-      "type": "image",
-      "branch": "Navy",
-      "unit_name": "USS DELBERT D BLACK (DDG 119)",
-      "timestamp": "2026-12-06T14:33:58+00:00",
-      "url": "https://www.dvidshub.net/image/10136917/uss-delbert-d-black-arrives-lagos-nigeria",
-      "thumbnail_url": "",
-      "commands": [
-        "JOINT"
-      ],
-      "location_display": ""
-    },
-    {
-      "id": "news:580738",
-      "title": "USS Delbert D. Black completes passing exercise with Navy of Equatorial Guinea",
-      "desc": "Arleigh Burke-class guided-missile destroyer USS Delbert D. Black (DDG 119) completed a passing exercise with the Navy of Equatorial Guinea multi-mission frigate EGNS Wele Nzas (F 073) in the Gulf of Guinea, Dec. 4.",
-      "type": "news",
-      "branch": "Navy",
-      "unit_name": "U.S. Naval Forces Europe-Africa/U.S. Sixth Fleet",
-      "timestamp": "2026-12-04T18:15:09+00:00",
-      "url": "https://www.dvidshub.net/news/580738/uss-delbert-d-black-completes-passing-exercise-with-navy-equatorial-guinea",
-      "thumbnail_url": "",
-      "commands": [
-        "EUCOM"
       ],
       "location_display": ""
     }
