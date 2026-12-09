@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-09T02:12:18.602788+00:00",
+  "generated": "2026-12-09T18:41:20.435236+00:00",
   "news_count": 0,
-  "dvids_count": 3,
+  "dvids_count": 11,
   "news": [],
   "dvids": [
     {
-      "id": "video:1032005",
-      "title": "USS Mason Go Navy Shout Out",
-      "desc": "USS Mason social media post about supporting the U.S. Naval Academy's football game.",
-      "type": "video",
+      "id": "image:10145637",
+      "title": "USS Carl M. Levin Conducts Routine Flight Operations",
+      "desc": "U.S. Sailors direct an MH-60R Seahawk, assigned to...",
+      "type": "image",
       "branch": "Navy",
       "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
-      "timestamp": "2026-12-07T20:13:48+00:00",
-      "url": "https://www.dvidshub.net/video/1032005/uss-mason-go-navy-shout-out",
+      "timestamp": "2026-12-09T18:35:39+00:00",
+      "url": "https://www.dvidshub.net/image/10145637/uss-carl-m-levin-conducts-routine-flight-operations",
       "thumbnail_url": "",
       "commands": [
         "CENTCOM"
@@ -20,14 +20,14 @@
       "location_display": ""
     },
     {
-      "id": "video:1031919",
-      "title": "U.S. Disables Commercial Tanker Attempting to Violate Blockade Against Iran",
-      "desc": "U.S. Central Command (CENTCOM) disabled a commercial tanker in the Gulf of Oman, Dec. 6, after the ship’s crew repeatedly disregarded directions from U.S. forces while trying to violate the naval blockade against Iran. A U.S. military aircraft disabled Angola-flagged M/T Fogas with precision munitio",
-      "type": "video",
-      "branch": "Joint",
-      "unit_name": "U.S. Central Command Public Affairs",
-      "timestamp": "2026-12-06T19:50:39+00:00",
-      "url": "https://www.dvidshub.net/video/1031919/us-disables-commercial-tanker-attempting-violate-blockade-against-iran",
+      "id": "image:10145643",
+      "title": "USS Carl M. Levin Conducts Routine Flight Operations",
+      "desc": "U.S. Sailors apply chocks and chains to an MH-60R...",
+      "type": "image",
+      "branch": "Navy",
+      "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
+      "timestamp": "2026-12-09T18:35:28+00:00",
+      "url": "https://www.dvidshub.net/image/10145643/uss-carl-m-levin-conducts-routine-flight-operations",
       "thumbnail_url": "",
       "commands": [
         "CENTCOM"
@@ -35,14 +35,44 @@
       "location_display": ""
     },
     {
-      "id": "news:580826",
-      "title": "U.S. Disables Commercial Tanker Attempting to Violate Blockade Against Iran",
-      "desc": "TAMPA, Fla. — U.S. Central Command (CENTCOM) disabled a commercial tanker in the Gulf of Oman, Dec. 6, after the ship’s crew repeatedly disregarded directions from U.S. forces while trying to violate the naval blockade against Iran.",
-      "type": "news",
-      "branch": "Joint",
-      "unit_name": "U.S. Central Command Public Affairs",
-      "timestamp": "2026-12-06T19:50:21+00:00",
-      "url": "https://www.dvidshub.net/news/580826/us-disables-commercial-tanker-attempting-violate-blockade-against-iran",
+      "id": "image:10145639",
+      "title": "USS Carl M. Levin Conducts Routine Flight Operations",
+      "desc": "A U.S. Sailor assists another Sailor during flight...",
+      "type": "image",
+      "branch": "Navy",
+      "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
+      "timestamp": "2026-12-09T18:35:19+00:00",
+      "url": "https://www.dvidshub.net/image/10145639/uss-carl-m-levin-conducts-routine-flight-operations",
+      "thumbnail_url": "",
+      "commands": [
+        "CENTCOM"
+      ],
+      "location_display": ""
+    },
+    {
+      "id": "image:10145642",
+      "title": "USS Carl M. Levin Conducts Routine Flight Operations",
+      "desc": "U.S. Sailors direct an MH-60R Seahawk, assigned to...",
+      "type": "image",
+      "branch": "Navy",
+      "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
+      "timestamp": "2026-12-09T18:35:11+00:00",
+      "url": "https://www.dvidshub.net/image/10145642/uss-carl-m-levin-conducts-routine-flight-operations",
+      "thumbnail_url": "",
+      "commands": [
+        "CENTCOM"
+      ],
+      "location_display": ""
+    },
+    {
+      "id": "image:10145652",
+      "title": "USS Carl M. Levin Conducts Helicopter In-flight Refueling Exercise",
+      "desc": "U.S. Sailors observe an MH-60R Seahawk, assigned to...",
+      "type": "image",
+      "branch": "Navy",
+      "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
+      "timestamp": "2026-12-09T18:34:33+00:00",
+      "url": "https://www.dvidshub.net/image/10145652/uss-carl-m-levin-conducts-helicopter-flight-refueling-exercise",
       "thumbnail_url": "",
       "commands": [
         "CENTCOM"
