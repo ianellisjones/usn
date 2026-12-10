@@ -1,9 +1,39 @@
 {
-  "generated": "2026-12-10T06:29:07.933992+00:00",
+  "generated": "2026-12-10T20:34:49.258135+00:00",
   "news_count": 0,
-  "dvids_count": 3,
+  "dvids_count": 5,
   "news": [],
   "dvids": [
+    {
+      "id": "news:581200",
+      "title": "Task Force 53 Welcomes New Commander During Change of Command Ceremony",
+      "desc": "TAMPA, Fla. — U.S. Naval Forces Central Command’s Task Force (TF) 53 marked the formal transfer of authority and responsibility for operational logistics support across the U.S. 5th Fleet area of operations during a change of command ceremony, Dec. 10.",
+      "type": "news",
+      "branch": "Navy",
+      "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
+      "timestamp": "2026-12-10T20:29:29+00:00",
+      "url": "https://www.dvidshub.net/news/581200/task-force-53-welcomes-new-commander-during-change-command-ceremony",
+      "thumbnail_url": "",
+      "commands": [
+        "CENTCOM"
+      ],
+      "location_display": ""
+    },
+    {
+      "id": "video:1032617",
+      "title": "Update from CENTCOM Commander",
+      "desc": "Adm. Brad Cooper, CENTCOM commander, provides an update, Dec. 10, 2026. (U.S. Central Command video)",
+      "type": "video",
+      "branch": "Joint",
+      "unit_name": "U.S. Central Command Public Affairs",
+      "timestamp": "2026-12-10T12:39:21+00:00",
+      "url": "https://www.dvidshub.net/video/1032617/update-centcom-commander",
+      "thumbnail_url": "",
+      "commands": [
+        "CENTCOM"
+      ],
+      "location_display": ""
+    },
     {
       "id": "image:10147339",
       "title": "Daily Routine Flight Operations Aboard USS George H.W. Bush (CVN 77)",
