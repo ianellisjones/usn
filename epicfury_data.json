@@ -1,9 +1,39 @@
 {
-  "generated": "2026-12-11T04:17:05.704478+00:00",
+  "generated": "2026-12-11T08:16:17.013838+00:00",
   "news_count": 0,
-  "dvids_count": 5,
+  "dvids_count": 6,
   "news": [],
   "dvids": [
+    {
+      "id": "video:1032822",
+      "title": "USS Milius returns to Yokosuka concluding 305-day deployment supporting OEF",
+      "desc": "U.S. Navy Arleigh Burke-class guided-missile destroyer USS Milius (DDG 69) returns to Commander, Fleet Activities Yokosuka, Japan, following a 10-month deployment in support of Operation Epic Fury, Dec. 11, 2026.  From February to December 2026, Milius provided critical support in both the U.S. 5th ",
+      "type": "video",
+      "branch": "Navy",
+      "unit_name": "Commander, Destroyer Squadron 15",
+      "timestamp": "2026-12-11T06:55:17+00:00",
+      "url": "https://www.dvidshub.net/video/1032822/uss-milius-returns-yokosuka-concluding-305-day-deployment-supporting-oef",
+      "thumbnail_url": "",
+      "commands": [
+        "JOINT"
+      ],
+      "location_display": ""
+    },
+    {
+      "id": "news:581249",
+      "title": "USS Milius returns to Yokosuka concluding 305-Day operational deployment supporting Operation Epic Fury",
+      "desc": "Arleigh Burke-class guided-missile destroyer USS Milius (DDG 69) returned to Commander, Fleet Activities Yokosuka, Japan, Dec. 11, 2026, following a 10-month patrol in support of multiple Carrier Strike Groups (CSG), including CSG 3 and CSG 5, to the U.S. 5th Fleet and U.S. 7th Fleet areas of operat",
+      "type": "news",
+      "branch": "Navy",
+      "unit_name": "Commander, Destroyer Squadron 15",
+      "timestamp": "2026-12-11T06:23:27+00:00",
+      "url": "https://www.dvidshub.net/news/581249/uss-milius-returns-yokosuka-concluding-305-day-operational-deployment-supporting-operation-epic-fury",
+      "thumbnail_url": "",
+      "commands": [
+        "CENTCOM"
+      ],
+      "location_display": ""
+    },
     {
       "id": "news:581200",
       "title": "Task Force 53 Welcomes New Commander During Change of Command Ceremony",
@@ -35,21 +65,6 @@
       "location_display": ""
     },
     {
-      "id": "image:10147339",
-      "title": "Daily Routine Flight Operations Aboard USS George H.W. Bush (CVN 77)",
-      "desc": "U.S. Sailors board an MH-60S Seahawk, attached to...",
-      "type": "image",
-      "branch": "Navy",
-      "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
-      "timestamp": "2026-12-10T01:18:56+00:00",
-      "url": "https://www.dvidshub.net/image/10147339/daily-routine-flight-operations-aboard-uss-george-hw-bush-cvn-77",
-      "thumbnail_url": "",
-      "commands": [
-        "CENTCOM"
-      ],
-      "location_display": ""
-    },
-    {
       "id": "news:581025",
       "title": "CENTCOM Hosts 2nd Industry Forum to Promote Maritime Cooperation in Middle East",
       "desc": "LONDON — U.S. Central Command (CENTCOM) kicked off a two-day maritime industry forum, Dec. 9, to facilitate continued dialogue on strengthening maritime cooperation in the Middle East.",
@@ -61,21 +76,6 @@
       "thumbnail_url": "",
       "commands": [
         "CENTCOM"
-      ],
-      "location_display": ""
-    },
-    {
-      "id": "news:580848",
-      "title": "USS Delbert D. Black strengthens maritime partnership during Lagos refueling stop",
-      "desc": "Arleigh Burke-class guided-missile destroyer USS Delbert D. Black (DDG 119) completed a maritime engagement with the Nigerian Navy during a brief stop for fuel near Lagos, Nigeria, Dec. 5, 2026.",
-      "type": "news",
-      "branch": "Navy",
-      "unit_name": "U.S. Naval Forces Europe-Africa/U.S. Sixth Fleet",
-      "timestamp": "2026-12-09T07:38:18+00:00",
-      "url": "https://www.dvidshub.net/news/580848/uss-delbert-d-black-strengthens-maritime-partnership-during-lagos-refueling-stop",
-      "thumbnail_url": "",
-      "commands": [
-        "EUCOM"
       ],
       "location_display": ""
     }
