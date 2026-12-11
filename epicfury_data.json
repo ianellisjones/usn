@@ -1,18 +1,33 @@
 {
-  "generated": "2026-12-11T08:16:17.013838+00:00",
+  "generated": "2026-12-11T21:42:43.738116+00:00",
   "news_count": 0,
-  "dvids_count": 6,
+  "dvids_count": 17,
   "news": [],
   "dvids": [
     {
-      "id": "video:1032822",
+      "id": "news:581289",
+      "title": "US Aegis Ashore Missile Defense System Romania holds change of command",
+      "desc": "Cmdr. Sean Harney relieved Cmdr. Carleigh Gregory as commanding officer of U.S. Aegis Ashore Missile Defense System Romania Dec. 9 during a change of command ceremony held at Naval Support Facility Deveselu, Romania.",
+      "type": "news",
+      "branch": "Navy",
+      "unit_name": "U.S. Naval Forces Europe-Africa/U.S. Sixth Fleet",
+      "timestamp": "2026-12-11T17:27:54+00:00",
+      "url": "https://www.dvidshub.net/news/581289/us-aegis-ashore-missile-defense-system-romania-holds-change-command",
+      "thumbnail_url": "",
+      "commands": [
+        "EUCOM"
+      ],
+      "location_display": ""
+    },
+    {
+      "id": "video:1032852",
       "title": "USS Milius returns to Yokosuka concluding 305-day deployment supporting OEF",
       "desc": "U.S. Navy Arleigh Burke-class guided-missile destroyer USS Milius (DDG 69) returns to Commander, Fleet Activities Yokosuka, Japan, following a 10-month deployment in support of Operation Epic Fury, Dec. 11, 2026.  From February to December 2026, Milius provided critical support in both the U.S. 5th ",
       "type": "video",
       "branch": "Navy",
       "unit_name": "Commander, Destroyer Squadron 15",
-      "timestamp": "2026-12-11T06:55:17+00:00",
-      "url": "https://www.dvidshub.net/video/1032822/uss-milius-returns-yokosuka-concluding-305-day-deployment-supporting-oef",
+      "timestamp": "2026-12-11T15:23:04+00:00",
+      "url": "https://www.dvidshub.net/video/1032852/uss-milius-returns-yokosuka-concluding-305-day-deployment-supporting-oef",
       "thumbnail_url": "",
       "commands": [
         "JOINT"
@@ -20,29 +35,14 @@
       "location_display": ""
     },
     {
-      "id": "news:581249",
-      "title": "USS Milius returns to Yokosuka concluding 305-Day operational deployment supporting Operation Epic Fury",
-      "desc": "Arleigh Burke-class guided-missile destroyer USS Milius (DDG 69) returned to Commander, Fleet Activities Yokosuka, Japan, Dec. 11, 2026, following a 10-month patrol in support of multiple Carrier Strike Groups (CSG), including CSG 3 and CSG 5, to the U.S. 5th Fleet and U.S. 7th Fleet areas of operat",
-      "type": "news",
-      "branch": "Navy",
-      "unit_name": "Commander, Destroyer Squadron 15",
-      "timestamp": "2026-12-11T06:23:27+00:00",
-      "url": "https://www.dvidshub.net/news/581249/uss-milius-returns-yokosuka-concluding-305-day-operational-deployment-supporting-operation-epic-fury",
-      "thumbnail_url": "",
-      "commands": [
-        "CENTCOM"
-      ],
-      "location_display": ""
-    },
-    {
-      "id": "news:581200",
-      "title": "Task Force 53 Welcomes New Commander During Change of Command Ceremony",
-      "desc": "TAMPA, Fla. — U.S. Naval Forces Central Command’s Task Force (TF) 53 marked the formal transfer of authority and responsibility for operational logistics support across the U.S. 5th Fleet area of operations during a change of command ceremony, Dec. 10.",
-      "type": "news",
+      "id": "video:1032675",
+      "title": "USS Makin Island Army Vs. Navy Shout Out",
+      "desc": "Sailors aboard USS Makin Island shout out the Navy Midshipman team for the Army V.s Navy football game.",
+      "type": "video",
       "branch": "Navy",
       "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
-      "timestamp": "2026-12-10T20:29:29+00:00",
-      "url": "https://www.dvidshub.net/news/581200/task-force-53-welcomes-new-commander-during-change-command-ceremony",
+      "timestamp": "2026-12-11T12:02:33+00:00",
+      "url": "https://www.dvidshub.net/video/1032675/uss-makin-island-army-vs-navy-shout-out",
       "thumbnail_url": "",
       "commands": [
         "CENTCOM"
@@ -50,14 +50,14 @@
       "location_display": ""
     },
     {
-      "id": "video:1032617",
-      "title": "Update from CENTCOM Commander",
-      "desc": "Adm. Brad Cooper, CENTCOM commander, provides an update, Dec. 10, 2026. (U.S. Central Command video)",
+      "id": "video:1032679",
+      "title": "Go Navy Beat Army CVN 77 Sailor shoutouts",
+      "desc": "Go Navy Beat Army social media video featuring U.S. Sailors aboard Nimitz-class aircraft carrier USS George H.W. Bush (CVN 77) Oct. 23, 2026. George H.W. Bush is deployed to the U.S. 5th Fleet area of operations to support maritime security and stability in the Middle East. (U.S. Navy Video)",
       "type": "video",
-      "branch": "Joint",
-      "unit_name": "U.S. Central Command Public Affairs",
-      "timestamp": "2026-12-10T12:39:21+00:00",
-      "url": "https://www.dvidshub.net/video/1032617/update-centcom-commander",
+      "branch": "Navy",
+      "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
+      "timestamp": "2026-12-11T12:00:46+00:00",
+      "url": "https://www.dvidshub.net/video/1032679/go-navy-beat-army-cvn-77-sailor-shoutouts",
       "thumbnail_url": "",
       "commands": [
         "CENTCOM"
@@ -65,14 +65,14 @@
       "location_display": ""
     },
     {
-      "id": "news:581025",
-      "title": "CENTCOM Hosts 2nd Industry Forum to Promote Maritime Cooperation in Middle East",
-      "desc": "LONDON — U.S. Central Command (CENTCOM) kicked off a two-day maritime industry forum, Dec. 9, to facilitate continued dialogue on strengthening maritime cooperation in the Middle East.",
-      "type": "news",
-      "branch": "Joint",
-      "unit_name": "U.S. Central Command Public Affairs",
-      "timestamp": "2026-12-09T11:01:24+00:00",
-      "url": "https://www.dvidshub.net/news/581025/centcom-hosts-2nd-industry-forum-promote-maritime-cooperation-middle-east",
+      "id": "video:1032702",
+      "title": "U.S. Sailors maintain torpedo warning system aboard USS George H.W. Bush",
+      "desc": "U.S. Sailors conduct maintenance on torpedo warning system aboard Nimitz-class aircraft carrier USS George H.W. Bush (CVN 77) Nov. 25, 2026. George H.W. Bush is deployed to the U.S. 5th Fleet area of operations to support maritime security and stability in the Middle East. (U.S. Navy Video)",
+      "type": "video",
+      "branch": "Navy",
+      "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
+      "timestamp": "2026-12-11T11:59:04+00:00",
+      "url": "https://www.dvidshub.net/video/1032702/us-sailors-maintain-torpedo-warning-system-aboard-uss-george-hw-bush",
       "thumbnail_url": "",
       "commands": [
         "CENTCOM"
