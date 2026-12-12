@@ -1,9 +1,24 @@
 {
-  "generated": "2026-12-11T21:42:43.738116+00:00",
+  "generated": "2026-12-12T04:03:07.974232+00:00",
   "news_count": 0,
-  "dvids_count": 17,
+  "dvids_count": 16,
   "news": [],
   "dvids": [
+    {
+      "id": "news:581260",
+      "title": "George Washington Carrier Strike Group returns to Yokosuka after U.S. 7th, 5th Fleet operations",
+      "desc": "The U.S. Navy’s only forward-deployed aircraft carrier Nimitz-class aircraft carrier USS George Washington (CVN 73), returned to Yokosuka, Japan following a seven-month deployment to the U.S. 7th and 5th fleet areas of operations, Dec. 12, 2026.",
+      "type": "news",
+      "branch": "Navy",
+      "unit_name": "USS GEORGE WASHINGTON (CVN 73)",
+      "timestamp": "2026-12-12T00:31:04+00:00",
+      "url": "https://www.dvidshub.net/news/581260/george-washington-carrier-strike-group-returns-yokosuka-after-us-7th-5th-fleet-operations",
+      "thumbnail_url": "",
+      "commands": [
+        "CENTCOM"
+      ],
+      "location_display": ""
+    },
     {
       "id": "news:581289",
       "title": "US Aegis Ashore Missile Defense System Romania holds change of command",
@@ -58,21 +73,6 @@
       "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
       "timestamp": "2026-12-11T12:00:46+00:00",
       "url": "https://www.dvidshub.net/video/1032679/go-navy-beat-army-cvn-77-sailor-shoutouts",
-      "thumbnail_url": "",
-      "commands": [
-        "CENTCOM"
-      ],
-      "location_display": ""
-    },
-    {
-      "id": "video:1032702",
-      "title": "U.S. Sailors maintain torpedo warning system aboard USS George H.W. Bush",
-      "desc": "U.S. Sailors conduct maintenance on torpedo warning system aboard Nimitz-class aircraft carrier USS George H.W. Bush (CVN 77) Nov. 25, 2026. George H.W. Bush is deployed to the U.S. 5th Fleet area of operations to support maritime security and stability in the Middle East. (U.S. Navy Video)",
-      "type": "video",
-      "branch": "Navy",
-      "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
-      "timestamp": "2026-12-11T11:59:04+00:00",
-      "url": "https://www.dvidshub.net/video/1032702/us-sailors-maintain-torpedo-warning-system-aboard-uss-george-hw-bush",
       "thumbnail_url": "",
       "commands": [
         "CENTCOM"
