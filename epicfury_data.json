@@ -1,9 +1,24 @@
 {
-  "generated": "2026-12-12T20:24:37.812782+00:00",
+  "generated": "2026-12-13T02:40:09.526317+00:00",
   "news_count": 0,
   "dvids_count": 40,
   "news": [],
   "dvids": [
+    {
+      "id": "news:581356",
+      "title": "USS Abraham Lincoln arrives in Bremerton for DPIA",
+      "desc": "Nimitz-class aircraft carrier USS Abraham Lincoln (CVN 72) arrived at Naval Base Kitsap in Bremerton, Washington, Dec. 12, 2026, conducting a scheduled change of home port in order to conduct a long-planned Docking Planned Incremental Availability (DPIA) at Puget Sound Naval Shipyard & Intermediate ",
+      "type": "news",
+      "branch": "Navy",
+      "unit_name": "Commander, Naval Air Forces",
+      "timestamp": "2026-12-12T23:38:35+00:00",
+      "url": "https://www.dvidshub.net/news/581356/uss-abraham-lincoln-arrives-bremerton-dpia",
+      "thumbnail_url": "",
+      "commands": [
+        "JOINT"
+      ],
+      "location_display": ""
+    },
     {
       "id": "video:1032980",
       "title": "USS John Finn returns to Yokosuka following 337-day deployment supporting OEF",
@@ -58,21 +73,6 @@
       "unit_name": "Commander, Fleet Activities Yokosuka",
       "timestamp": "2026-12-12T06:30:31+00:00",
       "url": "https://www.dvidshub.net/image/10153932/uss-john-finn-returns-yokosuka",
-      "thumbnail_url": "",
-      "commands": [
-        "JOINT"
-      ],
-      "location_display": ""
-    },
-    {
-      "id": "image:10153931",
-      "title": "USS John Finn Returns to Yokosuka",
-      "desc": "The Arleigh Burke-class guided-missile destroyer USS...",
-      "type": "image",
-      "branch": "Navy",
-      "unit_name": "Commander, Fleet Activities Yokosuka",
-      "timestamp": "2026-12-12T06:30:31+00:00",
-      "url": "https://www.dvidshub.net/image/10153931/uss-john-finn-returns-yokosuka",
       "thumbnail_url": "",
       "commands": [
         "JOINT"
