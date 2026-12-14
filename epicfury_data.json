@@ -1,63 +1,18 @@
 {
-  "generated": "2026-12-14T06:51:51.551836+00:00",
+  "generated": "2026-12-14T21:58:21.917270+00:00",
   "news_count": 0,
-  "dvids_count": 38,
+  "dvids_count": 40,
   "news": [],
   "dvids": [
     {
-      "id": "news:581356",
-      "title": "USS Abraham Lincoln arrives in Bremerton for DPIA",
-      "desc": "Nimitz-class aircraft carrier USS Abraham Lincoln (CVN 72) arrived at Naval Base Kitsap in Bremerton, Washington, Dec. 12, 2026, conducting a scheduled change of home port in order to conduct a long-planned Docking Planned Incremental Availability (DPIA) at Puget Sound Naval Shipyard & Intermediate ",
-      "type": "news",
-      "branch": "Navy",
-      "unit_name": "Commander, Naval Air Forces",
-      "timestamp": "2026-12-12T23:38:35+00:00",
-      "url": "https://www.dvidshub.net/news/581356/uss-abraham-lincoln-arrives-bremerton-dpia",
-      "thumbnail_url": "",
-      "commands": [
-        "JOINT"
-      ],
-      "location_display": ""
-    },
-    {
-      "id": "video:1032980",
-      "title": "USS John Finn returns to Yokosuka following 337-day deployment supporting OEF",
-      "desc": "U.S. Navy Arleigh Burke-class guided-missile destroyer USS John Finn (DDG 113) returns to Commander, Fleet Activities Yokosuka, Japan, following an 11-month deployment in support of Operation Epic Fury, Dec. 12, 2026. From January to December 2026, John Finn provided critical support in both the U.S",
-      "type": "video",
-      "branch": "Navy",
-      "unit_name": "Commander, Destroyer Squadron 15",
-      "timestamp": "2026-12-12T10:51:03+00:00",
-      "url": "https://www.dvidshub.net/video/1032980/uss-john-finn-returns-yokosuka-following-337-day-deployment-supporting-oef",
-      "thumbnail_url": "",
-      "commands": [
-        "JOINT"
-      ],
-      "location_display": ""
-    },
-    {
-      "id": "video:1032979",
-      "title": "USS John Finn returns to Yokosuka following 337-day deployment supporting OEF",
-      "desc": "U.S. Navy Arleigh Burke-class guided-missile destroyer USS John Finn (DDG 113) returns to Commander, Fleet Activities Yokosuka, Japan, following an 11-month deployment in support of Operation Epic Fury, Dec. 12, 2026. From January to December 2026, John Finn provided critical support in both the U.S",
-      "type": "video",
-      "branch": "Navy",
-      "unit_name": "Commander, Destroyer Squadron 15",
-      "timestamp": "2026-12-12T08:42:04+00:00",
-      "url": "https://www.dvidshub.net/video/1032979/uss-john-finn-returns-yokosuka-following-337-day-deployment-supporting-oef",
-      "thumbnail_url": "",
-      "commands": [
-        "JOINT"
-      ],
-      "location_display": ""
-    },
-    {
-      "id": "news:581349",
-      "title": "USS John Finn (DDG 113) returns to Yokosuka following 11-month combat deployment supporting Operation Epic Fury",
-      "desc": "U.S. Navy Arleigh Burke-class guided missile destroyer USS John Finn (DDG 113), with embarked Helicopter Maritime Strike Squadron (HSM) 51, Detachment 5, returned to its forward-deployed homeport at Commander, Fleet Activities (CFAY) Yokosuka, Japan, Dec. 12, concluding a 337-day deployment across t",
-      "type": "news",
-      "branch": "Navy",
-      "unit_name": "Commander, Destroyer Squadron 15",
-      "timestamp": "2026-12-12T07:23:18+00:00",
-      "url": "https://www.dvidshub.net/news/581349/uss-john-finn-ddg-113-returns-yokosuka-following-11-month-combat-deployment-supporting-operation-epic-fury",
+      "id": "image:10157020",
+      "title": "65th Field Artillery Brigade deploys to CENTCOM in support of Operation Spartan Shield",
+      "desc": "Soldiers from the 65th Field Artillery Brigade bid...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Utah National Guard Public Affairs",
+      "timestamp": "2026-12-14T16:34:47+00:00",
+      "url": "https://www.dvidshub.net/image/10157020/65th-field-artillery-brigade-deploys-centcom-support-operation-spartan-shield",
       "thumbnail_url": "",
       "commands": [
         "CENTCOM"
@@ -65,17 +20,62 @@
       "location_display": ""
     },
     {
-      "id": "image:10153932",
-      "title": "USS John Finn Returns to Yokosuka",
-      "desc": "A Sailor asssigned to the Arleigh Burke-class...",
+      "id": "image:10157019",
+      "title": "65th Field Artillery Brigade deploys to CENTCOM in support of Operation Spartan Shield",
+      "desc": "Deidre Henderson, lieutenant governor of Utah, addresses...",
       "type": "image",
-      "branch": "Navy",
-      "unit_name": "Commander, Fleet Activities Yokosuka",
-      "timestamp": "2026-12-12T06:30:31+00:00",
-      "url": "https://www.dvidshub.net/image/10153932/uss-john-finn-returns-yokosuka",
+      "branch": "Joint",
+      "unit_name": "Utah National Guard Public Affairs",
+      "timestamp": "2026-12-14T16:34:47+00:00",
+      "url": "https://www.dvidshub.net/image/10157019/65th-field-artillery-brigade-deploys-centcom-support-operation-spartan-shield",
       "thumbnail_url": "",
       "commands": [
-        "JOINT"
+        "CENTCOM"
+      ],
+      "location_display": ""
+    },
+    {
+      "id": "image:10157018",
+      "title": "65th Field Artillery Brigade deploys to CENTCOM in support of Operation Spartan Shield",
+      "desc": "U.S. Army Brig. Gen. Michael Kjar, adjutant general of...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Utah National Guard Public Affairs",
+      "timestamp": "2026-12-14T16:34:46+00:00",
+      "url": "https://www.dvidshub.net/image/10157018/65th-field-artillery-brigade-deploys-centcom-support-operation-spartan-shield",
+      "thumbnail_url": "",
+      "commands": [
+        "CENTCOM"
+      ],
+      "location_display": ""
+    },
+    {
+      "id": "image:10157017",
+      "title": "65th Field Artillery Brigade deploys to CENTCOM in support of Operation Spartan Shield",
+      "desc": "Utah Army National Guard Lt. Col. Jeremy Williams,...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Utah National Guard Public Affairs",
+      "timestamp": "2026-12-14T16:34:46+00:00",
+      "url": "https://www.dvidshub.net/image/10157017/65th-field-artillery-brigade-deploys-centcom-support-operation-spartan-shield",
+      "thumbnail_url": "",
+      "commands": [
+        "CENTCOM"
+      ],
+      "location_display": ""
+    },
+    {
+      "id": "image:10157016",
+      "title": "65th Field Artillery Brigade deploys to CENTCOM in support of Operation Spartan Shield",
+      "desc": "Utah Army National Guard Maj. Chase Stilson, assistant...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Utah National Guard Public Affairs",
+      "timestamp": "2026-12-14T16:34:45+00:00",
+      "url": "https://www.dvidshub.net/image/10157016/65th-field-artillery-brigade-deploys-centcom-support-operation-spartan-shield",
+      "thumbnail_url": "",
+      "commands": [
+        "CENTCOM"
       ],
       "location_display": ""
     }
