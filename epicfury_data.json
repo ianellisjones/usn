@@ -1,78 +1,33 @@
 {
-  "generated": "2026-12-15T13:05:24.852587+00:00",
+  "generated": "2026-12-16T00:55:38.673747+00:00",
   "news_count": 0,
-  "dvids_count": 28,
+  "dvids_count": 2,
   "news": [],
   "dvids": [
     {
-      "id": "image:10158810",
-      "title": "USS John Paul Jones Conducts Flight Operations",
-      "desc": "A U.S. Sailor observes flight deck operations from the...",
-      "type": "image",
-      "branch": "Navy",
-      "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
-      "timestamp": "2026-12-15T11:45:16+00:00",
-      "url": "https://www.dvidshub.net/image/10158810/uss-john-paul-jones-conducts-flight-operations",
+      "id": "video:1033207",
+      "title": "Changes to Medicare Eligibility Spot",
+      "desc": "U.S. Public Law 119-21 has changed eligibility requirements for Medicare that may affect some foreign spouses. The 86th Airlift Wing Retiree Activities Office (RAO) is available to help answer questions the Kaiserslautern Military Community may have as well as members throughout EUCOM that do not ha",
+      "type": "video",
+      "branch": "Joint",
+      "unit_name": "AFN Kaiserslautern",
+      "timestamp": "2026-12-15T10:32:35+00:00",
+      "url": "https://www.dvidshub.net/video/1033207/changes-medicare-eligibility-spot",
       "thumbnail_url": "",
       "commands": [
-        "CENTCOM"
+        "EUCOM"
       ],
       "location_display": ""
     },
     {
-      "id": "image:10158811",
-      "title": "USS John Paul Jones Conducts Flight Operations",
-      "desc": "U.S. Sailors stand by with chocks and chains on the...",
-      "type": "image",
-      "branch": "Navy",
-      "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
-      "timestamp": "2026-12-15T11:45:09+00:00",
-      "url": "https://www.dvidshub.net/image/10158811/uss-john-paul-jones-conducts-flight-operations",
-      "thumbnail_url": "",
-      "commands": [
-        "CENTCOM"
-      ],
-      "location_display": ""
-    },
-    {
-      "id": "image:10158812",
-      "title": "USS John Paul Jones Conducts Flight Operations",
-      "desc": "A U.S. Sailor carries chocks to secure an MH-60R...",
-      "type": "image",
-      "branch": "Navy",
-      "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
-      "timestamp": "2026-12-15T11:44:59+00:00",
-      "url": "https://www.dvidshub.net/image/10158812/uss-john-paul-jones-conducts-flight-operations",
-      "thumbnail_url": "",
-      "commands": [
-        "CENTCOM"
-      ],
-      "location_display": ""
-    },
-    {
-      "id": "image:10158813",
-      "title": "USS John Paul Jones Conducts Flight Operations",
-      "desc": "A U.S. Sailor trades a command patch with a pilot of an...",
-      "type": "image",
-      "branch": "Navy",
-      "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
-      "timestamp": "2026-12-15T11:44:53+00:00",
-      "url": "https://www.dvidshub.net/image/10158813/uss-john-paul-jones-conducts-flight-operations",
-      "thumbnail_url": "",
-      "commands": [
-        "CENTCOM"
-      ],
-      "location_display": ""
-    },
-    {
-      "id": "image:10158814",
-      "title": "USS John Paul Jones Conducts Flight Operations",
-      "desc": "A U.S. Sailor trades a command patch with a pilot...",
-      "type": "image",
-      "branch": "Navy",
-      "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
-      "timestamp": "2026-12-15T11:44:42+00:00",
-      "url": "https://www.dvidshub.net/image/10158814/uss-john-paul-jones-conducts-flight-operations",
+      "id": "news:581400",
+      "title": "65th Field Artillery Brigade deploys to CENTCOM in support of Operation Spartan Shield",
+      "desc": "About 100 Utah Army National Guard Soldiers from the 65th Field Artillery Brigade are deploying to the U.S. Central Command area in support of Operation Spartan Shield. At a Dec. 13 departure ceremony, brigade leaders recognized the mission’s role in deterring aggression and supporting regional stab",
+      "type": "news",
+      "branch": "Joint",
+      "unit_name": "Utah National Guard Public Affairs",
+      "timestamp": "2026-12-14T16:34:01+00:00",
+      "url": "https://www.dvidshub.net/news/581400/65th-field-artillery-brigade-deploys-centcom-support-operation-spartan-shield",
       "thumbnail_url": "",
       "commands": [
         "CENTCOM"
