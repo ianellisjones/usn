@@ -1,9 +1,69 @@
 {
-  "generated": "2026-12-16T00:55:38.673747+00:00",
+  "generated": "2026-12-16T04:58:59.795677+00:00",
   "news_count": 0,
-  "dvids_count": 2,
+  "dvids_count": 6,
   "news": [],
   "dvids": [
+    {
+      "id": "news:581544",
+      "title": "USNS Henry J. Kaiser earns Presidential Unit Citation for Abraham Lincoln Carrier Strike Group support",
+      "desc": "Military Sealift Command fleet replenishment oiler USNS Henry J. Kaiser (T-AO 187) received the Presidential Unit Citation during an award ceremony aboard the ship at Naval Air Station North Island today.",
+      "type": "news",
+      "branch": "Navy",
+      "unit_name": "Military Sealift Command Pacific",
+      "timestamp": "2026-12-16T01:38:06+00:00",
+      "url": "https://www.dvidshub.net/news/581544/usns-henry-j-kaiser-earns-presidential-unit-citation-abraham-lincoln-carrier-strike-group-support",
+      "thumbnail_url": "",
+      "commands": [
+        "JOINT"
+      ],
+      "location_display": ""
+    },
+    {
+      "id": "image:10160736",
+      "title": "USNS Henry J. Kaiser earns Presidential Unit Citation for Abraham Lincoln Carrier Strike Group support",
+      "desc": "Capt. Scott Christofferson, USNS Henry J. Kaiser's civil...",
+      "type": "image",
+      "branch": "Navy",
+      "unit_name": "Military Sealift Command Pacific",
+      "timestamp": "2026-12-16T01:37:47+00:00",
+      "url": "https://www.dvidshub.net/image/10160736/usns-henry-j-kaiser-earns-presidential-unit-citation-abraham-lincoln-carrier-strike-group-support",
+      "thumbnail_url": "",
+      "commands": [
+        "JOINT"
+      ],
+      "location_display": ""
+    },
+    {
+      "id": "image:10160703",
+      "title": "USNS Henry J. Kaiser earns Presidential Unit Citation for Abraham Lincoln Carrier Strike Group support",
+      "desc": "Capt. Scott Christofferson, USNS Henry J. Kaiser's (T-AO...",
+      "type": "image",
+      "branch": "Navy",
+      "unit_name": "Military Sealift Command Pacific",
+      "timestamp": "2026-12-16T01:37:46+00:00",
+      "url": "https://www.dvidshub.net/image/10160703/usns-henry-j-kaiser-earns-presidential-unit-citation-abraham-lincoln-carrier-strike-group-support",
+      "thumbnail_url": "",
+      "commands": [
+        "JOINT"
+      ],
+      "location_display": ""
+    },
+    {
+      "id": "image:10160690",
+      "title": "USNS Henry J. Kaiser earns Presidential Unit Citation for Abraham Lincoln Carrier Strike Group support",
+      "desc": "Capt. Scott Christofferson, USNS Henry J. Kaiser's (T-AO...",
+      "type": "image",
+      "branch": "Navy",
+      "unit_name": "Military Sealift Command Pacific",
+      "timestamp": "2026-12-16T01:37:46+00:00",
+      "url": "https://www.dvidshub.net/image/10160690/usns-henry-j-kaiser-earns-presidential-unit-citation-abraham-lincoln-carrier-strike-group-support",
+      "thumbnail_url": "",
+      "commands": [
+        "JOINT"
+      ],
+      "location_display": ""
+    },
     {
       "id": "video:1033207",
       "title": "Changes to Medicare Eligibility Spot",
@@ -16,21 +76,6 @@
       "thumbnail_url": "",
       "commands": [
         "EUCOM"
-      ],
-      "location_display": ""
-    },
-    {
-      "id": "news:581400",
-      "title": "65th Field Artillery Brigade deploys to CENTCOM in support of Operation Spartan Shield",
-      "desc": "About 100 Utah Army National Guard Soldiers from the 65th Field Artillery Brigade are deploying to the U.S. Central Command area in support of Operation Spartan Shield. At a Dec. 13 departure ceremony, brigade leaders recognized the mission’s role in deterring aggression and supporting regional stab",
-      "type": "news",
-      "branch": "Joint",
-      "unit_name": "Utah National Guard Public Affairs",
-      "timestamp": "2026-12-14T16:34:01+00:00",
-      "url": "https://www.dvidshub.net/news/581400/65th-field-artillery-brigade-deploys-centcom-support-operation-spartan-shield",
-      "thumbnail_url": "",
-      "commands": [
-        "CENTCOM"
       ],
       "location_display": ""
     }
