@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-17T11:27:01.113639+00:00",
+  "generated": "2026-12-17T17:09:21.615293+00:00",
   "news_count": 0,
-  "dvids_count": 9,
+  "dvids_count": 2,
   "news": [],
   "dvids": [
     {
@@ -20,62 +20,17 @@
       "location_display": ""
     },
     {
-      "id": "image:10161524",
-      "title": "Vigilance: See Something, Do Something",
-      "desc": "U.S. European Command’s “Vigilance: A Shared...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "U.S. European Command",
-      "timestamp": "2026-12-16T14:04:10+00:00",
-      "url": "https://www.dvidshub.net/image/10161524/vigilance-see-something-do-something",
+      "id": "news:581544",
+      "title": "USNS Henry J. Kaiser earns Presidential Unit Citation for Abraham Lincoln Carrier Strike Group support",
+      "desc": "Military Sealift Command fleet replenishment oiler USNS Henry J. Kaiser (T-AO 187) received the Presidential Unit Citation during an award ceremony aboard the ship at Naval Air Station North Island today.",
+      "type": "news",
+      "branch": "Navy",
+      "unit_name": "Military Sealift Command Pacific",
+      "timestamp": "2026-12-16T01:38:06+00:00",
+      "url": "https://www.dvidshub.net/news/581544/usns-henry-j-kaiser-earns-presidential-unit-citation-abraham-lincoln-carrier-strike-group-support",
       "thumbnail_url": "",
       "commands": [
-        "EUCOM"
-      ],
-      "location_display": ""
-    },
-    {
-      "id": "image:10161523",
-      "title": "Vigilance: See Something, Do Something",
-      "desc": "U.S. European Command’s “Vigilance: A Shared...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "U.S. European Command",
-      "timestamp": "2026-12-16T14:04:09+00:00",
-      "url": "https://www.dvidshub.net/image/10161523/vigilance-see-something-do-something",
-      "thumbnail_url": "",
-      "commands": [
-        "EUCOM"
-      ],
-      "location_display": ""
-    },
-    {
-      "id": "image:10161522",
-      "title": "Vigilance: See Something, Do Something",
-      "desc": "U.S. European Command’s “Vigilance: A Shared...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "U.S. European Command",
-      "timestamp": "2026-12-16T14:04:09+00:00",
-      "url": "https://www.dvidshub.net/image/10161522/vigilance-see-something-do-something",
-      "thumbnail_url": "",
-      "commands": [
-        "EUCOM"
-      ],
-      "location_display": ""
-    },
-    {
-      "id": "image:10161519",
-      "title": "Vigilance: See Something, Do Something",
-      "desc": "U.S. European Command’s “Vigilance: A Shared...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "U.S. European Command",
-      "timestamp": "2026-12-16T14:04:09+00:00",
-      "url": "https://www.dvidshub.net/image/10161519/vigilance-see-something-do-something",
-      "thumbnail_url": "",
-      "commands": [
-        "EUCOM"
+        "JOINT"
       ],
       "location_display": ""
     }
