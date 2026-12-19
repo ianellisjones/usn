@@ -1,17 +1,17 @@
 {
   "date": "2026-12-19",
-  "timestamp": "2026-12-19T16:05:36.278667",
+  "timestamp": "2026-12-19T20:37:57.643692",
   "total_count": 363,
   "by_country": {
+    "United States": 261,
+    "Undisclosed Location": 4,
     "Guam": 11,
-    "Panama": 12,
-    "United States": 237,
-    "Undisclosed Location": 2,
-    "Germany": 8,
+    "Panama": 2,
+    "Germany": 6,
     "Belgium": 5,
     "U.S. 5th Fleet area of responsibility": 3,
     "Japan": 55,
-    "South Korea": 24,
+    "South Korea": 10,
     "Pacific Ocean": 1,
     "At Sea": 1,
     "Italy": 1,
@@ -25,19 +25,840 @@
     "news": 110
   },
   "by_branch": {
-    "Navy": 124,
     "Joint": 150,
+    "Navy": 124,
     "Marines": 79,
     "Coast Guard": 10
   },
   "by_command": {
-    "SOUTHCOM": 14,
-    "CENTCOM": 6,
+    "SOUTHCOM": 5,
+    "CENTCOM": 7,
     "INDOPACOM": 20,
     "EUCOM": 1
   },
   "carrier_count": 120,
   "items": [
+    {
+      "id": "image:10170156",
+      "title": "Pa. Adjutant General honors fallen heroes at Wreaths Across America ceremony",
+      "description": "U.S. Army Maj. Gen. John Pippy, the adjutant general of...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Joint Force Headquarters - Pennsylvania National Guard",
+      "date_published": "Dec 19, 2026 19:48 UTC",
+      "timestamp": "2026-12-19T19:48:26+00:00",
+      "country": "United States",
+      "state": "Pennsylvania",
+      "city": "Annville",
+      "location_display": "Annville, Pennsylvania, United States",
+      "url": "https://www.dvidshub.net/image/10170156/pa-adjutant-general-honors-fallen-heroes-wreaths-across-america-ceremony",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10170156/122x92_q95.jpg",
+      "keywords": [
+        "The Adjutant General",
+        "Wreaths Across America",
+        "Indiantown Gap National Cemetery",
+        "Pennsylvania Veteran\u2019s Memorial",
+        "remembrance",
+        "Pennsylvania National Guard"
+      ],
+      "credit": "Wayne Hall",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 0.8209741219444445,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10170155",
+      "title": "Pa. Adjutant General honors fallen heroes at Wreaths Across America ceremony",
+      "description": "U.S. Army Maj. Gen. John Pippy, the adjutant general of...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Joint Force Headquarters - Pennsylvania National Guard",
+      "date_published": "Dec 19, 2026 19:48 UTC",
+      "timestamp": "2026-12-19T19:48:26+00:00",
+      "country": "United States",
+      "state": "Pennsylvania",
+      "city": "Annville",
+      "location_display": "Annville, Pennsylvania, United States",
+      "url": "https://www.dvidshub.net/image/10170155/pa-adjutant-general-honors-fallen-heroes-wreaths-across-america-ceremony",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10170155/122x92_q95.jpg",
+      "keywords": [
+        "The Adjutant General",
+        "Wreaths Across America",
+        "Indiantown Gap National Cemetery",
+        "Pennsylvania Veteran\u2019s Memorial",
+        "remembrance",
+        "Pennsylvania National Guard"
+      ],
+      "credit": "Wayne Hall",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 0.8209741319444445,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10170154",
+      "title": "Pa. Adjutant General honors fallen heroes at Wreaths Across America ceremony",
+      "description": "U.S. Army Maj. Gen. John Pippy, the adjutant general of...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Joint Force Headquarters - Pennsylvania National Guard",
+      "date_published": "Dec 19, 2026 19:48 UTC",
+      "timestamp": "2026-12-19T19:48:26+00:00",
+      "country": "United States",
+      "state": "Pennsylvania",
+      "city": "Annville",
+      "location_display": "Annville, Pennsylvania, United States",
+      "url": "https://www.dvidshub.net/image/10170154/pa-adjutant-general-honors-fallen-heroes-wreaths-across-america-ceremony",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10170154/122x92_q95.jpg",
+      "keywords": [
+        "The Adjutant General",
+        "Wreaths Across America",
+        "Indiantown Gap National Cemetery",
+        "Pennsylvania Veteran\u2019s Memorial",
+        "remembrance",
+        "Pennsylvania National Guard"
+      ],
+      "credit": "Wayne Hall",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 0.8209741402777778,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10170153",
+      "title": "Pa. Adjutant General honors fallen heroes at Wreaths Across America ceremony",
+      "description": "U.S. Army Maj. Gen. John Pippy, the adjutant general of...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Joint Force Headquarters - Pennsylvania National Guard",
+      "date_published": "Dec 19, 2026 19:48 UTC",
+      "timestamp": "2026-12-19T19:48:26+00:00",
+      "country": "United States",
+      "state": "Pennsylvania",
+      "city": "Annville",
+      "location_display": "Annville, Pennsylvania, United States",
+      "url": "https://www.dvidshub.net/image/10170153/pa-adjutant-general-honors-fallen-heroes-wreaths-across-america-ceremony",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10170153/122x92_q95.jpg",
+      "keywords": [
+        "The Adjutant General",
+        "Wreaths Across America",
+        "Indiantown Gap National Cemetery",
+        "Pennsylvania Veteran\u2019s Memorial",
+        "remembrance",
+        "Pennsylvania National Guard"
+      ],
+      "credit": "Wayne Hall",
+      "duration": "",
+      "aspect_ratio": "portrait",
+      "commands": [],
+      "hours_old": 0.8209741475,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10170152",
+      "title": "Pa. Adjutant General honors fallen heroes at Wreaths Across America ceremony",
+      "description": "U.S. Army Maj. Gen. John Pippy, the adjutant general of...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Joint Force Headquarters - Pennsylvania National Guard",
+      "date_published": "Dec 19, 2026 19:48 UTC",
+      "timestamp": "2026-12-19T19:48:25+00:00",
+      "country": "United States",
+      "state": "Pennsylvania",
+      "city": "Annville",
+      "location_display": "Annville, Pennsylvania, United States",
+      "url": "https://www.dvidshub.net/image/10170152/pa-adjutant-general-honors-fallen-heroes-wreaths-across-america-ceremony",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10170152/122x92_q95.jpg",
+      "keywords": [
+        "The Adjutant General",
+        "Wreaths Across America",
+        "Indiantown Gap National Cemetery",
+        "Pennsylvania Veteran\u2019s Memorial",
+        "remembrance",
+        "Pennsylvania National Guard"
+      ],
+      "credit": "Wayne Hall",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 0.8212519319444443,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10170151",
+      "title": "Pa. Adjutant General honors fallen heroes at Wreaths Across America ceremony",
+      "description": "U.S. Army Maj. Gen. John Pippy, the adjutant general of...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Joint Force Headquarters - Pennsylvania National Guard",
+      "date_published": "Dec 19, 2026 19:48 UTC",
+      "timestamp": "2026-12-19T19:48:25+00:00",
+      "country": "United States",
+      "state": "Pennsylvania",
+      "city": "Annville",
+      "location_display": "Annville, Pennsylvania, United States",
+      "url": "https://www.dvidshub.net/image/10170151/pa-adjutant-general-honors-fallen-heroes-wreaths-across-america-ceremony",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10170151/122x92_q95.jpg",
+      "keywords": [
+        "The Adjutant General",
+        "Wreaths Across America",
+        "Indiantown Gap National Cemetery",
+        "Pennsylvania Veteran\u2019s Memorial",
+        "remembrance",
+        "Pennsylvania National Guard"
+      ],
+      "credit": "Wayne Hall",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 0.821251938611111,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10170150",
+      "title": "Pa. Adjutant General honors fallen heroes at Wreaths Across America ceremony",
+      "description": "U.S. Army Maj. Gen. John Pippy, the adjutant general of...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Joint Force Headquarters - Pennsylvania National Guard",
+      "date_published": "Dec 19, 2026 19:48 UTC",
+      "timestamp": "2026-12-19T19:48:25+00:00",
+      "country": "United States",
+      "state": "Pennsylvania",
+      "city": "Annville",
+      "location_display": "Annville, Pennsylvania, United States",
+      "url": "https://www.dvidshub.net/image/10170150/pa-adjutant-general-honors-fallen-heroes-wreaths-across-america-ceremony",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10170150/122x92_q95.jpg",
+      "keywords": [
+        "The Adjutant General",
+        "Wreaths Across America",
+        "Indiantown Gap National Cemetery",
+        "Pennsylvania Veteran\u2019s Memorial",
+        "remembrance",
+        "Pennsylvania National Guard"
+      ],
+      "credit": "Wayne Hall",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 0.8212519447222222,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10170149",
+      "title": "Pa. Adjutant General honors fallen heroes at Wreaths Across America ceremony",
+      "description": "U.S. Army Maj. Gen. John Pippy, the adjutant general of...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Joint Force Headquarters - Pennsylvania National Guard",
+      "date_published": "Dec 19, 2026 19:48 UTC",
+      "timestamp": "2026-12-19T19:48:25+00:00",
+      "country": "United States",
+      "state": "Pennsylvania",
+      "city": "Annville",
+      "location_display": "Annville, Pennsylvania, United States",
+      "url": "https://www.dvidshub.net/image/10170149/pa-adjutant-general-honors-fallen-heroes-wreaths-across-america-ceremony",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10170149/122x92_q95.jpg",
+      "keywords": [
+        "The Adjutant General",
+        "Wreaths Across America",
+        "Indiantown Gap National Cemetery",
+        "Pennsylvania Veteran\u2019s Memorial",
+        "remembrance",
+        "Pennsylvania National Guard"
+      ],
+      "credit": "Wayne Hall",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 0.8212519511111112,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10170148",
+      "title": "Pa. Adjutant General honors fallen heroes at Wreaths Across America ceremony",
+      "description": "U.S. Army Maj. Gen. John Pippy, the adjutant general of...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Joint Force Headquarters - Pennsylvania National Guard",
+      "date_published": "Dec 19, 2026 19:48 UTC",
+      "timestamp": "2026-12-19T19:48:24+00:00",
+      "country": "United States",
+      "state": "Pennsylvania",
+      "city": "Annville",
+      "location_display": "Annville, Pennsylvania, United States",
+      "url": "https://www.dvidshub.net/image/10170148/pa-adjutant-general-honors-fallen-heroes-wreaths-across-america-ceremony",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10170148/122x92_q95.jpg",
+      "keywords": [
+        "The Adjutant General",
+        "Wreaths Across America",
+        "Indiantown Gap National Cemetery",
+        "Pennsylvania Veteran\u2019s Memorial",
+        "remembrance",
+        "Pennsylvania National Guard"
+      ],
+      "credit": "Wayne Hall",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 0.8215297355555555,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10170147",
+      "title": "Pa. Adjutant General honors fallen heroes at Wreaths Across America ceremony",
+      "description": "U.S. Army Maj. Gen. John Pippy, the adjutant general of...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Joint Force Headquarters - Pennsylvania National Guard",
+      "date_published": "Dec 19, 2026 19:48 UTC",
+      "timestamp": "2026-12-19T19:48:24+00:00",
+      "country": "United States",
+      "state": "Pennsylvania",
+      "city": "Annville",
+      "location_display": "Annville, Pennsylvania, United States",
+      "url": "https://www.dvidshub.net/image/10170147/pa-adjutant-general-honors-fallen-heroes-wreaths-across-america-ceremony",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10170147/122x92_q95.jpg",
+      "keywords": [
+        "The Adjutant General",
+        "Wreaths Across America",
+        "Indiantown Gap National Cemetery",
+        "Pennsylvania Veteran\u2019s Memorial",
+        "remembrance",
+        "Pennsylvania National Guard"
+      ],
+      "credit": "Wayne Hall",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 0.8215297416666667,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10170146",
+      "title": "Pa. Adjutant General honors fallen heroes at Wreaths Across America ceremony",
+      "description": "U.S. Army Maj. Gen. John Pippy, the adjutant general of...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Joint Force Headquarters - Pennsylvania National Guard",
+      "date_published": "Dec 19, 2026 19:48 UTC",
+      "timestamp": "2026-12-19T19:48:24+00:00",
+      "country": "United States",
+      "state": "Pennsylvania",
+      "city": "Annville",
+      "location_display": "Annville, Pennsylvania, United States",
+      "url": "https://www.dvidshub.net/image/10170146/pa-adjutant-general-honors-fallen-heroes-wreaths-across-america-ceremony",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10170146/122x92_q95.jpg",
+      "keywords": [
+        "The Adjutant General",
+        "Wreaths Across America",
+        "Indiantown Gap National Cemetery",
+        "Pennsylvania Veteran\u2019s Memorial",
+        "remembrance",
+        "Pennsylvania National Guard"
+      ],
+      "credit": "Wayne Hall",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 0.8215297491666667,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10170145",
+      "title": "Pa. Adjutant General honors fallen heroes at Wreaths Across America ceremony",
+      "description": "U.S. Army Maj. Gen. John Pippy, the adjutant general of...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Joint Force Headquarters - Pennsylvania National Guard",
+      "date_published": "Dec 19, 2026 19:48 UTC",
+      "timestamp": "2026-12-19T19:48:23+00:00",
+      "country": "United States",
+      "state": "Pennsylvania",
+      "city": "Annville",
+      "location_display": "Annville, Pennsylvania, United States",
+      "url": "https://www.dvidshub.net/image/10170145/pa-adjutant-general-honors-fallen-heroes-wreaths-across-america-ceremony",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10170145/122x92_q95.jpg",
+      "keywords": [
+        "The Adjutant General",
+        "Wreaths Across America",
+        "Indiantown Gap National Cemetery",
+        "Pennsylvania Veteran\u2019s Memorial",
+        "remembrance",
+        "Pennsylvania National Guard"
+      ],
+      "credit": "Wayne Hall",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 0.8218075330555555,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "video:1033924",
+      "title": "Kinetic Strike, December 18, 2026",
+      "description": "On December 18, under the direction of U.S. Southern Command, Joint Task Force Western Hemisphere executed a kinetic strike on a low-profile vessel operating along established narco-trafficking routes in the Eastern Pacific. Confirmed intelligence revealed the vessel's active involvement in narco-trafficking. Three narco-terrorists survived the strike. After the engagement, USSOUTHCOM immediately notified the U.S. Coast Guard to activate the search-and-rescue system for the survivors.",
+      "type": "video",
+      "branch": "Joint",
+      "unit_name": "U.S. Southern Command",
+      "date_published": "Dec 19, 2026 19:07 UTC",
+      "timestamp": "2026-12-19T19:07:04+00:00",
+      "country": "Undisclosed Location",
+      "state": "",
+      "city": "",
+      "location_display": "Undisclosed Location",
+      "url": "https://www.dvidshub.net/video/1033924/kinetic-strike-december-18-2026",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2612/1033924/DOD_112230063.0000001/122x92_q95.jpg",
+      "keywords": [
+        "JTFWHEM"
+      ],
+      "credit": "",
+      "duration": 11,
+      "aspect_ratio": "4:3",
+      "commands": [
+        "SOUTHCOM"
+      ],
+      "hours_old": 1.5105963699999998,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10169952",
+      "title": "SW Attends Wreath Across America At Arlington National Cemetery",
+      "description": "Secretary of War Pete Hegseth, Jennifer Hegseth, their...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Office of the Secretary of War Public Affairs",
+      "date_published": "Dec 19, 2026 18:32 UTC",
+      "timestamp": "2026-12-19T18:32:07+00:00",
+      "country": "United States",
+      "state": "District of Columbia",
+      "city": "Washington, D.C.",
+      "location_display": "Washington, D.C., District of Columbia, United States",
+      "url": "https://www.dvidshub.net/image/10169952/sw-attends-wreath-across-america-arlington-national-cemetery",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10169952/122x92_q95.jpg",
+      "keywords": [],
+      "credit": "SSgt Madelyn Keech",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 2.0929184869444444,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10169951",
+      "title": "SW Attends Wreath Across America At Arlington National Cemetery",
+      "description": "Secretary of War Pete Hegseth, Jennifer Hegseth, their...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Office of the Secretary of War Public Affairs",
+      "date_published": "Dec 19, 2026 18:32 UTC",
+      "timestamp": "2026-12-19T18:32:07+00:00",
+      "country": "United States",
+      "state": "District of Columbia",
+      "city": "Washington, D.C.",
+      "location_display": "Washington, D.C., District of Columbia, United States",
+      "url": "https://www.dvidshub.net/image/10169951/sw-attends-wreath-across-america-arlington-national-cemetery",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10169951/122x92_q95.jpg",
+      "keywords": [],
+      "credit": "SSgt Madelyn Keech",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 2.092918498611111,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10169950",
+      "title": "SW Attends Wreath Across America At Arlington National Cemetery",
+      "description": "Secretary of War Pete Hegseth, Jennifer Hegseth, their...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Office of the Secretary of War Public Affairs",
+      "date_published": "Dec 19, 2026 18:32 UTC",
+      "timestamp": "2026-12-19T18:32:07+00:00",
+      "country": "United States",
+      "state": "District of Columbia",
+      "city": "Washington, D.C.",
+      "location_display": "Washington, D.C., District of Columbia, United States",
+      "url": "https://www.dvidshub.net/image/10169950/sw-attends-wreath-across-america-arlington-national-cemetery",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10169950/122x92_q95.jpg",
+      "keywords": [],
+      "credit": "SSgt Madelyn Keech",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 2.092918505277778,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10169949",
+      "title": "SW Attends Wreath Across America At Arlington National Cemetery",
+      "description": "Secretary of War Pete Hegseth, Jennifer Hegseth, their...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Office of the Secretary of War Public Affairs",
+      "date_published": "Dec 19, 2026 18:32 UTC",
+      "timestamp": "2026-12-19T18:32:06+00:00",
+      "country": "United States",
+      "state": "District of Columbia",
+      "city": "Washington, D.C.",
+      "location_display": "Washington, D.C., District of Columbia, United States",
+      "url": "https://www.dvidshub.net/image/10169949/sw-attends-wreath-across-america-arlington-national-cemetery",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10169949/122x92_q95.jpg",
+      "keywords": [],
+      "credit": "SSgt Madelyn Keech",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 2.0931962883333335,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10169948",
+      "title": "SW Attends Wreath Across America At Arlington National Cemetery",
+      "description": "Secretary of War Pete Hegseth, Jennifer Hegseth, their...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Office of the Secretary of War Public Affairs",
+      "date_published": "Dec 19, 2026 18:32 UTC",
+      "timestamp": "2026-12-19T18:32:06+00:00",
+      "country": "United States",
+      "state": "District of Columbia",
+      "city": "Washington, D.C.",
+      "location_display": "Washington, D.C., District of Columbia, United States",
+      "url": "https://www.dvidshub.net/image/10169948/sw-attends-wreath-across-america-arlington-national-cemetery",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10169948/122x92_q95.jpg",
+      "keywords": [],
+      "credit": "SSgt Madelyn Keech",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 2.0931962930555557,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10169947",
+      "title": "SW Attends Wreath Across America At Arlington National Cemetery",
+      "description": "Secretary of War Pete Hegseth, Jennifer Hegseth, their...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Office of the Secretary of War Public Affairs",
+      "date_published": "Dec 19, 2026 18:32 UTC",
+      "timestamp": "2026-12-19T18:32:06+00:00",
+      "country": "United States",
+      "state": "District of Columbia",
+      "city": "Washington, D.C.",
+      "location_display": "Washington, D.C., District of Columbia, United States",
+      "url": "https://www.dvidshub.net/image/10169947/sw-attends-wreath-across-america-arlington-national-cemetery",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10169947/122x92_q95.jpg",
+      "keywords": [],
+      "credit": "SSgt Madelyn Keech",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 2.0931962975,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10169946",
+      "title": "SW Attends Wreath Across America At Arlington National Cemetery",
+      "description": "Secretary of War Pete Hegseth, Jennifer Hegseth, their...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Office of the Secretary of War Public Affairs",
+      "date_published": "Dec 19, 2026 18:32 UTC",
+      "timestamp": "2026-12-19T18:32:06+00:00",
+      "country": "United States",
+      "state": "District of Columbia",
+      "city": "Washington, D.C.",
+      "location_display": "Washington, D.C., District of Columbia, United States",
+      "url": "https://www.dvidshub.net/image/10169946/sw-attends-wreath-across-america-arlington-national-cemetery",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10169946/122x92_q95.jpg",
+      "keywords": [],
+      "credit": "SSgt Madelyn Keech",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 2.0931963019444444,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10169945",
+      "title": "SW Attends Wreath Across America At Arlington National Cemetery",
+      "description": "Secretary of War Pete Hegseth, Jennifer Hegseth, their...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Office of the Secretary of War Public Affairs",
+      "date_published": "Dec 19, 2026 18:32 UTC",
+      "timestamp": "2026-12-19T18:32:06+00:00",
+      "country": "United States",
+      "state": "District of Columbia",
+      "city": "Washington, D.C.",
+      "location_display": "Washington, D.C., District of Columbia, United States",
+      "url": "https://www.dvidshub.net/image/10169945/sw-attends-wreath-across-america-arlington-national-cemetery",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10169945/122x92_q95.jpg",
+      "keywords": [],
+      "credit": "SSgt Madelyn Keech",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 2.0931963063888888,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10169944",
+      "title": "SW Attends Wreath Across America At Arlington National Cemetery",
+      "description": "Secretary of War Pete Hegseth, Jennifer Hegseth, their...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Office of the Secretary of War Public Affairs",
+      "date_published": "Dec 19, 2026 18:32 UTC",
+      "timestamp": "2026-12-19T18:32:06+00:00",
+      "country": "United States",
+      "state": "District of Columbia",
+      "city": "Washington, D.C.",
+      "location_display": "Washington, D.C., District of Columbia, United States",
+      "url": "https://www.dvidshub.net/image/10169944/sw-attends-wreath-across-america-arlington-national-cemetery",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10169944/122x92_q95.jpg",
+      "keywords": [],
+      "credit": "SSgt Madelyn Keech",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 2.0931963113888887,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10169943",
+      "title": "SW Attends Wreath Across America At Arlington National Cemetery",
+      "description": "Secretary of War Pete Hegseth, Jennifer Hegseth, their...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Office of the Secretary of War Public Affairs",
+      "date_published": "Dec 19, 2026 18:32 UTC",
+      "timestamp": "2026-12-19T18:32:05+00:00",
+      "country": "United States",
+      "state": "District of Columbia",
+      "city": "Washington, D.C.",
+      "location_display": "Washington, D.C., District of Columbia, United States",
+      "url": "https://www.dvidshub.net/image/10169943/sw-attends-wreath-across-america-arlington-national-cemetery",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10169943/122x92_q95.jpg",
+      "keywords": [],
+      "credit": "SSgt Madelyn Keech",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 2.0934740955555555,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10169942",
+      "title": "SW Attends Wreath Across America At Arlington National Cemetery",
+      "description": "Secretary of War Pete Hegseth, Jennifer Hegseth, their...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Office of the Secretary of War Public Affairs",
+      "date_published": "Dec 19, 2026 18:32 UTC",
+      "timestamp": "2026-12-19T18:32:05+00:00",
+      "country": "United States",
+      "state": "District of Columbia",
+      "city": "Washington, D.C.",
+      "location_display": "Washington, D.C., District of Columbia, United States",
+      "url": "https://www.dvidshub.net/image/10169942/sw-attends-wreath-across-america-arlington-national-cemetery",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10169942/122x92_q95.jpg",
+      "keywords": [],
+      "credit": "SSgt Madelyn Keech",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 2.0934741002777777,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10169941",
+      "title": "SW Attends Wreath Across America At Arlington National Cemetery",
+      "description": "Secretary of War Pete Hegseth, Jennifer Hegseth, their...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Office of the Secretary of War Public Affairs",
+      "date_published": "Dec 19, 2026 18:32 UTC",
+      "timestamp": "2026-12-19T18:32:05+00:00",
+      "country": "United States",
+      "state": "District of Columbia",
+      "city": "Washington, D.C.",
+      "location_display": "Washington, D.C., District of Columbia, United States",
+      "url": "https://www.dvidshub.net/image/10169941/sw-attends-wreath-across-america-arlington-national-cemetery",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10169941/122x92_q95.jpg",
+      "keywords": [],
+      "credit": "SSgt Madelyn Keech",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 2.093474105,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10169940",
+      "title": "SW Attends Wreath Across America At Arlington National Cemetery",
+      "description": "Secretary of War Pete Hegseth, Jennifer Hegseth, their...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Office of the Secretary of War Public Affairs",
+      "date_published": "Dec 19, 2026 18:32 UTC",
+      "timestamp": "2026-12-19T18:32:05+00:00",
+      "country": "United States",
+      "state": "District of Columbia",
+      "city": "Washington, D.C.",
+      "location_display": "Washington, D.C., District of Columbia, United States",
+      "url": "https://www.dvidshub.net/image/10169940/sw-attends-wreath-across-america-arlington-national-cemetery",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10169940/122x92_q95.jpg",
+      "keywords": [],
+      "credit": "SSgt Madelyn Keech",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 2.0934741091666664,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10169939",
+      "title": "SW Attends Wreath Across America At Arlington National Cemetery",
+      "description": "Secretary of War Pete Hegseth, Jennifer Hegseth, their...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Office of the Secretary of War Public Affairs",
+      "date_published": "Dec 19, 2026 18:32 UTC",
+      "timestamp": "2026-12-19T18:32:05+00:00",
+      "country": "United States",
+      "state": "District of Columbia",
+      "city": "Washington, D.C.",
+      "location_display": "Washington, D.C., District of Columbia, United States",
+      "url": "https://www.dvidshub.net/image/10169939/sw-attends-wreath-across-america-arlington-national-cemetery",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10169939/122x92_q95.jpg",
+      "keywords": [],
+      "credit": "SSgt Madelyn Keech",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 2.0934741136111112,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10169938",
+      "title": "SW Attends Wreath Across America At Arlington National Cemetery",
+      "description": "Secretary of War Pete Hegseth, Jennifer Hegseth, their...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "Office of the Secretary of War Public Affairs",
+      "date_published": "Dec 19, 2026 18:32 UTC",
+      "timestamp": "2026-12-19T18:32:04+00:00",
+      "country": "United States",
+      "state": "District of Columbia",
+      "city": "Washington, D.C.",
+      "location_display": "Washington, D.C., District of Columbia, United States",
+      "url": "https://www.dvidshub.net/image/10169938/sw-attends-wreath-across-america-arlington-national-cemetery",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10169938/122x92_q95.jpg",
+      "keywords": [],
+      "credit": "SSgt Madelyn Keech",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 2.0937518955555556,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "video:1033923",
+      "title": "CSOJTF-C Who We Are - Capt. Cary Smith",
+      "description": "U.S. Air Force Capt. Cary Smith, medical planner for the Combined Special Operations Joint Task Force\u2013Central (CSOJTF-C), discusses his team's roles and responsibilities in supporting medical planning and coordination throughout its area of responsibility. (U.S. Army video by Pfc. Angel Briones and Staff Sgt. William China)",
+      "type": "video",
+      "branch": "Joint",
+      "unit_name": "Combined Special Operations Joint Task Force - Central",
+      "date_published": "Dec 19, 2026 17:39 UTC",
+      "timestamp": "2026-12-19T17:39:04+00:00",
+      "country": "Undisclosed Location",
+      "state": "",
+      "city": "",
+      "location_display": "Undisclosed Location",
+      "url": "https://www.dvidshub.net/video/1033923/csojtf-c-who-we-capt-cary-smith",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2612/1033923/DOD_112229912.0000009/122x92_q95.jpg",
+      "keywords": [
+        "Medical Planner",
+        "soccent",
+        "Medical",
+        "CENTCOM",
+        "CSOJTF-C"
+      ],
+      "credit": "PFC Angel Briones and SSG William China",
+      "duration": 43,
+      "aspect_ratio": "16:9",
+      "commands": [
+        "CENTCOM"
+      ],
+      "hours_old": 2.977263131666667,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
     {
       "id": "image:10169775",
       "title": "Wreaths Across America Guam",
@@ -61,7 +882,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 9.219522089722222,
+      "hours_old": 13.759401998611112,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -89,7 +910,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 9.219522093888889,
+      "hours_old": 13.759402003888889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -117,7 +938,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 9.219522097222223,
+      "hours_old": 13.759402008333334,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -145,7 +966,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 9.219799877777778,
+      "hours_old": 13.759679790277778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -173,7 +994,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 9.219799880833333,
+      "hours_old": 13.759679794166667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -201,7 +1022,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 9.219799885277776,
+      "hours_old": 13.759679799444445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -229,7 +1050,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 9.220077666666667,
+      "hours_old": 13.759957581111111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -257,7 +1078,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 9.220077669444445,
+      "hours_old": 13.759957585833332,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -285,7 +1106,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 9.220355450277777,
+      "hours_old": 13.7602353675,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -313,7 +1134,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 9.220355453333333,
+      "hours_old": 13.76023537138889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -341,7 +1162,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 9.220355456944445,
+      "hours_old": 13.760235375555554,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -373,327 +1194,7 @@
       "commands": [
         "SOUTHCOM"
       ],
-      "hours_old": 11.787529405555556,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10169389",
-      "title": "Defense Health Cooperation Gastro/Endoscopy team holds after action review at Hospital Santo Tomas",
-      "description": "U.S. Army Soldiers assigned to the Defense Health...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "U.S. Southern Command",
-      "date_published": "Dec 19, 2026 04:16 UTC",
-      "timestamp": "2026-12-19T04:16:27+00:00",
-      "country": "Panama",
-      "state": "",
-      "city": "Panama City",
-      "location_display": "Panama City, Panama",
-      "url": "https://www.dvidshub.net/image/10169389/defense-health-cooperation-gastro-endoscopy-team-holds-after-action-review-hospital-santo-tomas",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10169389/122x92_q95.jpg",
-      "keywords": [
-        "Medical",
-        "Panama",
-        "JSCG-P",
-        "DHC"
-      ],
-      "credit": "PFC Oshon Trowbridge",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [
-        "SOUTHCOM"
-      ],
-      "hours_old": 11.814285126666666,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10169384",
-      "title": "Defense Health Cooperation Gastro/Endoscopy team holds after action review at Hospital Santo Tomas",
-      "description": "U.S. service members assigned to the Joint Security...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "U.S. Southern Command",
-      "date_published": "Dec 19, 2026 04:16 UTC",
-      "timestamp": "2026-12-19T04:16:27+00:00",
-      "country": "Panama",
-      "state": "",
-      "city": "Panama City",
-      "location_display": "Panama City, Panama",
-      "url": "https://www.dvidshub.net/image/10169384/defense-health-cooperation-gastro-endoscopy-team-holds-after-action-review-hospital-santo-tomas",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10169384/122x92_q95.jpg",
-      "keywords": [
-        "Medical",
-        "Panama",
-        "JSCG-P",
-        "DHC"
-      ],
-      "credit": "PFC Oshon Trowbridge",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [
-        "SOUTHCOM"
-      ],
-      "hours_old": 11.814285145555557,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10169388",
-      "title": "Defense Health Cooperation Gastro/Endoscopy team holds after action review at Hospital Santo Tomas",
-      "description": "U.S. Air Force Lt. Col. Deven Johnson, the Defense...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "U.S. Southern Command",
-      "date_published": "Dec 19, 2026 04:16 UTC",
-      "timestamp": "2026-12-19T04:16:26+00:00",
-      "country": "Panama",
-      "state": "",
-      "city": "Panama City",
-      "location_display": "Panama City, Panama",
-      "url": "https://www.dvidshub.net/image/10169388/defense-health-cooperation-gastro-endoscopy-team-holds-after-action-review-hospital-santo-tomas",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10169388/122x92_q95.jpg",
-      "keywords": [
-        "Medical",
-        "Panama",
-        "JSCG-P",
-        "DHC"
-      ],
-      "credit": "PFC Oshon Trowbridge",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [
-        "SOUTHCOM"
-      ],
-      "hours_old": 11.814562909166666,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10169387",
-      "title": "Defense Health Cooperation Gastro/Endoscopy team holds after action review at Hospital Santo Tomas",
-      "description": "Dr. Rafael Andrade, the Hospital Santo Tomas deputy...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "U.S. Southern Command",
-      "date_published": "Dec 19, 2026 04:16 UTC",
-      "timestamp": "2026-12-19T04:16:26+00:00",
-      "country": "Panama",
-      "state": "",
-      "city": "Panama City",
-      "location_display": "Panama City, Panama",
-      "url": "https://www.dvidshub.net/image/10169387/defense-health-cooperation-gastro-endoscopy-team-holds-after-action-review-hospital-santo-tomas",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10169387/122x92_q95.jpg",
-      "keywords": [
-        "Medical",
-        "Panama",
-        "JSCG-P",
-        "DHC"
-      ],
-      "credit": "PFC Oshon Trowbridge",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [
-        "SOUTHCOM"
-      ],
-      "hours_old": 11.814562912777777,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10169386",
-      "title": "Defense Health Cooperation Gastro/Endoscopy team holds after action review at Hospital Santo Tomas",
-      "description": "U.S. Army Spc. Jason Morris, a biomedical technician...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "U.S. Southern Command",
-      "date_published": "Dec 19, 2026 04:16 UTC",
-      "timestamp": "2026-12-19T04:16:26+00:00",
-      "country": "Panama",
-      "state": "",
-      "city": "Panama City",
-      "location_display": "Panama City, Panama",
-      "url": "https://www.dvidshub.net/image/10169386/defense-health-cooperation-gastro-endoscopy-team-holds-after-action-review-hospital-santo-tomas",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10169386/122x92_q95.jpg",
-      "keywords": [
-        "Medical",
-        "Panama",
-        "JSCG-P",
-        "DHC"
-      ],
-      "credit": "PFC Oshon Trowbridge",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [
-        "SOUTHCOM"
-      ],
-      "hours_old": 11.814562916388889,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10169385",
-      "title": "Defense Health Cooperation Gastro/Endoscopy team holds after action review at Hospital Santo Tomas",
-      "description": "U.S. Air Force Master Sgt. Victor Kipping, the senior...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "U.S. Southern Command",
-      "date_published": "Dec 19, 2026 04:16 UTC",
-      "timestamp": "2026-12-19T04:16:26+00:00",
-      "country": "Panama",
-      "state": "",
-      "city": "Panama City",
-      "location_display": "Panama City, Panama",
-      "url": "https://www.dvidshub.net/image/10169385/defense-health-cooperation-gastro-endoscopy-team-holds-after-action-review-hospital-santo-tomas",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10169385/122x92_q95.jpg",
-      "keywords": [
-        "Medical",
-        "Panama",
-        "JSCG-P",
-        "DHC"
-      ],
-      "credit": "PFC Oshon Trowbridge",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [
-        "SOUTHCOM"
-      ],
-      "hours_old": 11.814562919722222,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10169383",
-      "title": "Defense Health Cooperation Gastro/Endoscopy team holds after action review at Hospital Santo Tomas",
-      "description": "Dr. Nicanor III Obald\u00eda Rodr\u00edguez, left, the Director...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "U.S. Southern Command",
-      "date_published": "Dec 19, 2026 04:16 UTC",
-      "timestamp": "2026-12-19T04:16:26+00:00",
-      "country": "Panama",
-      "state": "",
-      "city": "Panama City",
-      "location_display": "Panama City, Panama",
-      "url": "https://www.dvidshub.net/image/10169383/defense-health-cooperation-gastro-endoscopy-team-holds-after-action-review-hospital-santo-tomas",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10169383/122x92_q95.jpg",
-      "keywords": [
-        "Medical",
-        "Panama",
-        "JSCG-P",
-        "DHC"
-      ],
-      "credit": "PFC Oshon Trowbridge",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [
-        "SOUTHCOM"
-      ],
-      "hours_old": 11.814562926666666,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10169382",
-      "title": "Defense Health Cooperation Gastro/Endoscopy team holds after action review at Hospital Santo Tomas",
-      "description": "U.S. service members assigned to the Joint Security...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "U.S. Southern Command",
-      "date_published": "Dec 19, 2026 04:16 UTC",
-      "timestamp": "2026-12-19T04:16:26+00:00",
-      "country": "Panama",
-      "state": "",
-      "city": "Panama City",
-      "location_display": "Panama City, Panama",
-      "url": "https://www.dvidshub.net/image/10169382/defense-health-cooperation-gastro-endoscopy-team-holds-after-action-review-hospital-santo-tomas",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10169382/122x92_q95.jpg",
-      "keywords": [
-        "Medical",
-        "Panama",
-        "JSCG-P",
-        "DHC"
-      ],
-      "credit": "PFC Oshon Trowbridge",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [
-        "SOUTHCOM"
-      ],
-      "hours_old": 11.81456293111111,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10169381",
-      "title": "Defense Health Cooperation Gastro/Endoscopy team holds after action review at Hospital Santo Tomas",
-      "description": "U.S. Airmen assigned to the Joint Security Cooperation...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "U.S. Southern Command",
-      "date_published": "Dec 19, 2026 04:16 UTC",
-      "timestamp": "2026-12-19T04:16:26+00:00",
-      "country": "Panama",
-      "state": "",
-      "city": "Panama City",
-      "location_display": "Panama City, Panama",
-      "url": "https://www.dvidshub.net/image/10169381/defense-health-cooperation-gastro-endoscopy-team-holds-after-action-review-hospital-santo-tomas",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10169381/122x92_q95.jpg",
-      "keywords": [
-        "Medical",
-        "Panama",
-        "JSCG-P",
-        "DHC"
-      ],
-      "credit": "PFC Oshon Trowbridge",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [
-        "SOUTHCOM"
-      ],
-      "hours_old": 11.81456293527778,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10169374",
-      "title": "Defense Health Cooperation Gastro/Endoscopy team holds after action review at Hospital Santo Tomas",
-      "description": "U.S. Army Lt. Col. Ronald Anderson, left, a...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "U.S. Southern Command",
-      "date_published": "Dec 19, 2026 04:16 UTC",
-      "timestamp": "2026-12-19T04:16:25+00:00",
-      "country": "Panama",
-      "state": "",
-      "city": "Panama City",
-      "location_display": "Panama City, Panama",
-      "url": "https://www.dvidshub.net/image/10169374/defense-health-cooperation-gastro-endoscopy-team-holds-after-action-review-hospital-santo-tomas",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10169374/122x92_q95.jpg",
-      "keywords": [
-        "Medical",
-        "Panama",
-        "JSCG-P",
-        "DHC"
-      ],
-      "credit": "PFC Oshon Trowbridge",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [
-        "SOUTHCOM"
-      ],
-      "hours_old": 11.814840716388888,
+      "hours_old": 16.327263025277777,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -722,7 +1223,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 13.509101218055557,
+      "hours_old": 18.048920435555555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -749,7 +1250,7 @@
       "duration": 10,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 14.120845572222223,
+      "hours_old": 18.660679078333335,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -776,7 +1277,7 @@
       "duration": 11,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 14.13223445138889,
+      "hours_old": 18.67206795472222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -803,7 +1304,7 @@
       "duration": 10,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 14.142234446388889,
+      "hours_old": 18.68206794833333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -830,7 +1331,7 @@
       "duration": 6,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 14.156956693055555,
+      "hours_old": 18.696790195,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -857,7 +1358,7 @@
       "duration": 13,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 14.1658455675,
+      "hours_old": 18.705679071944445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -884,7 +1385,7 @@
       "duration": 7,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 14.185290021111111,
+      "hours_old": 18.72512353388889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -911,7 +1412,7 @@
       "duration": 10,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 14.199178919444446,
+      "hours_old": 18.73901242861111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -940,7 +1441,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 16.133204209166667,
+      "hours_old": 20.67311796138889,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -972,7 +1473,7 @@
       "duration": 48,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 16.378063878611112,
+      "hours_old": 20.91786749111111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1004,7 +1505,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 16.426259690277778,
+      "hours_old": 20.96617341416667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1036,7 +1537,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 16.95715676388889,
+      "hours_old": 21.49697596416667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1068,7 +1569,7 @@
       "duration": 41,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 17.037529608055557,
+      "hours_old": 21.57726329694444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1100,7 +1601,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 17.053823419166665,
+      "hours_old": 21.593642644722223,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1132,7 +1633,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 17.314549674166667,
+      "hours_old": 21.85436014777778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1164,7 +1665,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 17.324827448055558,
+      "hours_old": 21.86463792027778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1196,7 +1697,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 17.33093855472222,
+      "hours_old": 21.87074902222222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1228,7 +1729,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 17.347605233055553,
+      "hours_old": 21.887415708333332,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1255,7 +1756,7 @@
       "duration": 155,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 17.48139719611111,
+      "hours_old": 22.02120080527778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1287,7 +1788,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 18.46744386972222,
+      "hours_old": 23.007198745,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1319,7 +1820,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.702605185,
+      "hours_old": 23.24241563611111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1351,7 +1852,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.702605188333333,
+      "hours_old": 23.242415640833336,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1383,7 +1884,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.702605192222222,
+      "hours_old": 23.242415646111112,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1415,7 +1916,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.702882973333335,
+      "hours_old": 23.242693428333332,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1447,7 +1948,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.702882976944444,
+      "hours_old": 23.242693432499998,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1479,7 +1980,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.703160758611112,
+      "hours_old": 23.242971216388888,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1511,7 +2012,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.703160761944442,
+      "hours_old": 23.242971220833336,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1543,7 +2044,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.70343854277778,
+      "hours_old": 23.24324900277778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1575,7 +2076,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.703438546666664,
+      "hours_old": 23.2432490075,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1607,7 +2108,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.70510513027778,
+      "hours_old": 23.24491555972222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1639,7 +2140,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.705105134444445,
+      "hours_old": 23.244915567777777,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1671,7 +2172,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.705105138333334,
+      "hours_old": 23.244915573333333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1703,7 +2204,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.705382920277778,
+      "hours_old": 23.245193356666665,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1735,7 +2236,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.705382924444447,
+      "hours_old": 23.245193361944445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1767,7 +2268,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.705382928333336,
+      "hours_old": 23.245193366944445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1799,7 +2300,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.705382932777777,
+      "hours_old": 23.245193371944445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1831,7 +2332,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.705660714444445,
+      "hours_old": 23.24547115472222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1863,7 +2364,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.705660718333334,
+      "hours_old": 23.245471160555557,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1895,7 +2396,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.705660721944444,
+      "hours_old": 23.245471165277777,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1927,7 +2428,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.705660725555557,
+      "hours_old": 23.245471170555554,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1959,7 +2460,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.705938507222225,
+      "hours_old": 23.245748953333333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1991,7 +2492,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.70593851138889,
+      "hours_old": 23.245748958611113,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2023,7 +2524,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.705938514444444,
+      "hours_old": 23.245748964166665,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2055,7 +2556,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.706216329166665,
+      "hours_old": 23.246026795000002,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2087,7 +2588,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 19.143729516944443,
+      "hours_old": 23.683474248055557,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2119,7 +2620,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 19.143729526666668,
+      "hours_old": 23.683474255,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2151,7 +2652,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 19.144007308611112,
+      "hours_old": 23.683752038055555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2183,7 +2684,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 19.144007311944446,
+      "hours_old": 23.68375204388889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2215,7 +2716,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 19.144285093055554,
+      "hours_old": 23.68402982638889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2247,7 +2748,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 19.144285096666664,
+      "hours_old": 23.68402983138889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2279,7 +2780,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 19.14428510027778,
+      "hours_old": 23.684029836388888,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2311,7 +2812,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 19.144562881388886,
+      "hours_old": 23.68430761861111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2343,7 +2844,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 19.144562885000003,
+      "hours_old": 23.684307628888888,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2375,7 +2876,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 19.14484066611111,
+      "hours_old": 23.68458541277778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2407,7 +2908,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 19.144840669444445,
+      "hours_old": 23.68458541722222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2439,7 +2940,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 19.145118450555557,
+      "hours_old": 23.68486320194444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2471,7 +2972,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 19.436332710277775,
+      "hours_old": 23.97608757111111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2501,7 +3002,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 19.776815397777778,
+      "hours_old": 24.316729169722223,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2533,7 +3034,7 @@
       "duration": 167,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 19.90778607138889,
+      "hours_old": 24.447589679722224,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2558,7 +3059,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 19.934315262777776,
+      "hours_old": 24.474228989166665,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2587,7 +3088,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 20.00466609861111,
+      "hours_old": 24.54442100138889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2614,7 +3115,7 @@
       "duration": 76,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 20.066974046944445,
+      "hours_old": 24.606707734444445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2643,7 +3144,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 20.155674009722222,
+      "hours_old": 24.69541868611111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2674,7 +3175,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 20.26621623111111,
+      "hours_old": 24.806026657222223,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2705,7 +3206,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 20.296494011944443,
+      "hours_old": 24.836304439444447,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2737,7 +3238,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 20.302049571111112,
+      "hours_old": 24.84185999916667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2768,7 +3269,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 20.321216227777775,
+      "hours_old": 24.8610266525,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2799,7 +3300,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 20.327327335277776,
+      "hours_old": 24.86713775888889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2830,7 +3331,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 20.332605109444444,
+      "hours_old": 24.872415531666665,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2861,7 +3362,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 20.393993994722223,
+      "hours_old": 24.93380441472222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2893,7 +3394,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 20.45632339888889,
+      "hours_old": 24.996142608611112,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -2924,7 +3425,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 20.63066058638889,
+      "hours_old": 25.17047099361111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2955,7 +3456,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 20.630660597222224,
+      "hours_old": 25.17047100388889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2986,7 +3487,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 20.630660603055556,
+      "hours_old": 25.170471011388887,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3017,7 +3518,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 20.630938385555556,
+      "hours_old": 25.170748795555554,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3048,7 +3549,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 20.63093838972222,
+      "hours_old": 25.170748801111113,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3079,7 +3580,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 20.63121617138889,
+      "hours_old": 25.17102658416667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3110,7 +3611,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 20.631216175000002,
+      "hours_old": 25.171026589166665,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3141,7 +3642,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 20.631216179166668,
+      "hours_old": 25.171026593888886,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3172,7 +3673,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 20.631493960555556,
+      "hours_old": 25.17130437666667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3204,7 +3705,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 20.653438435,
+      "hours_old": 25.193248854444445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3236,7 +3737,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 20.662605098055554,
+      "hours_old": 25.202415516111113,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3268,7 +3769,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 20.667605093888888,
+      "hours_old": 25.207415510833336,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3300,7 +3801,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 20.673438423333334,
+      "hours_old": 25.213248839166667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3332,7 +3833,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 20.685105085833335,
+      "hours_old": 25.224915500277778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3364,7 +3865,7 @@
       "commands": [
         "SOUTHCOM"
       ],
-      "hours_old": 20.755499473055554,
+      "hours_old": 25.295254363333335,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3389,7 +3890,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 20.784315283888887,
+      "hours_old": 25.32422902361111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3421,7 +3922,7 @@
       "duration": 86,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 20.843619426944443,
+      "hours_old": 25.383423037777778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3446,7 +3947,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 21.05014861,
+      "hours_old": 25.590062340277775,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -3471,7 +3972,7 @@
       "duration": 1908,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 21.12086270611111,
+      "hours_old": 25.660596321944443,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3501,7 +4002,7 @@
       "duration": 38,
       "aspect_ratio": "9:16",
       "commands": [],
-      "hours_old": 21.437251605833335,
+      "hours_old": 25.97698522083333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3532,7 +4033,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 21.790221796666664,
+      "hours_old": 26.329976712777775,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3563,38 +4064,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 21.825221680555554,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10167491",
-      "title": "Joint Trauma System modernizes trauma-data capability to support future combat casualty care",
-      "description": "A Navy Hospital Corpsman prepares a simulated blood...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "Defense Health Agency",
-      "date_published": "Dec 18, 2026 18:14 UTC",
-      "timestamp": "2026-12-18T18:14:57+00:00",
-      "country": "United States",
-      "state": "",
-      "city": "",
-      "location_display": "United States",
-      "url": "https://www.dvidshub.net/image/10167491/joint-trauma-system-modernizes-trauma-data-capability-support-future-combat-casualty-care",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10167491/122x92_q95.jpg",
-      "keywords": [
-        "trauma care",
-        "artificial intelligence",
-        "Joint Trauma System",
-        "BATDOK",
-        "SIMON"
-      ],
-      "credit": "",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [],
-      "hours_old": 21.839285067499997,
+      "hours_old": 26.364976566111114,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3626,7 +4096,7 @@
       "duration": 172,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 22.089452813333335,
+      "hours_old": 26.629256436944445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3657,32 +4127,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 22.285499415277776,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10168213",
-      "title": "Alaskan Command Conducts Reconnaissance for Operation COLONY GLACIER Closing Ceremony",
-      "description": "A wide scenic view displays Colony Glacier and the...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "Alaskan NORAD Region/Alaskan Command/11th Air Force",
-      "date_published": "Dec 18, 2026 17:44 UTC",
-      "timestamp": "2026-12-18T17:44:56+00:00",
-      "country": "United States",
-      "state": "Alaska",
-      "city": "Joint Base Elmendorf-Richardson",
-      "location_display": "Joint Base Elmendorf-Richardson, Alaska, United States",
-      "url": "https://www.dvidshub.net/image/10168213/alaskan-command-conducts-reconnaissance-operation-colony-glacier-closing-ceremony",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10168213/122x92_q95.jpg",
-      "keywords": [],
-      "credit": "MSgt Regina Smoke",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [],
-      "hours_old": 22.33956298861111,
+      "hours_old": 26.825254284166665,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3707,7 +4152,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 22.512999406944445,
+      "hours_old": 27.052754274722222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3737,7 +4182,7 @@
       "duration": 47,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 22.641678878611113,
+      "hours_old": 27.181512434444443,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3769,7 +4214,7 @@
       "duration": 495,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 23.635563902222223,
+      "hours_old": 28.175367519722222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3801,7 +4246,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 23.719593144444442,
+      "hours_old": 28.25950690777778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3832,7 +4277,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 23.755221614166665,
+      "hours_old": 28.2949764775,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3864,7 +4309,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 23.92621618638889,
+      "hours_old": 28.466026603888892,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3895,7 +4340,7 @@
       "duration": 360,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 24.152512060277775,
+      "hours_old": 28.692345522777778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3927,7 +4372,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 24.209388419444444,
+      "hours_old": 28.749143320277778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3952,7 +4397,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 24.242370825277778,
+      "hours_old": 28.78228455361111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3982,7 +4427,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 24.3784517125,
+      "hours_old": 28.918196540277776,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4011,7 +4456,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 24.37845171916667,
+      "hours_old": 28.918196548333334,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4040,37 +4485,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 24.378729501944445,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10167626",
-      "title": "Awards Ceremony at Naval Hospital Jacksonville \u2013 Dec. 18, 2026",
-      "description": "Hospital Corpsman 2nd Class Andrea Wenk, assigned to...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "Naval Hospital Jacksonville",
-      "date_published": "Dec 18, 2026 15:42 UTC",
-      "timestamp": "2026-12-18T15:42:35+00:00",
-      "country": "United States",
-      "state": "Florida",
-      "city": "Jacksonville",
-      "location_display": "Jacksonville, Florida, United States",
-      "url": "https://www.dvidshub.net/image/10167626/awards-ceremony-naval-hospital-jacksonville-dec-18-2026",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10167626/122x92_q95.jpg",
-      "keywords": [
-        "Navy medicine",
-        "Navy and Marine Corps Achievement Medal",
-        "corpsman",
-        "AWARDS & CEREMONIES"
-      ],
-      "credit": "Julie Lucas",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [],
-      "hours_old": 24.378729506666666,
+      "hours_old": 28.9184743325,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4100,7 +4515,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 24.766610551111114,
+      "hours_old": 29.306365420555554,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4133,7 +4548,7 @@
       "duration": 150,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 24.921418371666668,
+      "hours_old": 29.461152029444445,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -4165,7 +4580,7 @@
       "duration": 191,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 24.921696200833335,
+      "hours_old": 29.461429870555556,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -4190,7 +4605,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 25.004007233611112,
+      "hours_old": 29.54375198388889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4215,7 +4630,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 25.00400724361111,
+      "hours_old": 29.543751989999997,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4240,7 +4655,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 25.004285026666665,
+      "hours_old": 29.544029772499997,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4265,7 +4680,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 25.004285031111113,
+      "hours_old": 29.544029778333332,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4290,7 +4705,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 25.004285035000002,
+      "hours_old": 29.544029783333333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4315,7 +4730,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 25.004285038611112,
+      "hours_old": 29.544029788055553,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4340,7 +4755,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 25.004285042499998,
+      "hours_old": 29.544029792777778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4365,7 +4780,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 25.00716619083333,
+      "hours_old": 29.54692109,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4390,7 +4805,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 25.163277177222223,
+      "hours_old": 29.703032042500002,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4418,7 +4833,7 @@
       "duration": 127,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 25.769178743055555,
+      "hours_old": 30.309012206944445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4450,7 +4865,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 25.81661067972222,
+      "hours_old": 30.35636559472222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4479,7 +4894,7 @@
       "duration": 40,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 25.992251666388892,
+      "hours_old": 30.531985305,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4508,7 +4923,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 26.05744389111111,
+      "hours_old": 30.597198763333335,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4540,7 +4955,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 26.206879031944446,
+      "hours_old": 30.746698261388886,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4570,7 +4985,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 26.648555008333336,
+      "hours_old": 31.188309883611108,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4599,7 +5014,7 @@
       "duration": 71,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 26.667251614722222,
+      "hours_old": 31.20698523138889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4630,7 +5045,7 @@
       "duration": 67,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 26.667251620555557,
+      "hours_old": 31.20698523861111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4659,7 +5074,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 26.844871015555555,
+      "hours_old": 31.38478480277778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4688,7 +5103,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 29.56001214388889,
+      "hours_old": 34.09984562611111,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -4717,7 +5132,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 29.598623330555558,
+      "hours_old": 34.138456831111114,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -4751,7 +5166,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 29.611466571111112,
+      "hours_old": 34.151346490555554,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -4785,7 +5200,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 29.611744353611112,
+      "hours_old": 34.151624274166664,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -4819,7 +5234,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 29.611744357777777,
+      "hours_old": 34.15162427944445,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -4853,7 +5268,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 29.611744362222222,
+      "hours_old": 34.151624284166665,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -4887,7 +5302,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 29.611744371944447,
+      "hours_old": 34.15162430444445,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -4921,7 +5336,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 29.611744379444445,
+      "hours_old": 34.151624313611116,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -4955,7 +5370,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 29.61174438638889,
+      "hours_old": 34.15162432333333,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -4989,7 +5404,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 29.611744389444446,
+      "hours_old": 34.151624327499995,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -5023,7 +5438,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 29.611744393333332,
+      "hours_old": 34.15162433361111,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -5057,7 +5472,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 29.61174439638889,
+      "hours_old": 34.151624338333335,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -5092,7 +5507,7 @@
         "INDOPACOM",
         "CENTCOM"
       ],
-      "hours_old": 29.611815311944444,
+      "hours_old": 34.151729061666664,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -5126,7 +5541,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 29.61202214361111,
+      "hours_old": 34.15190207333333,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -5160,7 +5575,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 29.612022146666664,
+      "hours_old": 34.151902078055556,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -5194,7 +5609,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 29.612022153333335,
+      "hours_old": 34.151902086944446,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -5228,7 +5643,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 29.612022160833334,
+      "hours_old": 34.151902095555556,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -5262,7 +5677,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 29.612022177777778,
+      "hours_old": 34.151902121111114,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -5293,7 +5708,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 30.242999546944443,
+      "hours_old": 34.782754455833334,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5318,7 +5733,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 30.488688674722223,
+      "hours_old": 35.028568559166665,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5343,7 +5758,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 30.488688680000003,
+      "hours_old": 35.02856856861111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5368,7 +5783,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 30.488966461666667,
+      "hours_old": 35.02884635277778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5393,7 +5808,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 30.48896646472222,
+      "hours_old": 35.02884635722222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5418,7 +5833,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 30.488966475555554,
+      "hours_old": 35.02884636138889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5443,7 +5858,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 30.488966480000002,
+      "hours_old": 35.02884636611111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5468,7 +5883,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 30.488966482777776,
+      "hours_old": 35.02884637,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5493,7 +5908,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 30.488966485555554,
+      "hours_old": 35.02884637361111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5518,7 +5933,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 30.489244266388887,
+      "hours_old": 35.029124155,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5543,7 +5958,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 30.48924426972222,
+      "hours_old": 35.02912415944444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5568,7 +5983,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 30.489244273055554,
+      "hours_old": 35.02912416388889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5593,7 +6008,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 30.489244276111112,
+      "hours_old": 35.02912416805555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5618,7 +6033,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 30.489244279166666,
+      "hours_old": 35.029124171944446,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5643,7 +6058,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 30.489522059722223,
+      "hours_old": 35.029401953611114,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5668,7 +6083,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 30.4895220625,
+      "hours_old": 35.02940195722222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5693,7 +6108,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 30.48952206527778,
+      "hours_old": 35.02940196111111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5718,7 +6133,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 30.48952206861111,
+      "hours_old": 35.02940196555556,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5743,7 +6158,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 30.489522071388887,
+      "hours_old": 35.02940196916667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5768,32 +6183,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 30.48952207444444,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10167064",
-      "title": "USS Higgins (DDG 76) returns to Yokosuka",
-      "description": "Boatswain's Mate 2nd Class Hadassah King, a dockmaster...",
-      "type": "image",
-      "branch": "Navy",
-      "unit_name": "Commander, Fleet Activities Yokosuka",
-      "date_published": "Dec 18, 2026 09:35 UTC",
-      "timestamp": "2026-12-18T09:35:49+00:00",
-      "country": "Japan",
-      "state": "Kanagawa",
-      "city": "Yokosuka",
-      "location_display": "Yokosuka, Japan",
-      "url": "https://www.dvidshub.net/image/10167064/uss-higgins-ddg-76-returns-yokosuka",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10167064/122x92_q95.jpg",
-      "keywords": [],
-      "credit": "James Kimber",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [],
-      "hours_old": 30.489799776111113,
+      "hours_old": 35.029401973055556,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5818,7 +6208,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 30.489799854999998,
+      "hours_old": 35.029679754722224,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5843,7 +6233,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 30.48979985777778,
+      "hours_old": 35.02967975888889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5868,7 +6258,32 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 30.489799861111113,
+      "hours_old": 35.029679762777775,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10167064",
+      "title": "USS Higgins (DDG 76) returns to Yokosuka",
+      "description": "Boatswain's Mate 2nd Class Hadassah King, a dockmaster...",
+      "type": "image",
+      "branch": "Navy",
+      "unit_name": "Commander, Fleet Activities Yokosuka",
+      "date_published": "Dec 18, 2026 09:35 UTC",
+      "timestamp": "2026-12-18T09:35:49+00:00",
+      "country": "Japan",
+      "state": "Kanagawa",
+      "city": "Yokosuka",
+      "location_display": "Yokosuka, Japan",
+      "url": "https://www.dvidshub.net/image/10167064/uss-higgins-ddg-76-returns-yokosuka",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10167064/122x92_q95.jpg",
+      "keywords": [],
+      "credit": "James Kimber",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 35.029679771666665,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5893,7 +6308,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 30.490077641944445,
+      "hours_old": 35.02995754472222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5924,397 +6339,7 @@
       "duration": 60,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 31.733085083611112,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10167026",
-      "title": "Tri-Command bids farewell to ROK Chairman General Jin",
-      "description": "Republic of Korea Air Force Gen. Jin Yong-Sung, ROK...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "U.S. Forces Korea",
-      "date_published": "Dec 18, 2026 07:56 UTC",
-      "timestamp": "2026-12-18T07:56:38+00:00",
-      "country": "South Korea",
-      "state": "",
-      "city": "Camp Humphreys",
-      "location_display": "Camp Humphreys, South Korea",
-      "url": "https://www.dvidshub.net/image/10167026/tri-command-bids-farewell-rok-chairman-general-jin",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10167026/122x92_q95.jpg",
-      "keywords": [
-        "Farewell",
-        "USAG Camp Humphreys",
-        "Ceremony",
-        "South Korea"
-      ],
-      "credit": "SGT Daniela Lechuga",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [],
-      "hours_old": 32.1445629575,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10167024",
-      "title": "Tri-Command bids farewell to ROK Chairman General Jin",
-      "description": "Republic of Korea Air Force Gen. Jin Yong-Sung, ROK...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "U.S. Forces Korea",
-      "date_published": "Dec 18, 2026 07:56 UTC",
-      "timestamp": "2026-12-18T07:56:37+00:00",
-      "country": "South Korea",
-      "state": "",
-      "city": "Camp Humphreys",
-      "location_display": "Camp Humphreys, South Korea",
-      "url": "https://www.dvidshub.net/image/10167024/tri-command-bids-farewell-rok-chairman-general-jin",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10167024/122x92_q95.jpg",
-      "keywords": [
-        "Farewell",
-        "USAG Camp Humphreys",
-        "Ceremony",
-        "South Korea"
-      ],
-      "credit": "SGT Daniela Lechuga",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [],
-      "hours_old": 32.14484073916667,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10167021",
-      "title": "Tri-Command bids farewell to ROK Chairman General Jin",
-      "description": "Republic of Korea Air Force Gen. Jin Yong-Sung, ROK...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "U.S. Forces Korea",
-      "date_published": "Dec 18, 2026 07:56 UTC",
-      "timestamp": "2026-12-18T07:56:37+00:00",
-      "country": "South Korea",
-      "state": "",
-      "city": "Camp Humphreys",
-      "location_display": "Camp Humphreys, South Korea",
-      "url": "https://www.dvidshub.net/image/10167021/tri-command-bids-farewell-rok-chairman-general-jin",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10167021/122x92_q95.jpg",
-      "keywords": [
-        "Farewell",
-        "USAG Camp Humphreys",
-        "Ceremony",
-        "South Korea"
-      ],
-      "credit": "SGT Daniela Lechuga",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [],
-      "hours_old": 32.14484074222222,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10167018",
-      "title": "Tri-Command bids farewell to ROK Chairman General Jin",
-      "description": "Soldiers, Marines, Airmen, Sailors, Guardians, and...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "U.S. Forces Korea",
-      "date_published": "Dec 18, 2026 07:56 UTC",
-      "timestamp": "2026-12-18T07:56:37+00:00",
-      "country": "South Korea",
-      "state": "",
-      "city": "Camp Humphreys",
-      "location_display": "Camp Humphreys, South Korea",
-      "url": "https://www.dvidshub.net/image/10167018/tri-command-bids-farewell-rok-chairman-general-jin",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10167018/122x92_q95.jpg",
-      "keywords": [
-        "Farewell",
-        "USAG Camp Humphreys",
-        "Ceremony",
-        "South Korea"
-      ],
-      "credit": "SGT Daniela Lechuga",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [],
-      "hours_old": 32.144840745833335,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10167009",
-      "title": "Tri-Command bids farewell to ROK Chairman General Jin",
-      "description": "U.S. Army Gen. Xavier T. Brunson, commander of United...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "U.S. Forces Korea",
-      "date_published": "Dec 18, 2026 07:56 UTC",
-      "timestamp": "2026-12-18T07:56:37+00:00",
-      "country": "South Korea",
-      "state": "",
-      "city": "Camp Humphreys",
-      "location_display": "Camp Humphreys, South Korea",
-      "url": "https://www.dvidshub.net/image/10167009/tri-command-bids-farewell-rok-chairman-general-jin",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10167009/122x92_q95.jpg",
-      "keywords": [
-        "Farewell",
-        "USAG Camp Humphreys",
-        "Ceremony",
-        "South Korea"
-      ],
-      "credit": "SGT Daniela Lechuga",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [],
-      "hours_old": 32.14484075055555,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10167004",
-      "title": "Tri-Command bids farewell to ROK Chairman General Jin",
-      "description": "U.S. Army Gen. Xavier T. Brunson, commander of United...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "U.S. Forces Korea",
-      "date_published": "Dec 18, 2026 07:56 UTC",
-      "timestamp": "2026-12-18T07:56:37+00:00",
-      "country": "South Korea",
-      "state": "",
-      "city": "Camp Humphreys",
-      "location_display": "Camp Humphreys, South Korea",
-      "url": "https://www.dvidshub.net/image/10167004/tri-command-bids-farewell-rok-chairman-general-jin",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10167004/122x92_q95.jpg",
-      "keywords": [
-        "Farewell",
-        "USAG Camp Humphreys",
-        "Ceremony",
-        "South Korea"
-      ],
-      "credit": "SGT Daniela Lechuga",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [],
-      "hours_old": 32.144840754444445,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10167001",
-      "title": "Tri-Command bids farewell to ROK Chairman General Jin",
-      "description": "U.S. Army Gen. Xavier T. Brunson, commander of United...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "U.S. Forces Korea",
-      "date_published": "Dec 18, 2026 07:56 UTC",
-      "timestamp": "2026-12-18T07:56:37+00:00",
-      "country": "South Korea",
-      "state": "",
-      "city": "Camp Humphreys",
-      "location_display": "Camp Humphreys, South Korea",
-      "url": "https://www.dvidshub.net/image/10167001/tri-command-bids-farewell-rok-chairman-general-jin",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10167001/122x92_q95.jpg",
-      "keywords": [
-        "Farewell",
-        "USAG Camp Humphreys",
-        "Ceremony",
-        "South Korea"
-      ],
-      "credit": "SGT Daniela Lechuga",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [],
-      "hours_old": 32.1448407575,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10166998",
-      "title": "Tri-Command bids farewell to ROK Chairman General Jin",
-      "description": "Republic of Korea Air Force Gen. Jin Yong-Sung, ROK...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "U.S. Forces Korea",
-      "date_published": "Dec 18, 2026 07:56 UTC",
-      "timestamp": "2026-12-18T07:56:36+00:00",
-      "country": "South Korea",
-      "state": "",
-      "city": "Camp Humphreys",
-      "location_display": "Camp Humphreys, South Korea",
-      "url": "https://www.dvidshub.net/image/10166998/tri-command-bids-farewell-rok-chairman-general-jin",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10166998/122x92_q95.jpg",
-      "keywords": [
-        "Farewell",
-        "USAG Camp Humphreys",
-        "Ceremony",
-        "South Korea"
-      ],
-      "credit": "SGT Daniela Lechuga",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [],
-      "hours_old": 32.145118538055556,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10166970",
-      "title": "Tri-Command Honors Outgoing ROK JCS Chairman Gen. Jin Yong Sung",
-      "description": "Gen. Xavier T. Brunson, commander of United Nations...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "U.S. Forces Korea",
-      "date_published": "Dec 18, 2026 07:34 UTC",
-      "timestamp": "2026-12-18T07:34:06+00:00",
-      "country": "South Korea",
-      "state": "",
-      "city": "",
-      "location_display": "South Korea",
-      "url": "https://www.dvidshub.net/image/10166970/tri-command-honors-outgoing-rok-jcs-chairman-gen-jin-yong-sung",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10166970/122x92_q95.jpg",
-      "keywords": [],
-      "credit": "SGT Brendon Donahue",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [],
-      "hours_old": 32.520118510277776,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10166972",
-      "title": "Tri-Command Honors Outgoing ROK JCS Chairman Gen. Jin Yong Sung",
-      "description": "Gen. Xavier T. Brunson, commander of United Nations...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "U.S. Forces Korea",
-      "date_published": "Dec 18, 2026 07:33 UTC",
-      "timestamp": "2026-12-18T07:33:59+00:00",
-      "country": "South Korea",
-      "state": "",
-      "city": "",
-      "location_display": "South Korea",
-      "url": "https://www.dvidshub.net/image/10166972/tri-command-honors-outgoing-rok-jcs-chairman-gen-jin-yong-sung",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10166972/122x92_q95.jpg",
-      "keywords": [],
-      "credit": "SGT Brendon Donahue",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [],
-      "hours_old": 32.52206295194444,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10166971",
-      "title": "Tri-Command Honors Outgoing ROK JCS Chairman Gen. Jin Yong Sung",
-      "description": "Gen. Xavier T. Brunson, commander of United Nations...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "U.S. Forces Korea",
-      "date_published": "Dec 18, 2026 07:33 UTC",
-      "timestamp": "2026-12-18T07:33:36+00:00",
-      "country": "South Korea",
-      "state": "",
-      "city": "",
-      "location_display": "South Korea",
-      "url": "https://www.dvidshub.net/image/10166971/tri-command-honors-outgoing-rok-jcs-chairman-gen-jin-yong-sung",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10166971/122x92_q95.jpg",
-      "keywords": [],
-      "credit": "SGT Brendon Donahue",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [],
-      "hours_old": 32.52845187472222,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10166973",
-      "title": "Tri-Command Honors Outgoing ROK JCS Chairman Gen. Jin Yong Sung",
-      "description": "Gen. Xavier T. Brunson, commander of United Nations...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "U.S. Forces Korea",
-      "date_published": "Dec 18, 2026 07:33 UTC",
-      "timestamp": "2026-12-18T07:33:02+00:00",
-      "country": "South Korea",
-      "state": "",
-      "city": "",
-      "location_display": "South Korea",
-      "url": "https://www.dvidshub.net/image/10166973/tri-command-honors-outgoing-rok-jcs-chairman-gen-jin-yong-sung",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10166973/122x92_q95.jpg",
-      "keywords": [],
-      "credit": "SGT Brendon Donahue",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [],
-      "hours_old": 32.53789628277778,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10166974",
-      "title": "Tri-Command Honors Outgoing ROK JCS Chairman Gen. Jin Yong Sung",
-      "description": "Gen. Xavier T. Brunson, commander of United Nations...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "U.S. Forces Korea",
-      "date_published": "Dec 18, 2026 07:32 UTC",
-      "timestamp": "2026-12-18T07:32:53+00:00",
-      "country": "South Korea",
-      "state": "",
-      "city": "",
-      "location_display": "South Korea",
-      "url": "https://www.dvidshub.net/image/10166974/tri-command-honors-outgoing-rok-jcs-chairman-gen-jin-yong-sung",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10166974/122x92_q95.jpg",
-      "keywords": [],
-      "credit": "SGT Brendon Donahue",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [],
-      "hours_old": 32.540396279444444,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10166977",
-      "title": "Tri-Command Honors Outgoing ROK JCS Chairman Gen. Jin Yong Sung",
-      "description": "Outgoing Republic of Korea Joint Chiefs of Staff...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "U.S. Forces Korea",
-      "date_published": "Dec 18, 2026 07:32 UTC",
-      "timestamp": "2026-12-18T07:32:48+00:00",
-      "country": "South Korea",
-      "state": "",
-      "city": "",
-      "location_display": "South Korea",
-      "url": "https://www.dvidshub.net/image/10166977/tri-command-honors-outgoing-rok-jcs-chairman-gen-jin-yong-sung",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10166977/122x92_q95.jpg",
-      "keywords": [],
-      "credit": "SGT Brendon Donahue",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [],
-      "hours_old": 32.54178516444445,
+      "hours_old": 36.27281875194444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6346,7 +6371,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 32.71584541666667,
+      "hours_old": 37.2556788825,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -6378,7 +6403,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 32.91132351277778,
+      "hours_old": 37.451142752500004,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6409,7 +6434,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 33.18466618138889,
+      "hours_old": 37.72442108166667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6438,7 +6463,7 @@
       "commands": [
         "SOUTHCOM"
       ],
-      "hours_old": 36.87086281083334,
+      "hours_old": 41.41059645833334,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6467,7 +6492,7 @@
       "duration": 188,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 37.49917877972222,
+      "hours_old": 42.039012227499995,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6494,7 +6519,7 @@
       "duration": 129,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 37.77001211861111,
+      "hours_old": 42.30984559388889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6523,7 +6548,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 38.46744414277778,
+      "hours_old": 43.00719909666666,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6554,7 +6579,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 39.271259737777775,
+      "hours_old": 43.81117348083334,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6585,7 +6610,7 @@
       "duration": 94,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 39.52000835388889,
+      "hours_old": 44.059811973611104,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -6612,7 +6637,7 @@
       "duration": 72,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 39.719473915277774,
+      "hours_old": 44.25920756166666,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6642,7 +6667,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 40.97348201027778,
+      "hours_old": 45.513395770555555,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -6674,7 +6699,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 41.74799011361111,
+      "hours_old": 46.287809333333335,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6706,7 +6731,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 42.066323462499994,
+      "hours_old": 46.60614268777778,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -6734,7 +6759,7 @@
       "duration": 2917,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 42.61002946666667,
+      "hours_old": 47.149763111666665,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6761,7 +6786,7 @@
       "duration": 59,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 42.75030720472222,
+      "hours_old": 47.29004083861111,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -6788,7 +6813,7 @@
       "duration": 69,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 42.75030721111111,
+      "hours_old": 47.29004084666667,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -6815,7 +6840,7 @@
       "duration": 59,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 42.7708627725,
+      "hours_old": 47.31059640944444,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -6842,7 +6867,7 @@
       "duration": 143,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 43.404196121388885,
+      "hours_old": 47.94392976388889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6869,7 +6894,7 @@
       "duration": 153,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 43.40419612833333,
+      "hours_old": 47.94392977138889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6897,7 +6922,7 @@
       "duration": 175,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 44.04697389527778,
+      "hours_old": 48.58670753638889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6925,7 +6950,7 @@
       "duration": 8,
       "aspect_ratio": "9:16",
       "commands": [],
-      "hours_old": 44.05058497083333,
+      "hours_old": 48.5903186,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6955,7 +6980,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 44.06549954055556,
+      "hours_old": 48.60525444777778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6986,7 +7011,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 44.06799946555556,
+      "hours_old": 48.607754353333334,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7018,7 +7043,7 @@
       "duration": 182,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 44.16306388555555,
+      "hours_old": 48.70286749916667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7049,7 +7074,7 @@
       "duration": 239,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 44.330530951944446,
+      "hours_old": 48.87029887416667,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -7079,7 +7104,7 @@
       "duration": 89,
       "aspect_ratio": "9:16",
       "commands": [],
-      "hours_old": 44.33636429361111,
+      "hours_old": 48.87613221749999,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -7104,7 +7129,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 44.62077726388888,
+      "hours_old": 49.16053215722222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7133,7 +7158,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 44.86438836861111,
+      "hours_old": 49.404143259444446,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7162,7 +7187,7 @@
       "duration": 174,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 44.893362753055555,
+      "hours_old": 49.43309638361111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7187,7 +7212,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 45.19661069888889,
+      "hours_old": 49.736365613888886,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7216,7 +7241,7 @@
       "duration": 6749,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 45.21584542555556,
+      "hours_old": 49.75567890111111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7248,7 +7273,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 45.26437901027778,
+      "hours_old": 49.8041982325,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7275,7 +7300,7 @@
       "duration": 335,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 46.05251220388889,
+      "hours_old": 50.59234570944444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7306,7 +7331,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 46.50570422333334,
+      "hours_old": 51.045617980833335,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7337,7 +7362,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 46.926259887777775,
+      "hours_old": 51.46617367277778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7367,7 +7392,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 46.98216615805555,
+      "hours_old": 51.52192105277778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7398,7 +7423,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 47.273545705,
+      "hours_old": 51.81336493666667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7429,7 +7454,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 47.33625974611111,
+      "hours_old": 51.87617349194444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7461,7 +7486,7 @@
       "duration": 121,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 47.37139728305556,
+      "hours_old": 51.91120091388889,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -7486,7 +7511,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 47.50959313777778,
+      "hours_old": 52.049506899166666,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7514,7 +7539,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 47.75716617361111,
+      "hours_old": 52.296921071388894,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7545,7 +7570,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 47.95911067388889,
+      "hours_old": 52.49886558638889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7577,7 +7602,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 48.17966616722222,
+      "hours_old": 52.71942106416667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7608,7 +7633,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 48.781610666944445,
+      "hours_old": 53.321365577499996,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7633,7 +7658,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 49.31987088277778,
+      "hours_old": 53.85978463666666,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7665,7 +7690,7 @@
       "duration": 75,
       "aspect_ratio": "9:16",
       "commands": [],
-      "hours_old": 49.39806389472223,
+      "hours_old": 53.937867510833335,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7692,7 +7717,7 @@
       "duration": 62,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 49.6108454375,
+      "hours_old": 54.15067891527778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7717,38 +7742,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 49.942166371666666,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "video:1033629",
-      "title": "AFN Tries: Christmas Markets",
-      "description": "U.S. Air Force Senior Airman Dominique Ingram, AFN Kaiserslautern broadcast specialist, shares what activities are available at the Christmas market in Kaiserslautern, Germany, Dec. 15, 2026. Christmas markets are a European tradition that brings communities together for the holidays. (U.S. Air Force video by Senior Airman Ayden Worley)",
-      "type": "video",
-      "branch": "Joint",
-      "unit_name": "AFN Kaiserslautern",
-      "date_published": "Dec 17, 2026 13:58 UTC",
-      "timestamp": "2026-12-17T13:58:35+00:00",
-      "country": "Germany",
-      "state": "Rheinland-Pfalz",
-      "city": "Kaiserslautern",
-      "location_display": "Kaiserslautern, Germany",
-      "url": "https://www.dvidshub.net/video/1033629/afn-tries-christmas-markets",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2612/1033629/DOD_112224092.0000013/122x92_q95.jpg",
-      "keywords": [
-        "Europe",
-        "Christmas",
-        "holidays",
-        "CHRISTMAS MARKETS",
-        "Germany"
-      ],
-      "credit": "SrA Ayden Worley",
-      "duration": 60,
-      "aspect_ratio": "16:9",
-      "commands": [],
-      "hours_old": 50.11225189666666,
+      "hours_old": 54.48192132833333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7780,7 +7774,7 @@
       "duration": 88,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 50.77086284805556,
+      "hours_old": 55.310596519722225,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7812,7 +7806,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 50.82625979416667,
+      "hours_old": 55.366173556666666,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7840,39 +7834,7 @@
       "duration": 454,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 52.23584543027778,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "video:1033428",
-      "title": "AFN Go Spot",
-      "description": "A 30-second spot to tune into the AFN Go app for the most recent top hits, news, sports, and up-to-date information from different radio stations across Europe and the Pacific. Listeners can find the app in the Apple App and Google Play stores for free. (U.S. Air Force video by Senior Airman Reese Page)",
-      "type": "video",
-      "branch": "Joint",
-      "unit_name": "AFN Kaiserslautern",
-      "date_published": "Dec 17, 2026 09:32 UTC",
-      "timestamp": "2026-12-17T09:32:09+00:00",
-      "country": "Germany",
-      "state": "Rheinland-Pfalz",
-      "city": "Kaiserslautern",
-      "location_display": "Kaiserslautern, Germany",
-      "url": "https://www.dvidshub.net/video/1033428/afn-go-spot",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2612/1033428/DOD_112220708.0000005/122x92_q95.jpg",
-      "keywords": [
-        "DJs",
-        "PLAYLIST",
-        "AFN GO",
-        "Radio",
-        "fitness",
-        "tune in"
-      ],
-      "credit": "SrA Reese Page",
-      "duration": 30,
-      "aspect_ratio": "16:9",
-      "commands": [],
-      "hours_old": 54.552807458611106,
+      "hours_old": 56.77567890694444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7903,7 +7865,7 @@
       "duration": 143,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 57.80223439111111,
+      "hours_old": 62.34206787944445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7934,7 +7896,7 @@
       "duration": 60,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 57.803067704444445,
+      "hours_old": 62.342901188055556,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7965,7 +7927,7 @@
       "duration": 60,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 57.80417882361111,
+      "hours_old": 62.34401230861111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7994,7 +7956,7 @@
       "duration": 60,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 59.76445660638889,
+      "hours_old": 64.30429009333334,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -8025,7 +7987,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 60.169656824166665,
+      "hours_old": 64.70947605805556,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -8053,7 +8015,7 @@
       "duration": 29,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 60.82808505333333,
+      "hours_old": 65.36781871555556,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -8081,7 +8043,7 @@
       "duration": 208,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 60.82808505722222,
+      "hours_old": 65.36781872027778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -8109,7 +8071,7 @@
       "duration": 61,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 60.828362823888895,
+      "hours_old": 65.36809648333333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -8139,7 +8101,7 @@
       "duration": 29,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 60.8283628275,
+      "hours_old": 65.36809648833334,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -8166,7 +8128,7 @@
       "duration": 145,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 61.92169629527778,
+      "hours_old": 66.46142998805556,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -8197,7 +8159,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 61.99640106305555,
+      "hours_old": 66.53623455305555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -8229,7 +8191,7 @@
       "duration": 460,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 62.520253160833335,
+      "hours_old": 67.06002108222222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -8254,7 +8216,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 63.17542658,
+      "hours_old": 67.71534036944445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -8286,7 +8248,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 63.659101247500004,
+      "hours_old": 68.19892047527779,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -8314,7 +8276,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 65.44355515555556,
+      "hours_old": 69.98331007583333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -8344,7 +8306,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 65.85292652833334,
+      "hours_old": 70.39284030638889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -8369,7 +8331,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 65.94348207638889,
+      "hours_old": 70.48339585194444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -8398,7 +8360,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 66.24452567972223,
+      "hours_old": 70.78430263277778,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -8427,7 +8389,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 66.244525685,
+      "hours_old": 70.78430264083333,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -8456,7 +8418,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 66.24452568916666,
+      "hours_old": 70.78430264694445,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -8485,7 +8447,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 66.24480344694445,
+      "hours_old": 70.78458039,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -8515,7 +8477,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 66.58542651472222,
+      "hours_old": 71.12534028888889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -8543,7 +8505,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 67.14299963472222,
+      "hours_old": 71.68275457583333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -8576,7 +8538,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 67.33584559111111,
+      "hours_old": 71.8756791125,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -8608,7 +8570,7 @@
       "duration": 364,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 67.43806391805556,
+      "hours_old": 71.97786754027778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -8635,7 +8597,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 67.6707773961111,
+      "hours_old": 72.2105323213889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -8666,7 +8628,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 69.1375295475,
+      "hours_old": 73.67726322,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -8693,7 +8655,7 @@
       "duration": 460,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 69.31917879083333,
+      "hours_old": 73.85901226777777,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -8720,7 +8682,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 69.77431537722222,
+      "hours_old": 74.31422914333332,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -8745,7 +8707,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 70.30383294416667,
+      "hours_old": 74.84358786805555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -8779,7 +8741,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 70.34966629055556,
+      "hours_old": 74.88942121722224,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -8808,7 +8770,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 70.57001213111111,
+      "hours_old": 75.10984561,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -8840,7 +8802,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 70.73014872361111,
+      "hours_old": 75.2700624925,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -8865,7 +8827,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 70.80959316305555,
+      "hours_old": 75.34950693083334,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -8896,7 +8858,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 70.86077749416667,
+      "hours_old": 75.4005324875,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -8928,7 +8890,7 @@
       "duration": 81,
       "aspect_ratio": "9:16",
       "commands": [],
-      "hours_old": 71.85419617222222,
+      "hours_old": 76.39392983666666,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -8957,7 +8919,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 71.87938848222223,
+      "hours_old": 76.41914340027778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -8988,7 +8950,7 @@
       "duration": 53,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 72.51419622027778,
+      "hours_old": 77.05392989333333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9018,7 +8980,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 72.63216637611112,
+      "hours_old": 77.17192135583333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9043,7 +9005,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 72.97049960666666,
+      "hours_old": 77.51025452916667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9075,7 +9037,7 @@
       "duration": 162,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 73.40251213666666,
+      "hours_old": 77.94234561722223,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9108,7 +9070,7 @@
       "duration": 184,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 74.09364075361111,
+      "hours_old": 78.63337445222223,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9142,7 +9104,7 @@
       "duration": 407,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 74.14780739944445,
+      "hours_old": 78.68754109083334,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -9176,7 +9138,7 @@
       "duration": 138,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 74.30364072555555,
+      "hours_old": 78.84337441583334,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -9206,7 +9168,7 @@
       "duration": 30,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 78.59641853833334,
+      "hours_old": 83.13615223833334,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9233,7 +9195,7 @@
       "duration": 7,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 79.93169623277777,
+      "hours_old": 84.47142991083334,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9260,7 +9222,7 @@
       "duration": 7,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 79.9333630036111,
+      "hours_old": 84.473096695,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9287,7 +9249,7 @@
       "duration": 9,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 79.9372517975,
+      "hours_old": 84.47698547805555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9314,7 +9276,7 @@
       "duration": 9,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 79.93836298805554,
+      "hours_old": 84.47809668944446,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9341,7 +9303,7 @@
       "duration": 15,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 79.94002957111111,
+      "hours_old": 84.47976324999999,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9368,7 +9330,7 @@
       "duration": 5,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 79.94197402777777,
+      "hours_old": 84.48170771083333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9395,7 +9357,7 @@
       "duration": 8,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 79.94641846833333,
+      "hours_old": 84.48615215,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9422,7 +9384,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 82.04042656444445,
+      "hours_old": 86.5803403513889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9453,7 +9415,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 86.45153764722222,
+      "hours_old": 90.99145142666667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9481,7 +9443,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 88.01792667666666,
+      "hours_old": 92.55784049527777,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9513,7 +9475,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 89.58411084333333,
+      "hours_old": 94.1238657786111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9545,7 +9507,39 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 90.2316107513889,
+      "hours_old": 94.77136569555556,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "news:581534",
+      "title": "NAS JRB New Orleans\u2019 Aviation Arbor Named 2026 Military RV Park of the Year",
+      "description": "Naval Air Station Joint Reserve Base (NAS JRB) New Orleans Morale, Welfare and Recreation (MWR) Aviation Arbor Recreational Vehicle (RV) Park was recognized as the Special Military Active Recreational Travelers (SMART) 2026 Small Military RV Park of the Year at an award presentation onboard the installation, Dec. 14, 2026. SMART, a national not-for-profit veterans\u2019 organization of RV owners and enthusiasts, presents the annual award in small, medium and large park categories.",
+      "type": "news",
+      "branch": "Joint",
+      "unit_name": "Naval Air Station Joint Reserve Base New Orleans",
+      "date_published": "Dec 15, 2026 21:41 UTC",
+      "timestamp": "2026-12-15T21:41:02+00:00",
+      "country": "United States",
+      "state": "Louisiana",
+      "city": "Belle Chasse",
+      "location_display": "Belle Chasse, Louisiana, United States",
+      "url": "https://www.dvidshub.net/news/581534/nas-jrb-new-orleans-aviation-arbor-named-2026-military-rv-park-year",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10160294/122x92_q95.jpg",
+      "keywords": [
+        "Navy Installations Command (CNIC)",
+        "Navy Region Southeast",
+        "Campground",
+        "RV Park",
+        "Naval Air Station JRB New Orleans",
+        "Morale Welfare and Recreation"
+      ],
+      "credit": "Garrett Dipuma",
+      "duration": "",
+      "aspect_ratio": "",
+      "commands": [],
+      "hours_old": 94.94414361805555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9577,7 +9571,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 90.61854572083334,
+      "hours_old": 95.15836495694444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9607,38 +9601,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 91.0585552036111,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "news:581531",
-      "title": "ILLINOIS ESGR EXPANDS ENGAGEMENT AND SUPPORT INITIATIVES FOR SERVICE MEMBERS AND EMPLOYERS STATEWIDE",
-      "description": "New streamlined digital access, educational briefings, and recognition programs strengthen partnerships between civilian workplaces and reserve component personnel.",
-      "type": "news",
-      "branch": "Joint",
-      "unit_name": "Joint Force Headquarters - Illinois National Guard Public Affairs",
-      "date_published": "Dec 15, 2026 20:52 UTC",
-      "timestamp": "2026-12-15T20:52:24+00:00",
-      "country": "United States",
-      "state": "Illinois",
-      "city": "Springfield",
-      "location_display": "Springfield, Illinois, United States",
-      "url": "https://www.dvidshub.net/news/581531/illinois-esgr-expands-engagement-and-support-initiatives-service-members-and-employers-statewide",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10160115/122x92_q95.jpg",
-      "keywords": [
-        "Employer Support",
-        "National Guard",
-        "Illinois",
-        "ESGR",
-        "Reserves"
-      ],
-      "credit": "LTC Bradford Leighton",
-      "duration": "",
-      "aspect_ratio": "",
-      "commands": [],
-      "hours_old": 91.21494418666667,
+      "hours_old": 95.5983101525,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9665,7 +9628,7 @@
       "duration": 124,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 91.48584552944443,
+      "hours_old": 96.0256790325,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9692,7 +9655,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 91.52848216277778,
+      "hours_old": 96.06839597138888,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9723,7 +9686,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 91.65570436638889,
+      "hours_old": 96.19561815888889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9752,7 +9715,7 @@
       "duration": 125,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 91.75558515194444,
+      "hours_old": 96.29531883805555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9786,7 +9749,7 @@
       "duration": 242,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 91.91614067083333,
+      "hours_old": 96.45587434694444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9818,7 +9781,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 92.18855521333333,
+      "hours_old": 96.72831016527778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9845,7 +9808,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 92.48376001472222,
+      "hours_old": 97.02367383472222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9872,7 +9835,32 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 92.6284820975,
+      "hours_old": 97.16839587888889,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "news:581519",
+      "title": "A different mission, the same commitment to serve",
+      "description": "A medical diagnosis may change a Soldier\u2019s mission, but it doesn\u2019t take away their desire to serve.\nA cancer diagnosis changed Spc. Ana Martinez\u2019s life, but it didn\u2019t change her desire to serve. While assigned to the Soldier Recovery Unit and undergoing treatment, Martinez found another way to make a difference by helping military families through Operation Spartan Spirit. Her story is a reminder that even when a Soldier\u2019s mission changes, there are still opportunities to serve, support others, ...",
+      "type": "news",
+      "branch": "Joint",
+      "unit_name": "Carl R. Darnall Army Medical Center",
+      "date_published": "Dec 15, 2026 19:14 UTC",
+      "timestamp": "2026-12-15T19:14:11+00:00",
+      "country": "United States",
+      "state": "Texas",
+      "city": "Fort Hood",
+      "location_display": "Fort Hood, Texas, United States",
+      "url": "https://www.dvidshub.net/news/581519/different-mission-same-commitment-serve",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10159794/122x92_q95.jpg",
+      "keywords": [],
+      "credit": "Frank Minnie",
+      "duration": "",
+      "aspect_ratio": "",
+      "commands": [],
+      "hours_old": 97.39164360777777,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9903,7 +9891,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 93.16966639083333,
+      "hours_old": 97.70942136638888,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9933,7 +9921,7 @@
       "duration": 127,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 93.2375295413889,
+      "hours_old": 97.7772632125,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9958,7 +9946,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 93.45712880277779,
+      "hours_old": 97.99691831666668,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -9990,7 +9978,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 93.46661078027778,
+      "hours_old": 98.00636573111112,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -10022,7 +10010,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 94.09091458194445,
+      "hours_old": 98.6306915411111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -10054,7 +10042,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 94.0923034761111,
+      "hours_old": 98.63208043694445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -10081,7 +10069,7 @@
       "duration": 74,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 94.23752958777777,
+      "hours_old": 98.77726327222223,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -10112,7 +10100,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 94.27326795166667,
+      "hours_old": 98.81308719027778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -10137,7 +10125,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 94.46153766083334,
+      "hours_old": 99.00145144416666,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -10168,7 +10156,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 94.73688856805555,
+      "hours_old": 99.2766435175,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -10202,7 +10190,7 @@
       "commands": [
         "SOUTHCOM"
       ],
-      "hours_old": 95.33605524194445,
+      "hours_old": 99.8758101936111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -10227,38 +10215,8 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 96.08688858222223,
+      "hours_old": 100.62664353472223,
       "is_deployment": true,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "news:581481",
-      "title": "Bridging the Gap: Operations Officers Gather for Annual Symposium",
-      "description": "Sixty-seven operations officers and other personnel representing the MEPS gathered in Rosemont, Illinois, for the three-day OPSO Symposium to learn from headquarters, subject matter experts and each other December 8-10.",
-      "type": "news",
-      "branch": "Joint",
-      "unit_name": "U.S. Military Entrance Processing Command",
-      "date_published": "Dec 15, 2026 15:48 UTC",
-      "timestamp": "2026-12-15T15:48:37+00:00",
-      "country": "United States",
-      "state": "Illinois",
-      "city": "Rosemont",
-      "location_display": "Rosemont, Illinois, United States",
-      "url": "https://www.dvidshub.net/news/581481/bridging-gap-operations-officers-gather-annual-symposium",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10159186/122x92_q95.jpg",
-      "keywords": [
-        "meps",
-        "usmepcom",
-        "opso",
-        "operations-officers"
-      ],
-      "credit": "Caelan Reinhart",
-      "duration": "",
-      "aspect_ratio": "",
-      "commands": [],
-      "hours_old": 96.27799974777778,
-      "is_deployment": false,
       "views": 0,
       "carriers": []
     },
@@ -10288,7 +10246,7 @@
       "duration": 119,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 96.48556774444445,
+      "hours_old": 101.02540124388888,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -10318,7 +10276,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 97.98487110361111,
+      "hours_old": 102.52478491694445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -10345,7 +10303,7 @@
       "commands": [
         "EUCOM"
       ],
-      "hours_old": 101.54558519305556,
+      "hours_old": 106.08531889027779,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -10372,7 +10330,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 104.66487103805555,
+      "hours_old": 109.20478483194445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -10403,7 +10361,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 111.43903773194444,
+      "hours_old": 115.97895154944445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -10428,7 +10386,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 112.34237111444445,
+      "hours_old": 116.88228493111112,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -10460,7 +10418,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 113.01465685944444,
+      "hours_old": 117.55447610361112,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -10492,7 +10450,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 113.73292660027778,
+      "hours_old": 118.27284039611112,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -10526,7 +10484,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 114.24848216944444,
+      "hours_old": 118.78839598444443,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -10556,7 +10514,7 @@
       "duration": 284,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 116.20028995805556,
+      "hours_old": 120.74012344944444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -10581,7 +10539,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 116.55542663777777,
+      "hours_old": 121.09534044638889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -10606,7 +10564,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 119.53687907472222,
+      "hours_old": 124.07669831666666,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -10633,7 +10591,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 119.76792665055555,
+      "hours_old": 124.30784046166667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -10665,7 +10623,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 120.52042664305556,
+      "hours_old": 125.06034045305556,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -10692,7 +10650,7 @@
       "duration": 228,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 130.0400296327778,
+      "hours_old": 134.57976332888887,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -10723,7 +10681,7 @@
       "duration": 252,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 131.94584170833335,
+      "hours_old": 136.4856453336111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -10755,7 +10713,7 @@
       "duration": 153,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 131.94584171861112,
+      "hours_old": 136.48564534638888,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -10780,7 +10738,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 134.08737111,
+      "hours_old": 138.62728492444444,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -10809,7 +10767,7 @@
       "duration": 10,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 14.12437129111111,
+      "hours_old": 18.66392644722222,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -10838,7 +10796,7 @@
       "duration": 11,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 14.135760193333333,
+      "hours_old": 18.675315350277778,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -10867,7 +10825,7 @@
       "duration": 10,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 14.145760200555555,
+      "hours_old": 18.68531535888889,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -10896,7 +10854,7 @@
       "duration": 6,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 14.160482428333333,
+      "hours_old": 18.70003758861111,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -10925,7 +10883,7 @@
       "duration": 13,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 14.169371322222222,
+      "hours_old": 18.708926484166668,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -10954,7 +10912,7 @@
       "duration": 7,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 14.188815772222222,
+      "hours_old": 18.728370935555557,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -10983,7 +10941,7 @@
       "duration": 10,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 14.20270466611111,
+      "hours_old": 18.742259830833333,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11012,7 +10970,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 29.649521956388888,
+      "hours_old": 34.18883293638889,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11041,7 +10999,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 29.649521966666665,
+      "hours_old": 34.188832948333335,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11070,7 +11028,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 29.649521972499997,
+      "hours_old": 34.188832954999995,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11099,7 +11057,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 29.649799754166665,
+      "hours_old": 34.189110738055554,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11128,7 +11086,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 29.649799757777775,
+      "hours_old": 34.18911074333334,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11157,7 +11115,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 29.647952641944446,
+      "hours_old": 34.18746966305555,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11186,7 +11144,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 29.647952656111112,
+      "hours_old": 34.187469675277775,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11215,7 +11173,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 29.660910872777777,
+      "hours_old": 34.20022185944445,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11244,7 +11202,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 29.66091087666667,
+      "hours_old": 34.200221864722224,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11273,7 +11231,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 29.66091088027778,
+      "hours_old": 34.20022186944444,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11302,7 +11260,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 29.661188661666667,
+      "hours_old": 34.20049965222222,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11334,7 +11292,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 31.851177506666666,
+      "hours_old": 36.39061119527778,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11366,7 +11324,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 31.85756640638889,
+      "hours_old": 36.397000095833334,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11398,7 +11356,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 31.864510856388886,
+      "hours_old": 36.4039445475,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11430,7 +11388,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 31.86978863777778,
+      "hours_old": 36.40922233055556,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11462,7 +11420,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 31.87423308638889,
+      "hours_old": 36.41366678083333,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11494,7 +11452,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 31.880899756388892,
+      "hours_old": 36.42033345222222,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11528,7 +11486,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 32.720459114444445,
+      "hours_old": 37.25988806722223,
       "is_deployment": true,
       "views": 0,
       "carriers": [
@@ -11560,7 +11518,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 32.756455315000004,
+      "hours_old": 37.29588902555555,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11592,7 +11550,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 32.76062198611111,
+      "hours_old": 37.30005569888889,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11624,7 +11582,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 32.79367754527778,
+      "hours_old": 37.33311125944444,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11656,7 +11614,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 32.7970108825,
+      "hours_old": 37.33644459805556,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11688,7 +11646,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 32.80034421888889,
+      "hours_old": 37.339777937777775,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11720,7 +11678,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 32.80312199972222,
+      "hours_old": 37.34255572027777,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11749,7 +11707,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 60.60063311194445,
+      "hours_old": 65.1399441038889,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11778,7 +11736,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 60.60063311583333,
+      "hours_old": 65.13994410888888,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11807,7 +11765,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 60.60063311972222,
+      "hours_old": 65.13994411361111,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11836,7 +11794,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 60.60063312333333,
+      "hours_old": 65.13994412027778,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11865,7 +11823,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 60.60063312666667,
+      "hours_old": 65.13994412527778,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11894,7 +11852,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 60.60091090805555,
+      "hours_old": 65.1402219075,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11923,7 +11881,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 60.600910919166665,
+      "hours_old": 65.14022191194445,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11952,7 +11910,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 60.60091092416667,
+      "hours_old": 65.14022191722222,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -11981,7 +11939,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 60.6009109275,
+      "hours_old": 65.14022192138889,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12010,7 +11968,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 60.60091093083334,
+      "hours_old": 65.14022192555555,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12039,7 +11997,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 60.60091093416667,
+      "hours_old": 65.14022192944444,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12068,7 +12026,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 60.601188715,
+      "hours_old": 65.14049971138888,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12097,7 +12055,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 60.601188718611105,
+      "hours_old": 65.14049971611111,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12126,7 +12084,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 60.601188721388894,
+      "hours_old": 65.14049972,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12155,7 +12113,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 60.60118872472223,
+      "hours_old": 65.14049972388888,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12184,7 +12142,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 60.60313317194444,
+      "hours_old": 65.14244417194445,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12213,7 +12171,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 60.60341095333334,
+      "hours_old": 65.14272195444445,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12242,7 +12200,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 60.60341095611111,
+      "hours_old": 65.14272195888888,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12271,7 +12229,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 60.603410959166666,
+      "hours_old": 65.14272196305556,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12300,7 +12258,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 60.6034109625,
+      "hours_old": 65.14272196722223,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12329,7 +12287,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 60.60341096583333,
+      "hours_old": 65.14272197277778,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12358,7 +12316,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 60.60341096944444,
+      "hours_old": 65.14272197777778,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12387,7 +12345,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 60.603688750555555,
+      "hours_old": 65.14299976083333,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12416,7 +12374,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 60.60368875527778,
+      "hours_old": 65.14299976555556,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12447,7 +12405,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 70.5739137675,
+      "hours_old": 75.11341317027778,
       "is_deployment": true,
       "views": 0,
       "carriers": [
@@ -12476,7 +12434,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 78.31489710583334,
+      "hours_old": 82.85441412666667,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12505,7 +12463,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 78.31517488833335,
+      "hours_old": 82.85469191027778,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12534,7 +12492,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 78.31517489222223,
+      "hours_old": 82.85469191611111,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12563,7 +12521,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 78.31517489583334,
+      "hours_old": 82.85469192111111,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12592,7 +12550,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 78.31517489972222,
+      "hours_old": 82.85469192666666,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12621,7 +12579,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 78.31517490305556,
+      "hours_old": 82.8546919375,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12654,7 +12612,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 80.79034422500001,
+      "hours_old": 85.32977794694445,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12687,7 +12645,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 80.79923311805557,
+      "hours_old": 85.33866684111112,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12720,7 +12678,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 80.81617756638889,
+      "hours_old": 85.35561129055554,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12750,7 +12708,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 80.82117757027778,
+      "hours_old": 85.36061129555556,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12780,7 +12738,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 80.82617757388888,
+      "hours_old": 85.36561130055556,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12810,7 +12768,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 80.83395535972221,
+      "hours_old": 85.37338908277776,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12840,7 +12798,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 80.83867758527778,
+      "hours_old": 85.37811130888889,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12870,7 +12828,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 80.84312203277777,
+      "hours_old": 85.38255575777778,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12900,7 +12858,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 80.8522887025,
+      "hours_old": 85.39172242888888,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12930,7 +12888,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 80.87201092944444,
+      "hours_old": 85.41144465722223,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12963,7 +12921,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 80.89728871055556,
+      "hours_old": 85.43672243944445,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -12996,7 +12954,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 80.91034427,
+      "hours_old": 85.449778,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -13025,7 +12983,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 85.17035542555556,
+      "hours_old": 89.70966643666668,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -13054,7 +13012,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 85.17341098444444,
+      "hours_old": 89.71272199666666,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -13083,7 +13041,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 85.17591098722222,
+      "hours_old": 89.7152220011111,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -13112,7 +13070,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 85.17979987916667,
+      "hours_old": 89.71911089416666,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -13141,7 +13099,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 85.1828554375,
+      "hours_old": 89.72216645416667,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -13170,7 +13128,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 85.18618877361111,
+      "hours_old": 89.72549979166666,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -13199,7 +13157,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 85.18896655472221,
+      "hours_old": 89.72827757388889,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -13228,7 +13186,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 85.2939665575,
+      "hours_old": 89.83327757777778,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -13257,7 +13215,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 85.29702211611111,
+      "hours_old": 89.83633313749999,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -13286,7 +13244,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 85.30063323027778,
+      "hours_old": 89.8399442525,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -13315,7 +13273,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 85.30368878916666,
+      "hours_old": 89.84299981250001,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -13344,7 +13302,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 85.45702212583333,
+      "hours_old": 89.99633315000001,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -13373,7 +13331,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 100.17674435138888,
+      "hours_old": 104.71605537666666,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -13402,7 +13360,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 100.17868879916666,
+      "hours_old": 104.71799982527777,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -13431,7 +13389,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 100.18063324666666,
+      "hours_old": 104.7199442738889,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -13460,7 +13418,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 100.1822999161111,
+      "hours_old": 104.72161094527777,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -13489,7 +13447,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 100.19368880805557,
+      "hours_old": 104.73299983888889,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -13523,7 +13481,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 102.3286776063889,
+      "hours_old": 106.86811133777778,
       "is_deployment": true,
       "views": 0,
       "carriers": [
@@ -13557,7 +13515,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 102.32867761055556,
+      "hours_old": 106.86811134333333,
       "is_deployment": true,
       "views": 0,
       "carriers": [
@@ -13591,7 +13549,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 102.33645539277778,
+      "hours_old": 106.87588912638888,
       "is_deployment": true,
       "views": 0,
       "carriers": [
@@ -13625,7 +13583,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 102.36701095416666,
+      "hours_old": 106.90644469055556,
       "is_deployment": true,
       "views": 0,
       "carriers": [
@@ -13659,7 +13617,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 102.63478873638888,
+      "hours_old": 107.17422247416667,
       "is_deployment": true,
       "views": 0,
       "carriers": [
@@ -13693,7 +13651,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 102.63506651777777,
+      "hours_old": 107.17450025888888,
       "is_deployment": true,
       "views": 0,
       "carriers": [
@@ -13727,7 +13685,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 102.63506652111111,
+      "hours_old": 107.17450026416667,
       "is_deployment": true,
       "views": 0,
       "carriers": [
@@ -13761,7 +13719,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 102.63506652527778,
+      "hours_old": 107.17450026972223,
       "is_deployment": true,
       "views": 0,
       "carriers": [
@@ -13795,7 +13753,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 102.63534430694445,
+      "hours_old": 107.17477805277777,
       "is_deployment": true,
       "views": 0,
       "carriers": [
@@ -13829,7 +13787,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 102.63534431027777,
+      "hours_old": 107.17477805722221,
       "is_deployment": true,
       "views": 0,
       "carriers": [
@@ -13863,7 +13821,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 102.63534431416667,
+      "hours_old": 107.17477806222223,
       "is_deployment": true,
       "views": 0,
       "carriers": [
@@ -13897,7 +13855,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 102.65006653944444,
+      "hours_old": 107.1895002888889,
       "is_deployment": true,
       "views": 0,
       "carriers": [
@@ -13931,7 +13889,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 102.65006654305554,
+      "hours_old": 107.18950029388888,
       "is_deployment": true,
       "views": 0,
       "carriers": [
@@ -13965,7 +13923,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 102.65006654694446,
+      "hours_old": 107.18950029861111,
       "is_deployment": true,
       "views": 0,
       "carriers": [
@@ -13999,7 +13957,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 102.65006655055556,
+      "hours_old": 107.18950030361111,
       "is_deployment": true,
       "views": 0,
       "carriers": [
@@ -14033,7 +13991,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 102.65034433222222,
+      "hours_old": 107.18977808611112,
       "is_deployment": true,
       "views": 0,
       "carriers": [
@@ -14067,7 +14025,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 102.65034433583332,
+      "hours_old": 107.18977809111111,
       "is_deployment": true,
       "views": 0,
       "carriers": [
@@ -14100,7 +14058,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 102.65034433916667,
+      "hours_old": 107.18977809527777,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -14133,7 +14091,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 102.65034434416665,
+      "hours_old": 107.18977810194444,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -14166,7 +14124,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 102.65034434833332,
+      "hours_old": 107.1897781075,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -14199,7 +14157,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 102.65062213083333,
+      "hours_old": 107.1900558913889,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -14232,7 +14190,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 102.65062213472221,
+      "hours_old": 107.19005589777778,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -14265,7 +14223,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 102.65062213861111,
+      "hours_old": 107.19005590305555,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -14298,7 +14256,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 102.6506221425,
+      "hours_old": 107.19005590805556,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -14331,7 +14289,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 102.65062214611112,
+      "hours_old": 107.19005591277778,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -14360,7 +14318,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 111.254063795,
+      "hours_old": 115.79358083472222,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -14389,7 +14347,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 111.25711935444444,
+      "hours_old": 115.79663639583333,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -14418,7 +14376,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 111.25989713527778,
+      "hours_old": 115.79941417833332,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -14447,7 +14405,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 111.26323047166666,
+      "hours_old": 115.80274751583333,
       "is_deployment": false,
       "views": 0,
       "carriers": [
