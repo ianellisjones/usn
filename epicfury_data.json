@@ -1,18 +1,33 @@
 {
-  "generated": "2026-12-21T12:35:35.806871+00:00",
+  "generated": "2026-12-21T20:08:28.149829+00:00",
   "news_count": 0,
-  "dvids_count": 23,
+  "dvids_count": 8,
   "news": [],
   "dvids": [
     {
-      "id": "image:10169426",
-      "title": "Flight Operations Aboard USS Theodore Roosevelt",
-      "desc": "A U.S. Sailor assigned to Nimitz-class aircraft carrier...",
-      "type": "image",
+      "id": "news:581924",
+      "title": "Joint Navy Team Leads Advanced Manufacturing Project Aboard USS Gerald R. Ford",
+      "desc": "Commander, Navy Regional Maintenance Center and Mid-Atlantic Regional Maintenance Center leads a joint-command effort to produce material to repair piping system aboard USS Gerald R. Ford (CVN 78).",
+      "type": "news",
+      "branch": "Navy",
+      "unit_name": "Mid-Atlantic Regional Maintenance Center (MARMC)",
+      "timestamp": "2026-12-21T18:23:08+00:00",
+      "url": "https://www.dvidshub.net/news/581924/joint-navy-team-leads-advanced-manufacturing-project-aboard-uss-gerald-r-ford",
+      "thumbnail_url": "",
+      "commands": [
+        "JOINT"
+      ],
+      "location_display": ""
+    },
+    {
+      "id": "video:1033979",
+      "title": "USS Ross Protestant Divine Services",
+      "desc": "U.S. Sailors play instruments during a protestant divine service on the mess decks aboard Arleigh Burke-class guided-missile destroyer USS Ross (DDG 71), Dec. 20, 2026. Ross is deployed to the U.S. 5th Fleet area of operations to support maritime security and stability in the Middle East. (U.S. Navy",
+      "type": "video",
       "branch": "Navy",
       "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
-      "timestamp": "2026-12-20T19:03:55+00:00",
-      "url": "https://www.dvidshub.net/image/10169426/flight-operations-aboard-uss-theodore-roosevelt",
+      "timestamp": "2026-12-21T15:25:47+00:00",
+      "url": "https://www.dvidshub.net/video/1033979/uss-ross-protestant-divine-services",
       "thumbnail_url": "",
       "commands": [
         "CENTCOM"
@@ -20,14 +35,14 @@
       "location_display": ""
     },
     {
-      "id": "image:10169394",
-      "title": "Flight Operations Aboard USS Theodore Roosevelt",
-      "desc": "Nimitz-class aircraft carrier USS Theodore Roosevelt...",
+      "id": "image:10170661",
+      "title": "Sea and Anchor Detail Aboard USS Gonzalez (DDG 66)",
+      "desc": "A U.S. Sailor records a bearing during sea and anchor...",
       "type": "image",
       "branch": "Navy",
       "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
-      "timestamp": "2026-12-20T19:03:55+00:00",
-      "url": "https://www.dvidshub.net/image/10169394/flight-operations-aboard-uss-theodore-roosevelt",
+      "timestamp": "2026-12-20T18:51:06+00:00",
+      "url": "https://www.dvidshub.net/image/10170661/sea-and-anchor-detail-aboard-uss-gonzalez-ddg-66",
       "thumbnail_url": "",
       "commands": [
         "CENTCOM"
@@ -35,14 +50,14 @@
       "location_display": ""
     },
     {
-      "id": "image:10169725",
-      "title": "Flight Operations Aboard USS Theodore Roosevelt",
-      "desc": "A U.S. Sailor assigned to Nimitz-class aircraft carrier...",
+      "id": "image:10170660",
+      "title": "Sea and Anchor Detail Aboard USS Gonzalez (DDG 66)",
+      "desc": "U.S. Sailors heave a mooring line during sea and anchor...",
       "type": "image",
       "branch": "Navy",
       "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
-      "timestamp": "2026-12-20T19:03:09+00:00",
-      "url": "https://www.dvidshub.net/image/10169725/flight-operations-aboard-uss-theodore-roosevelt",
+      "timestamp": "2026-12-20T18:51:06+00:00",
+      "url": "https://www.dvidshub.net/image/10170660/sea-and-anchor-detail-aboard-uss-gonzalez-ddg-66",
       "thumbnail_url": "",
       "commands": [
         "CENTCOM"
@@ -50,29 +65,14 @@
       "location_display": ""
     },
     {
-      "id": "image:10169724",
-      "title": "Flight Operations Aboard USS Theodore Roosevelt",
-      "desc": "An F/A-18E Super Hornet assigned to Strike Fighter...",
+      "id": "image:10170659",
+      "title": "Sea and Anchor Detail Aboard USS Gonzalez (DDG 66)",
+      "desc": "Two U.S. Sailors heave a mooring line during sea and...",
       "type": "image",
       "branch": "Navy",
       "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
-      "timestamp": "2026-12-20T19:03:09+00:00",
-      "url": "https://www.dvidshub.net/image/10169724/flight-operations-aboard-uss-theodore-roosevelt",
-      "thumbnail_url": "",
-      "commands": [
-        "CENTCOM"
-      ],
-      "location_display": ""
-    },
-    {
-      "id": "image:10169723",
-      "title": "Flight Operations Aboard USS Theodore Roosevelt",
-      "desc": "A U.S. Sailor stands watch on the flight deck of...",
-      "type": "image",
-      "branch": "Navy",
-      "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
-      "timestamp": "2026-12-20T19:03:09+00:00",
-      "url": "https://www.dvidshub.net/image/10169723/flight-operations-aboard-uss-theodore-roosevelt",
+      "timestamp": "2026-12-20T18:51:06+00:00",
+      "url": "https://www.dvidshub.net/image/10170659/sea-and-anchor-detail-aboard-uss-gonzalez-ddg-66",
       "thumbnail_url": "",
       "commands": [
         "CENTCOM"
