@@ -1,18 +1,33 @@
 {
-  "generated": "2026-12-21T23:22:06.201263+00:00",
+  "generated": "2026-12-22T12:24:37.589343+00:00",
   "news_count": 0,
-  "dvids_count": 14,
+  "dvids_count": 3,
   "news": [],
   "dvids": [
     {
-      "id": "image:10172934",
-      "title": "USS Delbert D. Black (DDG 119) Returns to Naval Station Mayport",
-      "desc": "261221-N-VC236-1058 JACKSONVILLE, Fla. (Dec. 21, 2026)...",
-      "type": "image",
+      "id": "news:581944",
+      "title": "USS Delbert D. Black (DDG 119) Returns to Mayport from Deployment",
+      "desc": "USS Delbert D. Black (DDG 119) returned to Naval Station Mayport, Florida, Dec. 21, 2026, following a 353-day deployment to the U.S. 5th and 6th Fleet areas of operation. During the deployment, the guided-missile destroyer supported maritime security and air and missile defense operations and traine",
+      "type": "news",
       "branch": "Navy",
       "unit_name": "Commander, Naval Surface Group Southeast",
-      "timestamp": "2026-12-21T20:59:14+00:00",
-      "url": "https://www.dvidshub.net/image/10172934/uss-delbert-d-black-ddg-119-returns-naval-station-mayport",
+      "timestamp": "2026-12-21T19:37:32+00:00",
+      "url": "https://www.dvidshub.net/news/581944/uss-delbert-d-black-ddg-119-returns-mayport-deployment",
+      "thumbnail_url": "",
+      "commands": [
+        "EUCOM"
+      ],
+      "location_display": ""
+    },
+    {
+      "id": "news:581924",
+      "title": "Joint Navy Team Leads Advanced Manufacturing Project Aboard USS Gerald R. Ford",
+      "desc": "Commander, Navy Regional Maintenance Center and Mid-Atlantic Regional Maintenance Center leads a joint-command effort to produce material to repair piping system aboard USS Gerald R. Ford (CVN 78).",
+      "type": "news",
+      "branch": "Navy",
+      "unit_name": "Mid-Atlantic Regional Maintenance Center (MARMC)",
+      "timestamp": "2026-12-21T18:23:08+00:00",
+      "url": "https://www.dvidshub.net/news/581924/joint-navy-team-leads-advanced-manufacturing-project-aboard-uss-gerald-r-ford",
       "thumbnail_url": "",
       "commands": [
         "JOINT"
@@ -20,62 +35,17 @@
       "location_display": ""
     },
     {
-      "id": "image:10172933",
-      "title": "USS Delbert D. Black (DDG 119) Returns to Naval Station Mayport",
-      "desc": "261221-N-VC236-1055 JACKSONVILLE, Fla. (Dec. 21, 2026)...",
-      "type": "image",
+      "id": "video:1033979",
+      "title": "USS Ross Protestant Divine Services",
+      "desc": "U.S. Sailors play instruments during a protestant divine service on the mess decks aboard Arleigh Burke-class guided-missile destroyer USS Ross (DDG 71), Dec. 20, 2026. Ross is deployed to the U.S. 5th Fleet area of operations to support maritime security and stability in the Middle East. (U.S. Navy",
+      "type": "video",
       "branch": "Navy",
-      "unit_name": "Commander, Naval Surface Group Southeast",
-      "timestamp": "2026-12-21T20:59:13+00:00",
-      "url": "https://www.dvidshub.net/image/10172933/uss-delbert-d-black-ddg-119-returns-naval-station-mayport",
+      "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
+      "timestamp": "2026-12-21T15:25:47+00:00",
+      "url": "https://www.dvidshub.net/video/1033979/uss-ross-protestant-divine-services",
       "thumbnail_url": "",
       "commands": [
-        "JOINT"
-      ],
-      "location_display": ""
-    },
-    {
-      "id": "image:10172932",
-      "title": "USS Delbert D. Black (DDG 119) Returns to Naval Station Mayport",
-      "desc": "261221-N-VC236-1051 JACKSONVILLE, Fla. (Dec. 21, 2026)...",
-      "type": "image",
-      "branch": "Navy",
-      "unit_name": "Commander, Naval Surface Group Southeast",
-      "timestamp": "2026-12-21T20:59:13+00:00",
-      "url": "https://www.dvidshub.net/image/10172932/uss-delbert-d-black-ddg-119-returns-naval-station-mayport",
-      "thumbnail_url": "",
-      "commands": [
-        "JOINT"
-      ],
-      "location_display": ""
-    },
-    {
-      "id": "image:10172931",
-      "title": "USS Delbert D. Black (DDG 119) Returns to Naval Station Mayport",
-      "desc": "261221-N-VC236-1030 JACKSONVILLE, Fla. (Dec. 21, 2026)...",
-      "type": "image",
-      "branch": "Navy",
-      "unit_name": "Commander, Naval Surface Group Southeast",
-      "timestamp": "2026-12-21T20:59:13+00:00",
-      "url": "https://www.dvidshub.net/image/10172931/uss-delbert-d-black-ddg-119-returns-naval-station-mayport",
-      "thumbnail_url": "",
-      "commands": [
-        "JOINT"
-      ],
-      "location_display": ""
-    },
-    {
-      "id": "image:10172929",
-      "title": "USS Delbert D. Black (DDG 119) Returns to Naval Station Mayport",
-      "desc": "261221-N-VC236-1026 JACKSONVILLE, Fla. (Dec. 21, 2026)...",
-      "type": "image",
-      "branch": "Navy",
-      "unit_name": "Commander, Naval Surface Group Southeast",
-      "timestamp": "2026-12-21T20:59:13+00:00",
-      "url": "https://www.dvidshub.net/image/10172929/uss-delbert-d-black-ddg-119-returns-naval-station-mayport",
-      "thumbnail_url": "",
-      "commands": [
-        "JOINT"
+        "CENTCOM"
       ],
       "location_display": ""
     }
