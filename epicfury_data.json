@@ -1,9 +1,54 @@
 {
-  "generated": "2026-12-22T21:43:38.961663+00:00",
+  "generated": "2026-12-23T11:59:13.770843+00:00",
   "news_count": 0,
-  "dvids_count": 7,
+  "dvids_count": 9,
   "news": [],
   "dvids": [
+    {
+      "id": "news:582090",
+      "title": "USS Delaware visits Scotland for scheduled maintenance",
+      "desc": "Virginia-class fast-attack submarine USS Delaware (SSN 791) departed His Majesty’s Naval Base Clyde in Faslane Dec. 22 following the successful completion of a scheduled maintenance and logistical support visit.",
+      "type": "news",
+      "branch": "Navy",
+      "unit_name": "U.S. Naval Forces Europe-Africa/U.S. Sixth Fleet",
+      "timestamp": "2026-12-23T11:52:27+00:00",
+      "url": "https://www.dvidshub.net/news/582090/uss-delaware-visits-scotland-scheduled-maintenance",
+      "thumbnail_url": "",
+      "commands": [
+        "EUCOM"
+      ],
+      "location_display": ""
+    },
+    {
+      "id": "video:1034214",
+      "title": "Thank You From Gen. Alexus Grynkewich - AFN PSA",
+      "desc": "U.S. Air Force Gen. Alexus Grynkewich, Commander, U.S. European Command and NATO Supreme Allied Commander Europe, shares a message to U.S. service members in the European theatre thanking them for their dedicated service and commitment to the nation and NATO Alliance.\n\n(U.S. Navy and Air Force video",
+      "type": "video",
+      "branch": "Joint",
+      "unit_name": "Regional Media Center AFN Europe",
+      "timestamp": "2026-12-23T10:36:09+00:00",
+      "url": "https://www.dvidshub.net/video/1034214/thank-you-gen-alexus-grynkewich-afn-psa",
+      "thumbnail_url": "",
+      "commands": [
+        "EUCOM"
+      ],
+      "location_display": ""
+    },
+    {
+      "id": "video:1034175",
+      "title": "USS George Washington Home Port Return",
+      "desc": "The world’s only forward deployed aircraft carrier USS George Washington (CVN-73) returned to Yokosuka, Japan Dec.12 following a nearly 7-month deployment to the U.S. 7th and 5th Fleet areas of responsibility. Geroge Washington arrived in the 5th Fleet area of operations, Aug. 18 and commenced opera",
+      "type": "video",
+      "branch": "Navy",
+      "unit_name": "AFN Yokosuka",
+      "timestamp": "2026-12-23T00:31:04+00:00",
+      "url": "https://www.dvidshub.net/video/1034175/uss-george-washington-home-port-return",
+      "thumbnail_url": "",
+      "commands": [
+        "CENTCOM"
+      ],
+      "location_display": ""
+    },
     {
       "id": "video:1034164",
       "title": "U.S. Forces Disable Non-Compliant Merchant Vessel in Gulf of Oman",
@@ -31,51 +76,6 @@
       "thumbnail_url": "",
       "commands": [
         "CENTCOM"
-      ],
-      "location_display": ""
-    },
-    {
-      "id": "video:1034145",
-      "title": "CENTCOM Commander Completed Middle East Trip",
-      "desc": "Adm. Brad Cooper, CENTCOM commander, completed his latest trip to the Middle East, Dec. 22. He met with senior civilian and military leaders in Bahrain, Kuwait, Jordan and Israel while also visiting deployed U.S. troops. Cooper recognized more than 100 service members for outstanding performance and",
-      "type": "video",
-      "branch": "Joint",
-      "unit_name": "U.S. Central Command Public Affairs",
-      "timestamp": "2026-12-22T18:28:46+00:00",
-      "url": "https://www.dvidshub.net/video/1034145/centcom-commander-completed-middle-east-trip",
-      "thumbnail_url": "",
-      "commands": [
-        "CENTCOM"
-      ],
-      "location_display": ""
-    },
-    {
-      "id": "news:581972",
-      "title": "USS Delbert D. Black completes Africa circumnavigation",
-      "desc": "Arleigh Burke-class guided-missile destroyer USS Delbert D. Black (DDG 119) recently completed a circumnavigation of Africa while on a scheduled deployment.",
-      "type": "news",
-      "branch": "Navy",
-      "unit_name": "U.S. Naval Forces Europe-Africa/U.S. Sixth Fleet",
-      "timestamp": "2026-12-22T12:46:52+00:00",
-      "url": "https://www.dvidshub.net/news/581972/uss-delbert-d-black-completes-africa-circumnavigation",
-      "thumbnail_url": "",
-      "commands": [
-        "EUCOM"
-      ],
-      "location_display": ""
-    },
-    {
-      "id": "news:581944",
-      "title": "USS Delbert D. Black (DDG 119) Returns to Mayport from Deployment",
-      "desc": "USS Delbert D. Black (DDG 119) returned to Naval Station Mayport, Florida, Dec. 21, 2026, following a 353-day deployment to the U.S. 5th and 6th Fleet areas of operation. During the deployment, the guided-missile destroyer supported maritime security and air and missile defense operations and traine",
-      "type": "news",
-      "branch": "Navy",
-      "unit_name": "Commander, Naval Surface Group Southeast",
-      "timestamp": "2026-12-21T19:37:32+00:00",
-      "url": "https://www.dvidshub.net/news/581944/uss-delbert-d-black-ddg-119-returns-mayport-deployment",
-      "thumbnail_url": "",
-      "commands": [
-        "EUCOM"
       ],
       "location_display": ""
     }
