@@ -1,9 +1,39 @@
 {
-  "generated": "2026-12-23T11:59:13.770843+00:00",
+  "generated": "2026-12-23T17:48:16.805447+00:00",
   "news_count": 0,
-  "dvids_count": 9,
+  "dvids_count": 11,
   "news": [],
   "dvids": [
+    {
+      "id": "news:581943",
+      "title": "ARMS: Enabling Fleet Readiness and Self-Sufficiency",
+      "desc": "Arleigh Burke-class guided-missile destroyer USS Frank E. Petersen Jr. (DDG 121), demonstrated shipboard self- sufficiency and the value of remote technical support in restoring critical combat systems using the Augmented Reality Maintenance System (ARMS) during Operation Epic Fury.",
+      "type": "news",
+      "branch": "Navy",
+      "unit_name": "Commander, Naval Surface Force, U.S. Pacific Fleet",
+      "timestamp": "2026-12-23T16:52:53+00:00",
+      "url": "https://www.dvidshub.net/news/581943/arms-enabling-fleet-readiness-and-self-sufficiency",
+      "thumbnail_url": "",
+      "commands": [
+        "JOINT"
+      ],
+      "location_display": ""
+    },
+    {
+      "id": "news:582097",
+      "title": "Mid-Atlantic Regional Maintenance Center Returns USS Mitscher to the Fleet Following Maintenance Availability",
+      "desc": "Mid-Atlantic Regional Maintenance recently completed USS Mitscher's (DDG 57) Incremental Selected Restricted Availability at Vigor Marine/Marine Hydraulics International, in Norfolk, Va.",
+      "type": "news",
+      "branch": "Navy",
+      "unit_name": "Mid-Atlantic Regional Maintenance Center (MARMC)",
+      "timestamp": "2026-12-23T14:55:10+00:00",
+      "url": "https://www.dvidshub.net/news/582097/mid-atlantic-regional-maintenance-center-returns-uss-mitscher-fleet-following-maintenance-availability",
+      "thumbnail_url": "",
+      "commands": [
+        "JOINT"
+      ],
+      "location_display": ""
+    },
     {
       "id": "news:582090",
       "title": "USS Delaware visits Scotland for scheduled maintenance",
@@ -43,36 +73,6 @@
       "unit_name": "AFN Yokosuka",
       "timestamp": "2026-12-23T00:31:04+00:00",
       "url": "https://www.dvidshub.net/video/1034175/uss-george-washington-home-port-return",
-      "thumbnail_url": "",
-      "commands": [
-        "CENTCOM"
-      ],
-      "location_display": ""
-    },
-    {
-      "id": "video:1034164",
-      "title": "U.S. Forces Disable Non-Compliant Merchant Vessel in Gulf of Oman",
-      "desc": "U.S. Central Command (CENTCOM) forces disabled a commercial cargo vessel in the Gulf of Oman, Dec. 22, after the ship's crew ignored repeated warnings and attempted to violate the ongoing naval blockade against Iran. A U.S. military aircraft struck the stern of Panama-flagged M/V Ken G with precisio",
-      "type": "video",
-      "branch": "Joint",
-      "unit_name": "U.S. Central Command Public Affairs",
-      "timestamp": "2026-12-22T20:50:47+00:00",
-      "url": "https://www.dvidshub.net/video/1034164/us-forces-disable-non-compliant-merchant-vessel-gulf-oman",
-      "thumbnail_url": "",
-      "commands": [
-        "CENTCOM"
-      ],
-      "location_display": ""
-    },
-    {
-      "id": "news:582066",
-      "title": "U.S. Forces Disable Non-Compliant Merchant Vessel in Gulf of Oman",
-      "desc": "TAMPA, Fla. — U.S. Central Command (CENTCOM) forces disabled a commercial cargo vessel in the Gulf of Oman, Dec. 22, after the ship's crew ignored repeated warnings and attempted to violate the ongoing naval blockade against Iran.",
-      "type": "news",
-      "branch": "Joint",
-      "unit_name": "U.S. Central Command Public Affairs",
-      "timestamp": "2026-12-22T20:49:26+00:00",
-      "url": "https://www.dvidshub.net/news/582066/us-forces-disable-non-compliant-merchant-vessel-gulf-oman",
       "thumbnail_url": "",
       "commands": [
         "CENTCOM"
