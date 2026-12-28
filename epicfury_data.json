@@ -1,21 +1,81 @@
 {
-  "generated": "2026-12-28T13:55:15.426568+00:00",
+  "generated": "2026-12-28T21:25:44.724773+00:00",
   "news_count": 0,
-  "dvids_count": 1,
+  "dvids_count": 11,
   "news": [],
   "dvids": [
     {
-      "id": "news:582150",
-      "title": "USS Bulkeley holds change of command",
-      "desc": "Cmdr. Anthony LaVopa relieved Cmdr. Michael Schelchier as commanding officer of Arleigh Burke-class guided-missile destroyer USS Bulkeley (DDG 84) Dec. 20 during a change of command ceremony aboard the ship at Naval Support Activity Souda Bay.",
-      "type": "news",
+      "id": "image:10178320",
+      "title": "Watchstanders Aboard USS Gonzalez (DDG 66)",
+      "desc": "A U.S. Sailor calculates the ship’s position aboard...",
+      "type": "image",
       "branch": "Navy",
-      "unit_name": "USS BULKELEY (DDG 84)",
-      "timestamp": "2026-12-28T07:34:22+00:00",
-      "url": "https://www.dvidshub.net/news/582150/uss-bulkeley-holds-change-command",
+      "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
+      "timestamp": "2026-12-28T16:11:02+00:00",
+      "url": "https://www.dvidshub.net/image/10178320/watchstanders-aboard-uss-gonzalez-ddg-66",
       "thumbnail_url": "",
       "commands": [
-        "JOINT"
+        "CENTCOM"
+      ],
+      "location_display": ""
+    },
+    {
+      "id": "image:10178261",
+      "title": "USS John Paul Jones Conducts Vertical Replenishment",
+      "desc": "U.S. Sailors stand by to attach cargo to an MH-60S Sea...",
+      "type": "image",
+      "branch": "Navy",
+      "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
+      "timestamp": "2026-12-28T15:52:30+00:00",
+      "url": "https://www.dvidshub.net/image/10178261/uss-john-paul-jones-conducts-vertical-replenishment",
+      "thumbnail_url": "",
+      "commands": [
+        "CENTCOM"
+      ],
+      "location_display": ""
+    },
+    {
+      "id": "image:10178260",
+      "title": "USS John Paul Jones Conducts Vertical Replenishment",
+      "desc": "U.S. Sailors move cargo received during a vertical...",
+      "type": "image",
+      "branch": "Navy",
+      "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
+      "timestamp": "2026-12-28T15:52:29+00:00",
+      "url": "https://www.dvidshub.net/image/10178260/uss-john-paul-jones-conducts-vertical-replenishment",
+      "thumbnail_url": "",
+      "commands": [
+        "CENTCOM"
+      ],
+      "location_display": ""
+    },
+    {
+      "id": "image:10178259",
+      "title": "USS John Paul Jones Conducts Vertical Replenishment",
+      "desc": "U.S. Sailors attach cargo to an MH-60S Sea Hawk,...",
+      "type": "image",
+      "branch": "Navy",
+      "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
+      "timestamp": "2026-12-28T15:52:29+00:00",
+      "url": "https://www.dvidshub.net/image/10178259/uss-john-paul-jones-conducts-vertical-replenishment",
+      "thumbnail_url": "",
+      "commands": [
+        "CENTCOM"
+      ],
+      "location_display": ""
+    },
+    {
+      "id": "image:10178258",
+      "title": "USS John Paul Jones Conducts Vertical Replenishment",
+      "desc": "U.S. Sailors off-load cargo received during a vertical...",
+      "type": "image",
+      "branch": "Navy",
+      "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
+      "timestamp": "2026-12-28T15:52:29+00:00",
+      "url": "https://www.dvidshub.net/image/10178258/uss-john-paul-jones-conducts-vertical-replenishment",
+      "thumbnail_url": "",
+      "commands": [
+        "CENTCOM"
       ],
       "location_display": ""
     }
