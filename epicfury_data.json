@@ -1,9 +1,24 @@
 {
-  "generated": "2026-12-28T21:25:44.724773+00:00",
+  "generated": "2026-12-29T00:49:31.221493+00:00",
   "news_count": 0,
-  "dvids_count": 11,
+  "dvids_count": 12,
   "news": [],
   "dvids": [
+    {
+      "id": "video:1034409",
+      "title": "CENTCOM Forces Destroy Iranian Sea Drone",
+      "desc": "CENTCOM forces destroyed an Iranian sea drone suspected of attempting to lay mines in the Strait of Hormuz, Dec. 28. A U.S. military aircraft struck the unmanned vessel using precision munitions after the Islamic Revolutionary Guard Corps launched the sea drone from Iran's central coastal area. (U.S",
+      "type": "video",
+      "branch": "Joint",
+      "unit_name": "U.S. Central Command Public Affairs",
+      "timestamp": "2026-12-28T23:34:32+00:00",
+      "url": "https://www.dvidshub.net/video/1034409/centcom-forces-destroy-iranian-sea-drone",
+      "thumbnail_url": "",
+      "commands": [
+        "CENTCOM"
+      ],
+      "location_display": ""
+    },
     {
       "id": "image:10178320",
       "title": "Watchstanders Aboard USS Gonzalez (DDG 66)",
@@ -58,21 +73,6 @@
       "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
       "timestamp": "2026-12-28T15:52:29+00:00",
       "url": "https://www.dvidshub.net/image/10178259/uss-john-paul-jones-conducts-vertical-replenishment",
-      "thumbnail_url": "",
-      "commands": [
-        "CENTCOM"
-      ],
-      "location_display": ""
-    },
-    {
-      "id": "image:10178258",
-      "title": "USS John Paul Jones Conducts Vertical Replenishment",
-      "desc": "U.S. Sailors off-load cargo received during a vertical...",
-      "type": "image",
-      "branch": "Navy",
-      "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
-      "timestamp": "2026-12-28T15:52:29+00:00",
-      "url": "https://www.dvidshub.net/image/10178258/uss-john-paul-jones-conducts-vertical-replenishment",
       "thumbnail_url": "",
       "commands": [
         "CENTCOM"
