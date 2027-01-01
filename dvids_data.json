@@ -1,39 +1,185 @@
 {
-  "date": "2026-12-31",
-  "timestamp": "2026-12-31T22:53:05.876221",
-  "total_count": 256,
+  "date": "2027-01-01",
+  "timestamp": "2027-01-01T04:11:52.840569",
+  "total_count": 257,
   "by_country": {
-    "United States": 158,
-    "Sulu Sea": 1,
+    "Sulu Sea": 4,
+    "United States": 160,
     "Japan": 18,
-    "At Sea": 31,
+    "At Sea": 30,
     "Indian Ocean": 14,
     "Undisclosed Location": 16,
     "U.S. 5th Fleet area of responsibility": 8,
     "South Korea": 2,
-    "Spain": 4,
     "Germany": 1,
     "Pacific Ocean": 1,
+    "Spain": 1,
     "Greece": 1,
     "Thailand": 1
   },
   "by_type": {
+    "image": 153,
     "video": 59,
-    "news": 45,
-    "image": 152
+    "news": 45
   },
   "by_branch": {
     "Navy": 80,
+    "Coast Guard": 4,
     "Joint": 89,
-    "Marines": 84,
-    "Coast Guard": 3
+    "Marines": 84
   },
   "by_command": {
-    "CENTCOM": 45,
+    "CENTCOM": 44,
     "INDOPACOM": 19
   },
   "carrier_count": 34,
   "items": [
+    {
+      "id": "image:10181146",
+      "title": "USS Boxer Rings in the New Year",
+      "description": "U.S. Navy Quartermaster 3rd Class David Mahdi writes the...",
+      "type": "image",
+      "branch": "Navy",
+      "unit_name": "USS Boxer (LHD 4)",
+      "date_published": "Jan 01, 2027 02:30 UTC",
+      "timestamp": "2027-01-01T02:30:37+00:00",
+      "country": "Sulu Sea",
+      "state": "",
+      "city": "",
+      "location_display": "Sulu Sea",
+      "url": "https://www.dvidshub.net/image/10181146/uss-boxer-rings-new-year",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2701/10181146/122x92_q95.jpg",
+      "keywords": [
+        "Quartermasters",
+        "USS Boxer (LHD 4)",
+        "New Year\u2019s Day",
+        "Deck log"
+      ],
+      "credit": "PO2 Normand Basque",
+      "duration": "",
+      "aspect_ratio": "square",
+      "commands": [],
+      "hours_old": 1.6810216230555557,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10181145",
+      "title": "USS Boxer Rings in the New Year",
+      "description": "U.S. Navy Quartermaster 3rd Class David Mahdi writes the...",
+      "type": "image",
+      "branch": "Navy",
+      "unit_name": "USS Boxer (LHD 4)",
+      "date_published": "Jan 01, 2027 02:30 UTC",
+      "timestamp": "2027-01-01T02:30:27+00:00",
+      "country": "Sulu Sea",
+      "state": "",
+      "city": "",
+      "location_display": "Sulu Sea",
+      "url": "https://www.dvidshub.net/image/10181145/uss-boxer-rings-new-year",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2701/10181145/122x92_q95.jpg",
+      "keywords": [
+        "Quartermasters",
+        "USS Boxer (LHD 4)",
+        "New Year\u2019s Day",
+        "Deck log"
+      ],
+      "credit": "PO2 Normand Basque",
+      "duration": "",
+      "aspect_ratio": "square",
+      "commands": [],
+      "hours_old": 1.6837994144444444,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10181144",
+      "title": "USS Boxer Rings in the New Year",
+      "description": "U.S. Navy Quartermaster 3rd Class David Mahdi writes the...",
+      "type": "image",
+      "branch": "Navy",
+      "unit_name": "USS Boxer (LHD 4)",
+      "date_published": "Jan 01, 2027 02:30 UTC",
+      "timestamp": "2027-01-01T02:30:19+00:00",
+      "country": "Sulu Sea",
+      "state": "",
+      "city": "",
+      "location_display": "Sulu Sea",
+      "url": "https://www.dvidshub.net/image/10181144/uss-boxer-rings-new-year",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2701/10181144/122x92_q95.jpg",
+      "keywords": [
+        "Quartermasters",
+        "USS Boxer (LHD 4)",
+        "New Year\u2019s Day",
+        "Deck log"
+      ],
+      "credit": "PO2 Normand Basque",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 1.6860216452777779,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10180753",
+      "title": "Ike Conducts Routine Operations at Naval Station Norfolk",
+      "description": "U.S. Navy Logistics Specialist 3rd Class Brandon...",
+      "type": "image",
+      "branch": "Navy",
+      "unit_name": "USS Dwight D. Eisenhower (CVN 69)",
+      "date_published": "Jan 01, 2027 01:21 UTC",
+      "timestamp": "2027-01-01T01:21:44+00:00",
+      "country": "United States",
+      "state": "Virginia",
+      "city": "Norfolk",
+      "location_display": "Norfolk, Virginia, United States",
+      "url": "https://www.dvidshub.net/image/10180753/ike-conducts-routine-operations-naval-station-norfolk",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10180753/122x92_q95.jpg",
+      "keywords": [
+        "USS DWIGHT D EISENHOWER"
+      ],
+      "credit": "SN Melissa Arms Kelly",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 2.8290773244444445,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10181135",
+      "title": "So Others May Live: Coast Guard Air Station Miami rescue swimmers",
+      "description": "A U.S. Coast Guard photo illustration features Petty...",
+      "type": "image",
+      "branch": "Coast Guard",
+      "unit_name": "U.S. Coast Guard Southeast",
+      "date_published": "Jan 01, 2027 00:53 UTC",
+      "timestamp": "2027-01-01T00:53:06+00:00",
+      "country": "United States",
+      "state": "Florida",
+      "city": "Miami",
+      "location_display": "Miami, Florida, United States",
+      "url": "https://www.dvidshub.net/image/10181135/so-others-may-live-coast-guard-air-station-miami-rescue-swimmers",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2701/10181135/122x92_q95.jpg",
+      "keywords": [
+        "USCG",
+        "AIR SHOW",
+        "MIAMI"
+      ],
+      "credit": "PO1 Riley Perkofski",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 3.3074346777777777,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
     {
       "id": "video:1034421",
       "title": "Social media video - Pantone 2027 color of the year",
@@ -54,7 +200,7 @@
       "duration": 5,
       "aspect_ratio": "9:16",
       "commands": [],
-      "hours_old": 0.3333310433333333,
+      "hours_old": 5.645676236666667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -85,7 +231,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 1.6272797044444443,
+      "hours_old": 6.9397630305555555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -116,7 +262,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 1.7466116111111112,
+      "hours_old": 7.059106416111111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -147,7 +293,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 1.7707783,
+      "hours_old": 7.083273096111111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -178,7 +324,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 1.809111628611111,
+      "hours_old": 7.121606426388889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -209,7 +355,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 1.8177227347222222,
+      "hours_old": 7.130217534444445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -240,7 +386,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 1.8232782844444444,
+      "hours_old": 7.135773086944445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -271,7 +417,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 1.8288337322222221,
+      "hours_old": 7.141328575277778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -302,7 +448,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 1.8355003941666668,
+      "hours_old": 7.147995238888889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -333,7 +479,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 1.8452226111111112,
+      "hours_old": 7.157717458333333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -364,7 +510,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 1.860778161388889,
+      "hours_old": 7.173273010277778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -396,7 +542,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 1.8721670438888889,
+      "hours_old": 7.184661895277778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -428,7 +574,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 1.9274448147222223,
+      "hours_old": 7.239939668611111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -460,7 +606,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 2.0568891163888887,
+      "hours_old": 7.369384022777777,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -492,7 +638,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 2.171333696111111,
+      "hours_old": 7.483828552777778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -519,7 +665,7 @@
       "duration": 140,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 3.149164237222222,
+      "hours_old": 8.461509469444444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -551,7 +697,7 @@
       "duration": 78,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 3.3545546172222225,
+      "hours_old": 8.667062016666666,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -583,7 +729,7 @@
       "duration": 88,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 4.369662759444444,
+      "hours_old": 9.6820799225,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -608,7 +754,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 4.5443831319444445,
+      "hours_old": 9.856673152222223,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -633,7 +779,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 5.5557718961111116,
+      "hours_old": 10.868061977222222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -660,7 +806,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 7.404224117222222,
+      "hours_old": 12.716707451666666,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -691,7 +837,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 7.711436105555555,
+      "hours_old": 13.023843019166666,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -722,7 +868,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 7.711436112222222,
+      "hours_old": 13.02384302361111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -753,7 +899,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 7.711436118333333,
+      "hours_old": 13.0238430275,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -784,7 +930,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 7.711436123888888,
+      "hours_old": 13.023843031111111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -815,7 +961,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 7.711436129166667,
+      "hours_old": 13.023843034166667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -847,7 +993,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 7.7378250225,
+      "hours_old": 13.050231925833334,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -879,7 +1025,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 7.73782503,
+      "hours_old": 13.050231929444445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -911,7 +1057,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 7.737825041666667,
+      "hours_old": 13.050231937222222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -943,7 +1089,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 7.7378250475,
+      "hours_old": 13.050231940555555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -975,7 +1121,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 7.738102813888888,
+      "hours_old": 13.050509710833333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1009,7 +1155,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 7.904164253333333,
+      "hours_old": 13.216509483333333,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -1034,7 +1180,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 8.090100308333334,
+      "hours_old": 13.40241056638889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1062,7 +1208,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 8.979660870277778,
+      "hours_old": 14.291950913888888,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1092,7 +1238,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 9.290494225833333,
+      "hours_old": 14.60278425611111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1123,7 +1269,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 9.685655869444444,
+      "hours_old": 14.997966125555557,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1154,7 +1300,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 9.685655875555556,
+      "hours_old": 14.997966129444444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1185,7 +1331,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 9.68593365861111,
+      "hours_old": 14.998243910555555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1216,7 +1362,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 9.685933663888889,
+      "hours_old": 14.998243913888889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1247,7 +1393,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 9.685933669166667,
+      "hours_old": 14.998243917222222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1279,7 +1425,7 @@
       "duration": 212,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 9.908273850555554,
+      "hours_old": 15.220691046944443,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1308,7 +1454,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 11.012775388333333,
+      "hours_old": 16.32512061027778,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -1337,7 +1483,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 11.053331036111112,
+      "hours_old": 16.365676232222224,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -1369,7 +1515,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 12.763936060833334,
+      "hours_old": 18.076342991666667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1401,7 +1547,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 12.765880544722222,
+      "hours_old": 18.078287460555558,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1433,7 +1579,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 12.769213871111111,
+      "hours_old": 18.08162079,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1465,7 +1611,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 12.771158308888888,
+      "hours_old": 18.083565230277777,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1497,7 +1643,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 12.77282497,
+      "hours_old": 18.085231893611112,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1529,7 +1675,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 12.774769405555556,
+      "hours_old": 18.087176332222224,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1561,7 +1707,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 12.776436066666667,
+      "hours_old": 18.088842995277776,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1593,7 +1739,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 12.778658270833334,
+      "hours_old": 18.09106521083333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1625,7 +1771,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 12.78060271,
+      "hours_old": 18.093009651944445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1657,7 +1803,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 12.784213815833333,
+      "hours_old": 18.09662076,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1689,7 +1835,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 12.786713809444445,
+      "hours_old": 18.099120755833333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1721,7 +1867,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 12.790047136111111,
+      "hours_old": 18.102454085277778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1753,7 +1899,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 12.801713793888888,
+      "hours_old": 18.11412074638889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1785,7 +1931,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 12.807824890555557,
+      "hours_old": 18.120231845,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1819,7 +1965,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 12.837996049444444,
+      "hours_old": 18.15041327666667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1853,7 +1999,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 12.838273842222222,
+      "hours_old": 18.150691060833335,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1885,7 +2031,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 17.464052813333335,
+      "hours_old": 22.77644348611111,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -1916,7 +2062,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.842269600555554,
+      "hours_old": 24.154676455833332,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1947,7 +2093,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.84226960666667,
+      "hours_old": 24.154676459444445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1978,7 +2124,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.84226961138889,
+      "hours_old": 24.154676462777775,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2009,7 +2155,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.842269617222225,
+      "hours_old": 24.15467646666667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2040,7 +2186,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.842269622777778,
+      "hours_old": 24.154676469722222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2071,7 +2217,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.842547405277777,
+      "hours_old": 24.15495425027778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2102,7 +2248,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.842547410555554,
+      "hours_old": 24.154954253611113,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2133,7 +2279,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 18.84254741583333,
+      "hours_old": 24.154954257222222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2163,7 +2309,7 @@
       "duration": 131,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 22.96372127277778,
+      "hours_old": 28.27622866861111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2195,7 +2341,7 @@
       "duration": 675,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 23.510773861388888,
+      "hours_old": 28.82319104027778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2225,7 +2371,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 24.06300032472222,
+      "hours_old": 29.37549519611111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2255,7 +2401,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 24.06327810722222,
+      "hours_old": 29.375772976666667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2285,7 +2431,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 24.06327811194444,
+      "hours_old": 29.37577297972222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2315,7 +2461,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 24.063278116666666,
+      "hours_old": 29.37577298333333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2345,7 +2491,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 24.063278122222222,
+      "hours_old": 29.375772986388892,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2375,7 +2521,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 24.063278126666667,
+      "hours_old": 29.37577298888889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2405,7 +2551,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 24.063555908888887,
+      "hours_old": 29.376050769444447,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2435,7 +2581,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 24.06355591361111,
+      "hours_old": 29.37605077222222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2465,7 +2611,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 24.067166909444442,
+      "hours_old": 29.379661813055556,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2495,7 +2641,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 24.067166920277778,
+      "hours_old": 29.37966181888889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2525,7 +2671,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 24.067444705,
+      "hours_old": 29.379939601111108,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2555,7 +2701,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 24.067444711111108,
+      "hours_old": 29.379939605,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2585,7 +2731,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 24.067444716666667,
+      "hours_old": 29.37993960861111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2615,7 +2761,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 24.067444721666668,
+      "hours_old": 29.379939611944444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2645,7 +2791,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 24.067722504166667,
+      "hours_old": 29.380217392777777,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2675,7 +2821,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 24.06772250861111,
+      "hours_old": 29.380217395833334,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2705,7 +2851,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 24.068000291111108,
+      "hours_old": 29.380495176944443,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2735,7 +2881,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 24.068000296388888,
+      "hours_old": 29.38049517972222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2765,7 +2911,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 24.068000301111113,
+      "hours_old": 29.380495182500002,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2795,7 +2941,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 24.068278083611112,
+      "hours_old": 29.38077296305556,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2825,7 +2971,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 24.068278088333333,
+      "hours_old": 29.380772965555558,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2855,7 +3001,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 24.068278093055557,
+      "hours_old": 29.380772968333336,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2885,7 +3031,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 24.068555875555557,
+      "hours_old": 29.38105074888889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2915,7 +3061,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 25.20632747861111,
+      "hours_old": 30.51861754777778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2947,7 +3093,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 25.25772269138889,
+      "hours_old": 30.57021750888889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2979,7 +3125,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 25.25772269888889,
+      "hours_old": 30.570217513611112,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -3011,7 +3157,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 25.257722705,
+      "hours_old": 30.570217517499998,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3043,7 +3189,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 25.257722711944442,
+      "hours_old": 30.570217521944446,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3075,7 +3221,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 25.25783524611111,
+      "hours_old": 30.57031857722222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3108,7 +3254,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 25.36093367361111,
+      "hours_old": 30.673243920277777,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3135,7 +3281,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 25.374266937777776,
+      "hours_old": 30.68657721083333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3162,7 +3308,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 25.374544723055553,
+      "hours_old": 30.68685499277778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3189,7 +3335,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 25.392600257777776,
+      "hours_old": 30.70491054,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3221,7 +3367,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 26.022775378611108,
+      "hours_old": 31.33512060388889,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -3255,7 +3401,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 26.059442129444445,
+      "hours_old": 31.37178733138889,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -3289,7 +3435,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 26.087775471666667,
+      "hours_old": 31.400120670555555,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -3322,7 +3468,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 26.71704484527778,
+      "hours_old": 32.0293550775,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3355,7 +3501,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 26.717044851944443,
+      "hours_old": 32.029355081666665,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3388,7 +3534,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 26.717044876388886,
+      "hours_old": 32.02935509583333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3421,7 +3567,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 26.717322635833334,
+      "hours_old": 32.029632863055554,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3454,7 +3600,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 26.717322644166668,
+      "hours_old": 32.02963286666667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3487,7 +3633,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 26.71732265944444,
+      "hours_old": 32.02963287666667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3520,7 +3666,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 26.717600427500003,
+      "hours_old": 32.029910648333335,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3553,7 +3699,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 26.76871160472222,
+      "hours_old": 32.08102180555555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3586,40 +3732,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 26.768711636944442,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10180036",
-      "title": "Food Preparation Aboard USS Ross (DDG 71)",
-      "description": "A U.S. Sailor sharpens a knife in the galley aboard...",
-      "type": "image",
-      "branch": "Navy",
-      "unit_name": "U.S. Naval Forces Central Command / U.S. 5th Fleet",
-      "date_published": "Dec 30, 2026 20:06 UTC",
-      "timestamp": "2026-12-30T20:06:37+00:00",
-      "country": "At Sea",
-      "state": "",
-      "city": "",
-      "location_display": "At Sea",
-      "url": "https://www.dvidshub.net/image/10180036/food-preparation-aboard-uss-ross-ddg-71",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10180036/122x92_q95.jpg",
-      "keywords": [
-        "NAVCENT",
-        "food preparation",
-        "USS Ross (DDG 71)",
-        "C5F",
-        "5th fleet"
-      ],
-      "credit": "NAVCENT Public Affairs",
-      "duration": "",
-      "aspect_ratio": "portrait",
-      "commands": [
-        "CENTCOM"
-      ],
-      "hours_old": 26.768711643055557,
+      "hours_old": 32.08102182361111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3652,7 +3765,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 26.768989393055556,
+      "hours_old": 32.08129958722222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3685,7 +3798,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 26.768989398333332,
+      "hours_old": 32.08129959111111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3718,7 +3831,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 26.768989405000003,
+      "hours_old": 32.081299595555556,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3751,7 +3864,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 26.769267188055558,
+      "hours_old": 32.08157737638889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3781,7 +3894,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 27.054779715555554,
+      "hours_old": 32.367263038055555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3811,7 +3924,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 27.056889345277778,
+      "hours_old": 32.36938417166667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3839,7 +3952,7 @@
       "duration": "",
       "aspect_ratio": "square",
       "commands": [],
-      "hours_old": 27.105602831111113,
+      "hours_old": 32.41800972166667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3868,7 +3981,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 27.228113055833333,
+      "hours_old": 32.54059637638889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3897,7 +4010,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 27.437835322222224,
+      "hours_old": 32.75031862777778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3926,7 +4039,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 27.470500463055558,
+      "hours_old": 32.78299527888889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3957,7 +4070,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 27.557835288333333,
+      "hours_old": 32.87031860444444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3988,7 +4101,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 27.57633376277778,
+      "hours_old": 32.88882859527778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4019,7 +4132,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 27.60771639111111,
+      "hours_old": 32.92000645416667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4044,7 +4157,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 27.616489173888887,
+      "hours_old": 32.92879944083334,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4069,7 +4182,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 27.616766958055557,
+      "hours_old": 32.9290772225,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4094,7 +4207,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 27.616766963611113,
+      "hours_old": 32.92907722583333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4122,7 +4235,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 27.617044746666668,
+      "hours_old": 32.92935500694445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4154,7 +4267,7 @@
       "duration": 692,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 27.781885024444442,
+      "hours_old": 33.09430219916667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4181,7 +4294,7 @@
       "duration": 140,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 27.909107053333337,
+      "hours_old": 33.2215242925,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4208,7 +4321,7 @@
       "duration": 881,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 27.90910706361111,
+      "hours_old": 33.22152429944445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4235,7 +4348,7 @@
       "duration": 703,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 27.90910707361111,
+      "hours_old": 33.221524306944445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4262,7 +4375,7 @@
       "duration": 1064,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 27.909384756111113,
+      "hours_old": 33.22180201638889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4289,7 +4402,7 @@
       "duration": 464,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 27.909384800277778,
+      "hours_old": 33.22180204888889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4316,7 +4429,7 @@
       "duration": 682,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 27.909384810833334,
+      "hours_old": 33.22180205638889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4343,7 +4456,7 @@
       "duration": 870,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 27.90938482138889,
+      "hours_old": 33.22180206333333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4370,7 +4483,7 @@
       "duration": 18,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 27.90966255388889,
+      "hours_old": 33.222079810555556,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4397,7 +4510,7 @@
       "duration": 1230,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 27.90966256722222,
+      "hours_old": 33.222079819166666,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4427,7 +4540,7 @@
       "duration": 124,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 28.06288792222222,
+      "hours_old": 33.375395329444444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4459,7 +4572,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 28.162835298333334,
+      "hours_old": 33.47531861138889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4486,7 +4599,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 28.163000436666664,
+      "hours_old": 33.47549526666666,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4517,7 +4630,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 28.163000445277778,
+      "hours_old": 33.47549527305556,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4549,7 +4662,7 @@
       "duration": "",
       "aspect_ratio": "square",
       "commands": [],
-      "hours_old": 28.30161151472222,
+      "hours_old": 33.61410635611111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4581,7 +4694,7 @@
       "duration": "",
       "aspect_ratio": "square",
       "commands": [],
-      "hours_old": 28.301611521944444,
+      "hours_old": 33.61410636083333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4613,7 +4726,7 @@
       "duration": "",
       "aspect_ratio": "square",
       "commands": [],
-      "hours_old": 28.301611528055552,
+      "hours_old": 33.614106364722225,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4645,7 +4758,7 @@
       "duration": "",
       "aspect_ratio": "square",
       "commands": [],
-      "hours_old": 28.301611534722223,
+      "hours_old": 33.61410637,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4677,7 +4790,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 28.301724199166667,
+      "hours_old": 33.61420750805556,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4705,7 +4818,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 28.634105299444446,
+      "hours_old": 33.946395351944446,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4732,7 +4845,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 28.659544886388886,
+      "hours_old": 33.971855105833335,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4759,7 +4872,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 28.659544892222222,
+      "hours_old": 33.97185510916667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4786,7 +4899,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 28.659544897222222,
+      "hours_old": 33.9718551125,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4813,7 +4926,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 28.65982268,
+      "hours_old": 33.97213289388889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4840,7 +4953,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 28.659822684999998,
+      "hours_old": 33.972132896944444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4867,7 +4980,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 28.659822689166667,
+      "hours_old": 33.97213289972222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4894,7 +5007,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 28.660100471944446,
+      "hours_old": 33.972410680833335,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4921,7 +5034,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 28.660100476944447,
+      "hours_old": 33.97241068472222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4948,7 +5061,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 28.66037826111111,
+      "hours_old": 33.97268846583333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4975,7 +5088,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 28.66037826611111,
+      "hours_old": 33.97268846916666,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5003,7 +5116,7 @@
       "duration": 151,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 28.896221264166666,
+      "hours_old": 34.20872865722222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5030,7 +5143,7 @@
       "duration": 1687,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 28.936329305,
+      "hours_old": 34.24874653638889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5057,7 +5170,7 @@
       "duration": 111,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 28.93660709138889,
+      "hours_old": 34.249024320555556,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5084,7 +5197,7 @@
       "duration": 85,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 28.936607101666667,
+      "hours_old": 34.249024327499995,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5111,7 +5224,7 @@
       "duration": 70,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 28.936607111388888,
+      "hours_old": 34.24902433416667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5138,7 +5251,7 @@
       "duration": 1408,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 28.93688492777778,
+      "hours_old": 34.2493021375,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5170,7 +5283,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 29.42422429138889,
+      "hours_old": 34.736707573888886,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5202,7 +5315,7 @@
       "duration": 59,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 29.947497641111113,
+      "hours_old": 35.25984285777778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5234,7 +5347,7 @@
       "duration": 46,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 29.947775434444445,
+      "hours_old": 35.26012064555555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5266,7 +5379,7 @@
       "duration": 75,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 29.947775448888887,
+      "hours_old": 35.260120655,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5296,7 +5409,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 30.03238612694444,
+      "hours_old": 35.34477680416666,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5321,7 +5434,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 30.217557568055554,
+      "hours_old": 35.53004086611111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5348,7 +5461,7 @@
       "duration": 10,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 30.54149902527778,
+      "hours_old": 35.85400643,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5375,7 +5488,7 @@
       "duration": 10,
       "aspect_ratio": "9:16",
       "commands": [],
-      "hours_old": 30.542610126388887,
+      "hours_old": 35.855117535,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5407,7 +5520,7 @@
       "duration": 225,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 30.679384914444444,
+      "hours_old": 35.991802120277775,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5441,7 +5554,7 @@
       "duration": 129,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 30.809832325277778,
+      "hours_old": 36.12233973888889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5473,7 +5586,7 @@
       "duration": 1064,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 30.868273889999998,
+      "hours_old": 36.18069107416667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5505,7 +5618,7 @@
       "duration": 1181,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 30.868551679444444,
+      "hours_old": 36.180968844166664,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5532,7 +5645,7 @@
       "duration": 695,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 30.868551744444446,
+      "hours_old": 36.180968873055555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5563,7 +5676,7 @@
       "duration": 103,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 31.67955464111111,
+      "hours_old": 36.992062032777774,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5597,7 +5710,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 32.617547352222225,
+      "hours_old": 37.92995421333333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5631,7 +5744,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 32.61782513638889,
+      "hours_old": 37.930231995,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5665,7 +5778,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 32.617825144444446,
+      "hours_old": 37.93023199916667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5699,7 +5812,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 32.61782515027778,
+      "hours_old": 37.93023200694444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5726,7 +5839,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 36.15366866583333,
+      "hours_old": 41.466151968333335,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5753,88 +5866,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 36.20172430638889,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10179820",
-      "title": "Lt. Cmdr. Gegg promotes to Commander",
-      "description": "U.S. Navy Cmdr. Nick Gegg, assigned to Commander, Task...",
-      "type": "image",
-      "branch": "Navy",
-      "unit_name": "Commander Task Force 68",
-      "date_published": "Dec 30, 2026 09:49 UTC",
-      "timestamp": "2026-12-30T09:49:03+00:00",
-      "country": "Spain",
-      "state": "",
-      "city": "Rota",
-      "location_display": "Rota, Spain",
-      "url": "https://www.dvidshub.net/image/10179820/lt-cmdr-gegg-promotes-commander",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10179820/122x92_q95.jpg",
-      "keywords": [
-        "#CTF68"
-      ],
-      "credit": "PO1 Nicholas Carter",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [],
-      "hours_old": 37.06148943666667,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10179827",
-      "title": "Lt. Cmdr. Gegg promotes to Commander",
-      "description": "U.S Navy Lt. Cmdr. Nick Gegg, assigned to Commander,...",
-      "type": "image",
-      "branch": "Navy",
-      "unit_name": "Commander Task Force 68",
-      "date_published": "Dec 30, 2026 09:49 UTC",
-      "timestamp": "2026-12-30T09:49:02+00:00",
-      "country": "Spain",
-      "state": "",
-      "city": "Rota",
-      "location_display": "Rota, Spain",
-      "url": "https://www.dvidshub.net/image/10179827/lt-cmdr-gegg-promotes-commander",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10179827/122x92_q95.jpg",
-      "keywords": [
-        "#CTF68"
-      ],
-      "credit": "PO1 Nicholas Carter",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [],
-      "hours_old": 37.06176720361111,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10179825",
-      "title": "Lt. Cmdr. Gegg promotes to Commander",
-      "description": "U.S. Navy Cmdr. Nick Gegg, assigned to Commander, Task...",
-      "type": "image",
-      "branch": "Navy",
-      "unit_name": "Commander Task Force 68",
-      "date_published": "Dec 30, 2026 09:49 UTC",
-      "timestamp": "2026-12-30T09:49:02+00:00",
-      "country": "Spain",
-      "state": "",
-      "city": "Rota",
-      "location_display": "Rota, Spain",
-      "url": "https://www.dvidshub.net/image/10179825/lt-cmdr-gegg-promotes-commander",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10179825/122x92_q95.jpg",
-      "keywords": [
-        "#CTF68"
-      ],
-      "credit": "PO1 Nicholas Carter",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [],
-      "hours_old": 37.06176720916667,
+      "hours_old": 41.51420758333334,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5863,7 +5895,7 @@
       "duration": 138,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 37.595943516388886,
+      "hours_old": 42.90845091277778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5897,7 +5929,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 40.483053173888884,
+      "hours_old": 45.79539839888889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5931,7 +5963,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 41.67032506638889,
+      "hours_old": 46.98273195138889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5965,7 +5997,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 41.670602850555554,
+      "hours_old": 46.98300973333333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5999,7 +6031,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 41.67060285722222,
+      "hours_old": 46.98300973694444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6033,7 +6065,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 41.670602888055555,
+      "hours_old": 46.98300975722222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6067,7 +6099,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 41.67060289250001,
+      "hours_old": 46.98300976,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6101,7 +6133,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 41.670602897222224,
+      "hours_old": 46.9830097625,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6135,7 +6167,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 41.67060290277778,
+      "hours_old": 46.98300976583333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6169,7 +6201,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 41.67088064055556,
+      "hours_old": 46.983287518888886,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6203,7 +6235,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 41.67088064611111,
+      "hours_old": 46.98328752222222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6237,7 +6269,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 41.67088065083333,
+      "hours_old": 46.983287525,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6271,7 +6303,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 41.67088065527778,
+      "hours_old": 46.983287527777776,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6305,7 +6337,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 41.6711584375,
+      "hours_old": 46.98356530833334,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6336,7 +6368,7 @@
       "duration": 73,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 43.29855172277777,
+      "hours_old": 48.61096889333333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6370,7 +6402,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 43.49216267888889,
+      "hours_old": 48.80457990694444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6402,7 +6434,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 43.99754728166667,
+      "hours_old": 49.30995417,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6436,7 +6468,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 44.13910729,
+      "hours_old": 49.45152445638889,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -6468,7 +6500,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 44.38516393388889,
+      "hours_old": 49.69755460333333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6495,7 +6527,7 @@
       "duration": 25,
       "aspect_ratio": "9:16",
       "commands": [],
-      "hours_old": 44.53677687388889,
+      "hours_old": 49.84928426222223,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -6522,7 +6554,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 44.54161163888889,
+      "hours_old": 49.8541064325,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6553,7 +6585,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 47.1914892425,
+      "hours_old": 52.503799485277774,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6584,7 +6616,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 47.19148924833333,
+      "hours_old": 52.503799488888895,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6615,7 +6647,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 47.19148925416666,
+      "hours_old": 52.50379949222223,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6646,7 +6678,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 47.19148925944444,
+      "hours_old": 52.503799495833334,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6676,7 +6708,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 47.19148926416667,
+      "hours_old": 52.50379949888889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6707,7 +6739,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 47.191767012777774,
+      "hours_old": 52.50407725777778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6738,7 +6770,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 47.19176704722222,
+      "hours_old": 52.504077286111105,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6770,7 +6802,7 @@
       "duration": 228,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 47.79105175527778,
+      "hours_old": 53.1034689075,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6798,7 +6830,7 @@
       "duration": 753,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 48.551884991111116,
+      "hours_old": 53.864302192222226,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6830,7 +6862,7 @@
       "duration": 179,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 48.649662812500004,
+      "hours_old": 53.96207999111111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6857,7 +6889,7 @@
       "duration": 329,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 49.04188504583333,
+      "hours_old": 54.35430222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6884,7 +6916,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 49.05783535361111,
+      "hours_old": 54.37031864916666,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6909,7 +6941,7 @@
       "duration": 350,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 51.29471985361111,
+      "hours_old": 56.60706507361111,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -6941,7 +6973,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 52.72894649111111,
+      "hours_old": 58.04142977722222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6968,7 +7000,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 53.006724249444446,
+      "hours_old": 58.3192075425,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7000,7 +7032,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 53.16116870333333,
+      "hours_old": 58.47365199277778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7025,7 +7057,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 53.272322617499995,
+      "hours_old": 58.58463285194445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7050,7 +7082,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 53.272438710833335,
+      "hours_old": 58.58472871722223,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7082,7 +7114,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 53.89616872333333,
+      "hours_old": 59.208652010555554,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7107,7 +7139,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 54.69021650444444,
+      "hours_old": 60.0025065025,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7134,7 +7166,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 54.69037816749999,
+      "hours_old": 60.00268840333334,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7166,7 +7198,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 54.92422433055556,
+      "hours_old": 60.23670759166667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7195,7 +7227,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 56.94194217444444,
+      "hours_old": 62.254287355277775,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -7225,7 +7257,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 57.41144654138889,
+      "hours_old": 62.723929821666665,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -7252,7 +7284,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 65.77771654222222,
+      "hours_old": 71.09000651805556,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7283,7 +7315,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 70.84382763083333,
+      "hours_old": 76.15611761972222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7312,7 +7344,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 71.30511022388889,
+      "hours_old": 76.61761760416667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7343,7 +7375,7 @@
       "duration": 54,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 72.8842768988889,
+      "hours_old": 78.1967842761111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7375,7 +7407,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 73.16033546555556,
+      "hours_old": 78.47281872583333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7406,7 +7438,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 77.32977993444445,
+      "hours_old": 82.64226319111111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7436,7 +7468,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 77.5386688363889,
+      "hours_old": 82.85115207444444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7466,7 +7498,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 79.08271657416667,
+      "hours_old": 84.39500653138889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7495,7 +7527,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 79.22922436694445,
+      "hours_old": 84.54170762222222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7520,7 +7552,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 80.5185499613889,
+      "hours_old": 85.8308398825,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7558,7 +7590,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 81.27450212055555,
+      "hours_old": 86.586985385,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7583,7 +7615,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 87.30604989555556,
+      "hours_old": 92.61833985972221,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7617,7 +7649,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 92.40021660527778,
+      "hours_old": 97.71250654388888,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7646,7 +7678,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 105.16388139722223,
+      "hours_old": 110.47632358583334,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7675,7 +7707,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 122.01955101666667,
+      "hours_old": 127.33198068277778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7704,7 +7736,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 122.19360360472223,
+      "hours_old": 127.50604580194445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7732,7 +7764,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 143.60827214805556,
+      "hours_old": 148.92056209472221,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7757,7 +7789,7 @@
       "duration": 26,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 149.25399913249998,
+      "hours_old": 154.56650651277778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7782,7 +7814,7 @@
       "duration": 50,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 149.27205470083334,
+      "hours_old": 154.58456206111111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7814,7 +7846,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 9.293779653333333,
+      "hours_old": 14.60645439111111,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -7849,7 +7881,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 25.364480518055554,
+      "hours_old": 30.677216309444443,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -7878,7 +7910,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 25.37781386833333,
+      "hours_old": 30.690549656944448,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -7907,7 +7939,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 25.37809165388889,
+      "hours_old": 30.690827440000003,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -7936,7 +7968,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 25.396147215833334,
+      "hours_old": 30.708882999444445,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -7972,7 +8004,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 25.876147221944443,
+      "hours_old": 31.188883003333334,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8008,7 +8040,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 25.89809167416667,
+      "hours_old": 31.210827453055554,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8044,7 +8076,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 25.91198056888889,
+      "hours_old": 31.224716345833336,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8080,7 +8112,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 25.912258351944445,
+      "hours_old": 31.22499412694444,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8116,7 +8148,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 25.91253613472222,
+      "hours_old": 31.225271907777778,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8150,7 +8182,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 26.026253844722223,
+      "hours_old": 31.33900677305556,
       "is_deployment": true,
       "views": 0,
       "carriers": [
@@ -8186,7 +8218,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 26.062920528333336,
+      "hours_old": 31.375673453333334,
       "is_deployment": true,
       "views": 0,
       "carriers": [
@@ -8222,7 +8254,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 26.091253873611112,
+      "hours_old": 31.404006794166666,
       "is_deployment": true,
       "views": 0,
       "carriers": [
@@ -8253,7 +8285,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 56.94734126638889,
+      "hours_old": 62.26033954444445,
       "is_deployment": true,
       "views": 0,
       "carriers": [
@@ -8282,7 +8314,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 57.026678690833336,
+      "hours_old": 62.33966376138889,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8311,7 +8343,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 57.02695648277778,
+      "hours_old": 62.339941550000006,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8340,7 +8372,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 57.026956490833335,
+      "hours_old": 62.339941555,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8369,7 +8401,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 57.0269564975,
+      "hours_old": 62.33994155861111,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8398,7 +8430,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 57.02695650305555,
+      "hours_old": 62.33994156222222,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8427,7 +8459,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 57.02695650833333,
+      "hours_old": 62.339941565833335,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8456,7 +8488,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 57.08114725638889,
+      "hours_old": 62.39388302555556,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8485,7 +8517,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 57.081147262500004,
+      "hours_old": 62.393883029166666,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8514,7 +8546,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 57.08114726777778,
+      "hours_old": 62.39388303305555,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8543,7 +8575,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 57.109480605833326,
+      "hours_old": 62.42221636944445,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8572,7 +8604,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 57.10948061111112,
+      "hours_old": 62.422216373055555,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8601,7 +8633,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 57.12253617111111,
+      "hours_old": 62.43527193138889,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8630,7 +8662,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 57.122813954444446,
+      "hours_old": 62.4355497125,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8659,7 +8691,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 57.12281395916667,
+      "hours_old": 62.43554971527778,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8688,7 +8720,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 139.98864729722223,
+      "hours_old": 145.30138305138888,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8717,7 +8749,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 139.98864730305556,
+      "hours_old": 145.30138305527777,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8746,7 +8778,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 139.9889250863889,
+      "hours_old": 145.30166083694445,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8775,7 +8807,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 139.98892509166666,
+      "hours_old": 145.30166084027778,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8804,7 +8836,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 139.98892509722222,
+      "hours_old": 145.3016608436111,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8833,7 +8865,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 139.98920288055555,
+      "hours_old": 145.30193862500002,
       "is_deployment": false,
       "views": 0,
       "carriers": [
