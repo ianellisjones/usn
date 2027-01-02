@@ -1,15 +1,15 @@
 {
-  "date": "2027-01-01",
-  "timestamp": "2027-01-01T22:57:04.231874",
-  "total_count": 246,
+  "date": "2027-01-02",
+  "timestamp": "2027-01-02T03:47:00.408662",
+  "total_count": 250,
   "by_country": {
-    "United States": 159,
+    "Undisclosed Location": 20,
+    "United States": 151,
     "U.S. 7th Fleet area of responsibility": 2,
     "Sulu Sea": 4,
     "Japan": 18,
     "At Sea": 28,
     "Indian Ocean": 14,
-    "Undisclosed Location": 8,
     "U.S. 5th Fleet area of responsibility": 7,
     "South Korea": 2,
     "Germany": 1,
@@ -18,22 +18,453 @@
     "Greece": 1
   },
   "by_type": {
-    "image": 145,
-    "news": 45,
-    "video": 56
+    "video": 59,
+    "image": 147,
+    "news": 44
   },
   "by_branch": {
-    "Joint": 89,
-    "Navy": 77,
-    "Coast Guard": 4,
+    "Joint": 92,
+    "Coast Guard": 6,
+    "Navy": 76,
     "Marines": 76
   },
   "by_command": {
-    "CENTCOM": 41,
+    "CENTCOM": 53,
     "INDOPACOM": 18
   },
-  "carrier_count": 27,
+  "carrier_count": 36,
   "items": [
+    {
+      "id": "video:1034786",
+      "title": "U.S. Forces Drop GBU-43 Massive Ordnance Air Blast Munition on Iranian island",
+      "description": "During the initial hour of CENTCOM's resumption of Operation Epic Fury, U.S. forces dropped a GBU-43 Massive Ordnance Air Blast munition on an Iranian island used by the Islamic Revolutionary Guard Corps (IRGC) to threaten regional neighbors and commercial shipping transiting the Strait of Hormuz. The strike targeted the IRGC's presence on the island. (U.S. Central Command Video)",
+      "type": "video",
+      "branch": "Joint",
+      "unit_name": "U.S. Central Command Public Affairs",
+      "date_published": "Jan 02, 2027 02:29 UTC",
+      "timestamp": "2027-01-02T02:29:17+00:00",
+      "country": "Undisclosed Location",
+      "state": "",
+      "city": "",
+      "location_display": "Undisclosed Location",
+      "url": "https://www.dvidshub.net/video/1034786/us-forces-drop-gbu-43-massive-ordnance-air-blast-munition-iranian-island",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2701/1034786/DOD_112242971.0000001/122x92_q95.jpg",
+      "keywords": [
+        "Iran",
+        "CENTCOM",
+        "EpicFury"
+      ],
+      "credit": "",
+      "duration": 22,
+      "aspect_ratio": "16:9",
+      "commands": [
+        "CENTCOM"
+      ],
+      "hours_old": 1.2907753933333332,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "video:1034785",
+      "title": "Destroyers Launch Tomahawk Land Attack Missiles During Operation Epic Fury",
+      "description": "Video of U.S. Navy destroyers launching Tomahawk Land Attack Missiles during the opening moments of the resumption of Operation Epic Fury. (U.S. Central Command Video)",
+      "type": "video",
+      "branch": "Joint",
+      "unit_name": "U.S. Central Command Public Affairs",
+      "date_published": "Jan 02, 2027 02:24 UTC",
+      "timestamp": "2027-01-02T02:24:38+00:00",
+      "country": "Undisclosed Location",
+      "state": "",
+      "city": "",
+      "location_display": "Undisclosed Location",
+      "url": "https://www.dvidshub.net/video/1034785/destroyers-launch-tomahawk-land-attack-missiles-during-operation-epic-fury",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2701/1034785/DOD_112242970.0000001/122x92_q95.jpg",
+      "keywords": [
+        "Iran",
+        "CENTCOM",
+        "epicfury"
+      ],
+      "credit": "",
+      "duration": 28,
+      "aspect_ratio": "16:9",
+      "commands": [
+        "CENTCOM"
+      ],
+      "hours_old": 1.368275383611111,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10181381",
+      "title": "USS George H.W. Bush Launches Fighter Jets",
+      "description": "Nimitz-class aircraft carrier USS George H.W. Bush (CVN...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "U.S. Central Command Public Affairs",
+      "date_published": "Jan 02, 2027 01:45 UTC",
+      "timestamp": "2027-01-02T01:45:48+00:00",
+      "country": "Undisclosed Location",
+      "state": "",
+      "city": "",
+      "location_display": "Undisclosed Location",
+      "url": "https://www.dvidshub.net/image/10181381/uss-george-hw-bush-launches-fighter-jets",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2701/10181381/122x92_q95.jpg",
+      "keywords": [
+        "Iran",
+        "CENTCOM",
+        "EpicFury"
+      ],
+      "credit": "NAVCENT Public Affairs",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [
+        "CENTCOM"
+      ],
+      "hours_old": 2.015323364722222,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10181380",
+      "title": "USS George H.W. Bush Launches Fighter Jets",
+      "description": "Nimitz-class aircraft carrier USS George H.W. Bush (CVN...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "U.S. Central Command Public Affairs",
+      "date_published": "Jan 02, 2027 01:45 UTC",
+      "timestamp": "2027-01-02T01:45:48+00:00",
+      "country": "Undisclosed Location",
+      "state": "",
+      "city": "",
+      "location_display": "Undisclosed Location",
+      "url": "https://www.dvidshub.net/image/10181380/uss-george-hw-bush-launches-fighter-jets",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2701/10181380/122x92_q95.jpg",
+      "keywords": [
+        "Iran",
+        "CENTCOM",
+        "EpicFury"
+      ],
+      "credit": "NAVCENT Public Affairs",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [
+        "CENTCOM"
+      ],
+      "hours_old": 2.0153233705555555,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10181379",
+      "title": "Aircraft Launch from USS Theodore Roosevelt in Support of Operation Epic Fury",
+      "description": "An F-35C Lightning II assigned to Strike Fighter...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "U.S. Central Command Public Affairs",
+      "date_published": "Jan 02, 2027 01:23 UTC",
+      "timestamp": "2027-01-02T01:23:47+00:00",
+      "country": "Undisclosed Location",
+      "state": "",
+      "city": "",
+      "location_display": "Undisclosed Location",
+      "url": "https://www.dvidshub.net/image/10181379/aircraft-launch-uss-theodore-roosevelt-support-operation-epic-fury",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2701/10181379/122x92_q95.jpg",
+      "keywords": [
+        "Iran",
+        "CENTCOM",
+        "epicfury"
+      ],
+      "credit": "",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [
+        "CENTCOM"
+      ],
+      "hours_old": 2.3822677758333333,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10181378",
+      "title": "Aircraft Launch from USS Theodore Roosevelt in Support of Operation Epic Fury",
+      "description": "An F/A-18E Super Hornet assigned to Strike Fighter...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "U.S. Central Command Public Affairs",
+      "date_published": "Jan 02, 2027 01:23 UTC",
+      "timestamp": "2027-01-02T01:23:46+00:00",
+      "country": "Undisclosed Location",
+      "state": "",
+      "city": "",
+      "location_display": "Undisclosed Location",
+      "url": "https://www.dvidshub.net/image/10181378/aircraft-launch-uss-theodore-roosevelt-support-operation-epic-fury",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2701/10181378/122x92_q95.jpg",
+      "keywords": [
+        "Iran",
+        "CENTCOM",
+        "epicfury"
+      ],
+      "credit": "",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [
+        "CENTCOM"
+      ],
+      "hours_old": 2.3825455594444445,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10181377",
+      "title": "Aircraft Launch from USS Theodore Roosevelt in Support of Operation Epic Fury",
+      "description": "An F-35C Lightning II assigned to Strike Fighter...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "U.S. Central Command Public Affairs",
+      "date_published": "Jan 02, 2027 01:23 UTC",
+      "timestamp": "2027-01-02T01:23:46+00:00",
+      "country": "Undisclosed Location",
+      "state": "",
+      "city": "",
+      "location_display": "Undisclosed Location",
+      "url": "https://www.dvidshub.net/image/10181377/aircraft-launch-uss-theodore-roosevelt-support-operation-epic-fury",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2701/10181377/122x92_q95.jpg",
+      "keywords": [
+        "Iran",
+        "CENTCOM",
+        "epicfury"
+      ],
+      "credit": "NAVCENT Public Affairs",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [
+        "CENTCOM"
+      ],
+      "hours_old": 2.3825455641666666,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10181376",
+      "title": "Aircraft Launch from USS Theodore Roosevelt in Support of Operation Epic Fury",
+      "description": "U.S. Sailors conduct flight operations on the flight...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "U.S. Central Command Public Affairs",
+      "date_published": "Jan 02, 2027 01:23 UTC",
+      "timestamp": "2027-01-02T01:23:46+00:00",
+      "country": "Undisclosed Location",
+      "state": "",
+      "city": "",
+      "location_display": "Undisclosed Location",
+      "url": "https://www.dvidshub.net/image/10181376/aircraft-launch-uss-theodore-roosevelt-support-operation-epic-fury",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2701/10181376/122x92_q95.jpg",
+      "keywords": [
+        "Iran",
+        "CENTCOM",
+        "epicfury"
+      ],
+      "credit": "NAVCENT Public Affairs",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [
+        "CENTCOM"
+      ],
+      "hours_old": 2.382545568611111,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10181375",
+      "title": "Aircraft Launch from USS Theodore Roosevelt in Support of Operation Epic Fury",
+      "description": "An F/A-18E Super Hornet assigned to Strike Fighter...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "U.S. Central Command Public Affairs",
+      "date_published": "Jan 02, 2027 01:23 UTC",
+      "timestamp": "2027-01-02T01:23:45+00:00",
+      "country": "Undisclosed Location",
+      "state": "",
+      "city": "",
+      "location_display": "Undisclosed Location",
+      "url": "https://www.dvidshub.net/image/10181375/aircraft-launch-uss-theodore-roosevelt-support-operation-epic-fury",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2701/10181375/122x92_q95.jpg",
+      "keywords": [
+        "Iran",
+        "CENTCOM",
+        "epic fury"
+      ],
+      "credit": "NAVCENT Public Affairs",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [
+        "CENTCOM"
+      ],
+      "hours_old": 2.3828233511111114,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10181374",
+      "title": "Aircraft Launch from USS Theodore Roosevelt in Support of Operation Epic Fury",
+      "description": "A U.S. Sailor directs the launch of an F/A-18F Super...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "U.S. Central Command Public Affairs",
+      "date_published": "Jan 02, 2027 01:23 UTC",
+      "timestamp": "2027-01-02T01:23:45+00:00",
+      "country": "Undisclosed Location",
+      "state": "",
+      "city": "",
+      "location_display": "Undisclosed Location",
+      "url": "https://www.dvidshub.net/image/10181374/aircraft-launch-uss-theodore-roosevelt-support-operation-epic-fury",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2701/10181374/122x92_q95.jpg",
+      "keywords": [
+        "Iran",
+        "CENTCOM",
+        "epic fury"
+      ],
+      "credit": "NAVCENT Public Affairs",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [
+        "CENTCOM"
+      ],
+      "hours_old": 2.3828233558333336,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10181373",
+      "title": "Aircraft Launch from USS Theodore Roosevelt in Support of Operation Epic Fury",
+      "description": "A U.S. Sailor directs the launch of an F/A-18F Super...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "U.S. Central Command Public Affairs",
+      "date_published": "Jan 02, 2027 01:23 UTC",
+      "timestamp": "2027-01-02T01:23:44+00:00",
+      "country": "Undisclosed Location",
+      "state": "",
+      "city": "",
+      "location_display": "Undisclosed Location",
+      "url": "https://www.dvidshub.net/image/10181373/aircraft-launch-uss-theodore-roosevelt-support-operation-epic-fury",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2701/10181373/122x92_q95.jpg",
+      "keywords": [
+        "Iran",
+        "CENTCOM"
+      ],
+      "credit": "NAVCENT Public Affairs",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [
+        "CENTCOM"
+      ],
+      "hours_old": 2.383101138055556,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10181372",
+      "title": "Coast Guard interdicts 67 suspected aliens near San Diego",
+      "description": "A suspected panga-style vessel sits ashore on Cardiff...",
+      "type": "image",
+      "branch": "Coast Guard",
+      "unit_name": "U.S. Coast Guard Southwest",
+      "date_published": "Jan 02, 2027 01:02 UTC",
+      "timestamp": "2027-01-02T01:02:49+00:00",
+      "country": "United States",
+      "state": "California",
+      "city": "San Diego",
+      "location_display": "San Diego, California, United States",
+      "url": "https://www.dvidshub.net/image/10181372/coast-guard-interdicts-67-suspected-aliens-near-san-diego",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2701/10181372/122x92_q95.jpg",
+      "keywords": [
+        "Southern Border",
+        "Coast Guard",
+        "USCG",
+        "Border Trident"
+      ],
+      "credit": "",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 2.7311819933333337,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "video:1034784",
+      "title": "CENTCOM Initiates Major Combat Operations Against Iran's Islamic Revolutionary Guard Corps (IRGC)",
+      "description": "At the direction of the Commander in Chief, U.S. Central Command has initiated major combat operations against Iran's Islamic Revolutionary Guard Corps (IRGC). The operations are ongoing. Iranian civilians should take appropriate precautions by remaining indoors and staying away from the IRGC. (U.S. Central Command Video)",
+      "type": "video",
+      "branch": "Joint",
+      "unit_name": "U.S. Central Command Public Affairs",
+      "date_published": "Jan 02, 2027 00:52 UTC",
+      "timestamp": "2027-01-02T00:52:31+00:00",
+      "country": "Undisclosed Location",
+      "state": "",
+      "city": "",
+      "location_display": "Undisclosed Location",
+      "url": "https://www.dvidshub.net/video/1034784/centcom-initiates-major-combat-operations-against-irans-islamic-revolutionary-guard-corps-irgc",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2701/1034784/DOD_112242959.0000001/122x92_q95.jpg",
+      "keywords": [
+        "Iran",
+        "CENTCOM",
+        "EpicFury"
+      ],
+      "credit": "",
+      "duration": 60,
+      "aspect_ratio": "16:9",
+      "commands": [
+        "CENTCOM"
+      ],
+      "hours_old": 2.903553141666667,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
+    {
+      "id": "image:10181371",
+      "title": "Coast Guard interdicts 67 suspected aliens near San Diego",
+      "description": "Coast Guard boatcrew members, assigned to Maritime...",
+      "type": "image",
+      "branch": "Coast Guard",
+      "unit_name": "U.S. Coast Guard Southwest",
+      "date_published": "Jan 02, 2027 00:47 UTC",
+      "timestamp": "2027-01-02T00:47:14+00:00",
+      "country": "United States",
+      "state": "California",
+      "city": "San Diego",
+      "location_display": "San Diego, California, United States",
+      "url": "https://www.dvidshub.net/image/10181371/coast-guard-interdicts-67-suspected-aliens-near-san-diego",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2701/10181371/122x92_q95.jpg",
+      "keywords": [
+        "Southern Border",
+        "Coast  Guard",
+        "USCG",
+        "Border Trident"
+      ],
+      "credit": "PO3 Richard Uranga",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [],
+      "hours_old": 2.990904208888889,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": []
+    },
     {
       "id": "image:10181366",
       "title": "JTF-DC Guardsmen conduct presence patrol",
@@ -60,7 +491,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 2.2138194991666666,
+      "hours_old": 7.046156616388889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -91,7 +522,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 2.213819503333333,
+      "hours_old": 7.0461566286111115,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -122,7 +553,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 2.213819506388889,
+      "hours_old": 7.046156635555556,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -153,7 +584,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 2.2140972866666666,
+      "hours_old": 7.046434419166666,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -178,7 +609,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 2.4729861575,
+      "hours_old": 7.305323312777778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -203,7 +634,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 2.4729861625000003,
+      "hours_old": 7.305323318611111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -228,7 +659,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 2.481119213611111,
+      "hours_old": 7.313489283333334,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -260,7 +691,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 5.348263924722223,
+      "hours_old": 10.18060110138889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -291,7 +722,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 9.778897071388888,
+      "hours_old": 14.611267173333333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -323,7 +754,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 17.049408384166668,
+      "hours_old": 21.881815848611108,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -355,7 +786,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 17.051352833333333,
+      "hours_old": 21.8837603,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -385,7 +816,7 @@
       "duration": "",
       "aspect_ratio": "square",
       "commands": [],
-      "hours_old": 20.434408366944446,
+      "hours_old": 25.26681582666667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -415,7 +846,7 @@
       "duration": "",
       "aspect_ratio": "square",
       "commands": [],
-      "hours_old": 20.43718615722222,
+      "hours_old": 25.26959361861111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -445,7 +876,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 20.439408393055555,
+      "hours_old": 25.271815861666667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -472,7 +903,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 21.58246404638889,
+      "hours_old": 26.414871590833336,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -501,7 +932,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 22.06075512027778,
+      "hours_old": 26.893126404722224,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -526,7 +957,7 @@
       "duration": 5,
       "aspect_ratio": "9:16",
       "commands": [],
-      "hours_old": 24.399029698611113,
+      "hours_old": 29.231436475833334,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -557,7 +988,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 25.693063683888887,
+      "hours_old": 30.525433762777777,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -588,7 +1019,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 25.89465292388889,
+      "hours_old": 30.72699019722222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -619,7 +1050,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 25.901319588333333,
+      "hours_old": 30.733656859444448,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -650,7 +1081,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 25.911041808055558,
+      "hours_old": 30.74337907611111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -681,7 +1112,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 25.926597360833334,
+      "hours_old": 30.758934626666665,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -713,7 +1144,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 25.93798624638889,
+      "hours_old": 30.77032350972222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -745,7 +1176,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 25.993264020555557,
+      "hours_old": 30.825601281944444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -777,7 +1208,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 26.122708400277777,
+      "hours_old": 30.9550455975,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -809,7 +1240,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 26.237152905555554,
+      "hours_old": 31.06949016388889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -836,7 +1267,7 @@
       "duration": 140,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 27.21486294527778,
+      "hours_old": 32.04726969,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -868,7 +1299,7 @@
       "duration": 78,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 27.420381693611112,
+      "hours_old": 32.25271989722222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -900,7 +1331,7 @@
       "duration": 88,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 28.43538340666667,
+      "hours_old": 33.2677807575,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -925,7 +1356,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 28.610039320277775,
+      "hours_old": 33.44247901916667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -950,7 +1381,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 29.62142816,
+      "hours_old": 34.45386782805556,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -977,7 +1408,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 31.470008114722223,
+      "hours_old": 36.3023781875,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1008,7 +1439,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 31.777152531111113,
+      "hours_old": 36.60955285638889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1039,7 +1470,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 31.777152535555555,
+      "hours_old": 36.609552861944444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1070,7 +1501,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 31.77715253888889,
+      "hours_old": 36.60955286944444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1101,7 +1532,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 31.777152542222222,
+      "hours_old": 36.60955288472223,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1132,7 +1563,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 31.77715254527778,
+      "hours_old": 36.609552891111115,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1164,7 +1595,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 31.803541436666666,
+      "hours_old": 36.63594178611111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1196,7 +1627,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 31.80354144,
+      "hours_old": 36.63594179166667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1228,7 +1659,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 31.803541446111108,
+      "hours_old": 36.63594180222222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1260,7 +1691,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 31.80354144916667,
+      "hours_old": 36.63594180944445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1292,7 +1723,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 31.803819221111112,
+      "hours_old": 36.636219575000005,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1326,7 +1757,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 31.96986295583333,
+      "hours_old": 36.80226970472222,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -1351,7 +1782,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 32.15579730722222,
+      "hours_old": 36.98820479361111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1379,7 +1810,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 33.04531708361111,
+      "hours_old": 37.87775677444445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1409,7 +1840,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 33.356150424999996,
+      "hours_old": 38.18859012055555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1440,7 +1871,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 33.75135286583333,
+      "hours_old": 38.58376035416667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1471,7 +1902,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 33.75135286888889,
+      "hours_old": 38.58376035916667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1502,7 +1933,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 33.75163064972222,
+      "hours_old": 38.58403814194444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1533,7 +1964,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 33.751630652500005,
+      "hours_old": 38.58403814666667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1564,7 +1995,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 33.75163065555556,
+      "hours_old": 38.584038151111116,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1596,7 +2027,7 @@
       "duration": 212,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 33.97399450611111,
+      "hours_old": 38.80639188583333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1625,7 +2056,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 35.07847408083333,
+      "hours_old": 39.91088083722222,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -1654,7 +2085,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 35.11902969472222,
+      "hours_old": 39.951436470000004,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -1686,7 +2117,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 36.82965250722222,
+      "hours_old": 41.66205281972222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1718,7 +2149,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 36.83159697305556,
+      "hours_old": 41.66399729638889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1750,7 +2181,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 36.83493030277778,
+      "hours_old": 41.667330624444446,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1782,7 +2213,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 36.836874744722216,
+      "hours_old": 41.66927506416667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1814,7 +2245,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 36.838541407499996,
+      "hours_old": 41.67094172583334,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1846,7 +2277,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 36.84048584638889,
+      "hours_old": 41.67288616277778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1878,7 +2309,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 36.84215251055556,
+      "hours_old": 41.67455282472222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1910,7 +2341,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 36.844374726944444,
+      "hours_old": 41.67677503722222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1942,7 +2373,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 36.84631916861111,
+      "hours_old": 41.678719476666664,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -1974,7 +2405,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 36.84993027694444,
+      "hours_old": 41.6823305825,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2006,7 +2437,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 36.85243027333333,
+      "hours_old": 41.68483057638889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2038,7 +2469,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 36.855763603611116,
+      "hours_old": 41.68816390305555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2070,7 +2501,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 36.867430265277775,
+      "hours_old": 41.699830561944445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2102,7 +2533,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 36.87354136638889,
+      "hours_old": 41.70594166055555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2136,7 +2567,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 36.903716717500004,
+      "hours_old": 41.73611411722222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2170,7 +2601,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 36.90399450138889,
+      "hours_old": 41.736391903055555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2202,7 +2633,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 41.52976086555556,
+      "hours_old": 46.362161433333334,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -2232,7 +2663,7 @@
       "duration": 131,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 47.029548354166664,
+      "hours_old": 51.861886534166665,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2264,7 +2695,7 @@
       "duration": 675,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 47.576494512500005,
+      "hours_old": 52.408891876944445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2294,7 +2725,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 48.12881955277778,
+      "hours_old": 52.96115679361111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2324,7 +2755,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 48.12909733305556,
+      "hours_old": 52.96143457666667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2354,7 +2785,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 48.129097335277784,
+      "hours_old": 52.961434581111114,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2384,7 +2815,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 48.1290973375,
+      "hours_old": 52.96143458611111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2414,7 +2845,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 48.12909734,
+      "hours_old": 52.96143459111111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2444,7 +2875,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 48.129097342222224,
+      "hours_old": 52.96143459555555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2474,7 +2905,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 48.12937512333333,
+      "hours_old": 52.9617123775,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2504,7 +2935,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 48.129375125555555,
+      "hours_old": 52.961712381944444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2534,7 +2965,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 48.13298618194444,
+      "hours_old": 52.965323381111105,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2564,7 +2995,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 48.13298618555556,
+      "hours_old": 52.96532338694445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2594,7 +3025,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 48.13326396611111,
+      "hours_old": 52.96560116916667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2624,7 +3055,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 48.13326396944444,
+      "hours_old": 52.965601173611105,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2654,7 +3085,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 48.133263971666665,
+      "hours_old": 52.965601177777785,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2684,7 +3115,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 48.13326397388889,
+      "hours_old": 52.96560118222222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2714,7 +3145,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 48.13354175388889,
+      "hours_old": 52.965878968333335,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2744,7 +3175,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 48.133541756111114,
+      "hours_old": 52.96587897305555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2774,7 +3205,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 48.13381953611111,
+      "hours_old": 52.96615675527778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2804,7 +3235,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 48.133819538333334,
+      "hours_old": 52.966156759722224,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2834,7 +3265,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 48.13381954111111,
+      "hours_old": 52.96615677,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2864,7 +3295,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 48.13409732138889,
+      "hours_old": 52.966434553333336,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2894,7 +3325,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 48.134097323611115,
+      "hours_old": 52.96643455833333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2924,7 +3355,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 48.13409732611111,
+      "hours_old": 52.96643456277778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2954,7 +3385,7 @@
       "duration": "",
       "aspect_ratio": "portrait",
       "commands": [],
-      "hours_old": 48.13437510611111,
+      "hours_old": 52.966712345000005,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -2984,103 +3415,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 49.27198372833333,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10180489",
-      "title": "Nearly Four Decades of Service: Col. Jennifer Neris Reflects on Career, Adaptability and What Lies Ahead",
-      "description": "Then Air Force Capt. Jennifer Neris takes photo in front...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "Defense Logistics Agency Energy",
-      "date_published": "Dec 30, 2026 21:37 UTC",
-      "timestamp": "2026-12-30T21:37:22+00:00",
-      "country": "United States",
-      "state": "Virginia",
-      "city": "Fort Belvoir",
-      "location_display": "Fort Belvoir, Virginia, United States",
-      "url": "https://www.dvidshub.net/image/10180489/nearly-four-decades-service-col-jennifer-neris-reflects-career-adaptability-and-lies-ahead",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10180489/122x92_q95.jpg",
-      "keywords": [
-        "#DLAEnergy",
-        "#EnlistedToOfficer",
-        "#SuperIntelligence",
-        "#MilRetirement",
-        "#WomenInLogistics",
-        "#JointWarfighter"
-      ],
-      "credit": "",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [],
-      "hours_old": 49.323541849166666,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10180488",
-      "title": "Nearly Four Decades of Service: Col. Jennifer Neris Reflects on Career, Adaptability and What Lies Ahead",
-      "description": "Iraq deployment photo of then Air Force 1st Lt. Jennifer...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "Defense Logistics Agency Energy",
-      "date_published": "Dec 30, 2026 21:37 UTC",
-      "timestamp": "2026-12-30T21:37:22+00:00",
-      "country": "United States",
-      "state": "Virginia",
-      "city": "Fort Belvoir",
-      "location_display": "Fort Belvoir, Virginia, United States",
-      "url": "https://www.dvidshub.net/image/10180488/nearly-four-decades-service-col-jennifer-neris-reflects-career-adaptability-and-lies-ahead",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10180488/122x92_q95.jpg",
-      "keywords": [
-        "#DLAEnergy",
-        "#EnlistedToOfficer",
-        "#SuperIntelligence",
-        "#MilRetirement",
-        "#WomenInLogistics",
-        "#JointWarfighter"
-      ],
-      "credit": "",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [],
-      "hours_old": 49.32354185388889,
-      "is_deployment": true,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10180487",
-      "title": "Nearly Four Decades of Service: Col. Jennifer Neris Reflects on Career, Adaptability and What Lies Ahead",
-      "description": "Air Force Col. Jennifer Neris driving vehicles on...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "Defense Logistics Agency Energy",
-      "date_published": "Dec 30, 2026 21:37 UTC",
-      "timestamp": "2026-12-30T21:37:22+00:00",
-      "country": "United States",
-      "state": "Virginia",
-      "city": "Fort Belvoir",
-      "location_display": "Fort Belvoir, Virginia, United States",
-      "url": "https://www.dvidshub.net/image/10180487/nearly-four-decades-service-col-jennifer-neris-reflects-career-adaptability-and-lies-ahead",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10180487/122x92_q95.jpg",
-      "keywords": [
-        "#DLAEnergy",
-        "#EnlistedToOfficer",
-        "#SuperIntelligence",
-        "#MilRetirement",
-        "#WomenInLogistics",
-        "#JointWarfighter"
-      ],
-      "credit": "",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [],
-      "hours_old": 49.323541857777776,
+      "hours_old": 54.10442340055556,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3112,7 +3447,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 49.32361923194444,
+      "hours_old": 54.15598930833333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3145,7 +3480,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 49.42663065777778,
+      "hours_old": 54.25903816555556,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3172,7 +3507,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 49.439963955833335,
+      "hours_old": 54.27237142944444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3199,7 +3534,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 49.440241736666664,
+      "hours_old": 54.27264921194445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3226,7 +3561,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 49.45829728555556,
+      "hours_old": 54.29070475666666,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3258,7 +3593,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 50.08847407527778,
+      "hours_old": 54.92088082861111,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -3292,7 +3627,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 50.12514079583333,
+      "hours_old": 54.95754755916666,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -3326,7 +3661,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 50.153474134722224,
+      "hours_old": 54.98588090722222,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -3359,7 +3694,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 50.78274179694444,
+      "hours_old": 55.615149324444445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3392,7 +3727,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 50.782741800555556,
+      "hours_old": 55.61514933027778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3425,7 +3760,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 50.78274181277778,
+      "hours_old": 55.61514935027778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3458,7 +3793,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 50.783019581666665,
+      "hours_old": 55.61542711333334,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3491,7 +3826,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 50.78301958472222,
+      "hours_old": 55.615427118333336,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3524,7 +3859,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 50.783019593611115,
+      "hours_old": 55.615427132777775,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3557,7 +3892,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 50.783297365277775,
+      "hours_old": 55.61570490083333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3590,7 +3925,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 50.83440852166667,
+      "hours_old": 55.66681608555555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3623,7 +3958,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 50.83468630277778,
+      "hours_old": 55.66709386861111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3656,7 +3991,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 50.83468630861111,
+      "hours_old": 55.66709387361111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3689,7 +4024,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 50.834686311666665,
+      "hours_old": 55.66709387861111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3719,37 +4054,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 51.12056369027778,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10180455",
-      "title": "Commissary Shopping Privileges in 2027",
-      "description": "Commissary Shopping Privileges in 2027",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "Defense Commissary Agency",
-      "date_published": "Dec 30, 2026 19:49 UTC",
-      "timestamp": "2026-12-30T19:49:25+00:00",
-      "country": "United States",
-      "state": "Virginia",
-      "city": "Fort Lee",
-      "location_display": "Fort Lee, Virginia, United States",
-      "url": "https://www.dvidshub.net/image/10180455/commissary-shopping-privileges-2027",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10180455/122x92_q95.jpg",
-      "keywords": [
-        "DECA",
-        "Defense Commissary Agency",
-        "commissary benefit",
-        "Commissary shopping"
-      ],
-      "credit": "",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [],
-      "hours_old": 51.12270850861111,
+      "hours_old": 55.952933771388885,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3777,7 +4082,7 @@
       "duration": "",
       "aspect_ratio": "square",
       "commands": [],
-      "hours_old": 51.17131923,
+      "hours_old": 56.00371959222222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3806,7 +4111,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 51.293897027777774,
+      "hours_old": 56.12626711055555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3835,36 +4140,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 51.503619275000005,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10180445",
-      "title": "Outpatient Nutrition Clinic",
-      "description": "Gezlyn Herrera, a medical support assistant with the...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "Walter Reed National Military Medical Center",
-      "date_published": "Dec 30, 2026 19:24 UTC",
-      "timestamp": "2026-12-30T19:24:36+00:00",
-      "country": "United States",
-      "state": "Maryland",
-      "city": "Bethesda",
-      "location_display": "Bethesda, Maryland, United States",
-      "url": "https://www.dvidshub.net/image/10180445/outpatient-nutrition-clinic",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10180445/122x92_q95.jpg",
-      "keywords": [
-        "Walter Reed",
-        "Bethesda",
-        "Military Treament Facility (MTF)"
-      ],
-      "credit": "Roan Smith",
-      "duration": "",
-      "aspect_ratio": "landscape",
-      "commands": [],
-      "hours_old": 51.536319623333334,
+      "hours_old": 56.33598936888889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3895,38 +4171,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 51.62361925472222,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10180444",
-      "title": "ILLINOIS ARMY NATIONAL GUARD NOMINATES CHIEF WARRANT OFFICER 2 KATE L. DURBIN FOR PRESTIGIOUS GENERAL DOUGLAS MACARTHUR LEADERSHIP AWARD",
-      "description": "Warrant Officer 2 Kate Durbin, a human resources...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "Joint Force Headquarters - Illinois National Guard Public Affairs",
-      "date_published": "Dec 30, 2026 19:18 UTC",
-      "timestamp": "2026-12-30T19:18:15+00:00",
-      "country": "United States",
-      "state": "Illinois",
-      "city": "Peoria",
-      "location_display": "Peoria, Illinois, United States",
-      "url": "https://www.dvidshub.net/image/10180444/illinois-army-national-guard-nominates-chief-warrant-officer-2-kate-l-durbin-prestigious-general-douglas-macarthur-leadership-award",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10180444/122x92_q95.jpg",
-      "keywords": [
-        "Illinois",
-        "National Guard",
-        "GDMLA",
-        "Leadership",
-        "Recognition"
-      ],
-      "credit": "",
-      "duration": "",
-      "aspect_ratio": "portrait",
-      "commands": [],
-      "hours_old": 51.64215293944444,
+      "hours_old": 56.45598933944445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3957,7 +4202,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 51.67337262611111,
+      "hours_old": 56.5058123025,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -3982,7 +4227,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 51.682186183888895,
+      "hours_old": 56.5145936625,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4007,7 +4252,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 51.682463965,
+      "hours_old": 56.514871445555556,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4032,7 +4277,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 51.68246396777778,
+      "hours_old": 56.51487145055556,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4060,7 +4305,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 51.682741748611114,
+      "hours_old": 56.51514923277777,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4092,7 +4337,7 @@
       "duration": 692,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 51.84760564916667,
+      "hours_old": 56.680003050555555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4119,7 +4364,7 @@
       "duration": 140,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 51.97482780694444,
+      "hours_old": 56.80722509416667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4146,7 +4391,7 @@
       "duration": 881,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 51.974827812499996,
+      "hours_old": 56.80722511555555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4173,7 +4418,7 @@
       "duration": 703,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 51.97482781777778,
+      "hours_old": 56.807225126666665,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4200,7 +4445,7 @@
       "duration": 1064,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 51.97510555055556,
+      "hours_old": 56.807502803055556,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4227,7 +4472,7 @@
       "duration": 464,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 51.97510556833333,
+      "hours_old": 56.80750284361111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4254,7 +4499,7 @@
       "duration": 682,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 51.97510557388889,
+      "hours_old": 56.80750285361111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4281,7 +4526,7 @@
       "duration": 870,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 51.97510557944444,
+      "hours_old": 56.80750286277778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4308,7 +4553,7 @@
       "duration": 18,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 51.975383334444444,
+      "hours_old": 56.80778059833333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4335,7 +4580,7 @@
       "duration": 1230,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 51.97538334027777,
+      "hours_old": 56.80778061083333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4365,7 +4610,7 @@
       "duration": 124,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 52.12871501111111,
+      "hours_old": 56.96105322333333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4397,65 +4642,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 52.228619260833334,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10180404",
-      "title": "Fabrics, textiles, embroidery industry expert leads America\u2019s flag makers",
-      "description": "This Army sergeant major flag, created by the DLA Troop...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "Defense Logistics Agency",
-      "date_published": "Dec 30, 2026 18:43 UTC",
-      "timestamp": "2026-12-30T18:43:03+00:00",
-      "country": "United States",
-      "state": "Pennsylvania",
-      "city": "Philadelphia",
-      "location_display": "Philadelphia, Pennsylvania, United States",
-      "url": "https://www.dvidshub.net/image/10180404/fabrics-textiles-embroidery-industry-expert-leads-americas-flag-makers",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10180404/122x92_q95.jpg",
-      "keywords": [
-        "Clothing & Textiles"
-      ],
-      "credit": "Mikia Muhammad",
-      "duration": "",
-      "aspect_ratio": "portrait",
-      "commands": [],
-      "hours_old": 52.22881961055556,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10180400",
-      "title": "Fabrics, textiles, embroidery industry expert leads America\u2019s flag makers",
-      "description": "DLA Troop Support Clothing Textiles Flag Room Supervisor...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "Defense Logistics Agency",
-      "date_published": "Dec 30, 2026 18:43 UTC",
-      "timestamp": "2026-12-30T18:43:03+00:00",
-      "country": "United States",
-      "state": "District of Columbia",
-      "city": "Washington",
-      "location_display": "Washington, District of Columbia, United States",
-      "url": "https://www.dvidshub.net/image/10180400/fabrics-textiles-embroidery-industry-expert-leads-americas-flag-makers",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10180400/122x92_q95.jpg",
-      "keywords": [
-        "DLA",
-        "DLA Troop Support",
-        "Flag Room",
-        "Army",
-        "Clothing & Textiles"
-      ],
-      "credit": "Mikia Muhammad",
-      "duration": "",
-      "aspect_ratio": "portrait",
-      "commands": [],
-      "hours_old": 52.228819615,
+      "hours_old": 57.06098934861111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4487,7 +4674,7 @@
       "duration": "",
       "aspect_ratio": "square",
       "commands": [],
-      "hours_old": 52.367430703888886,
+      "hours_old": 57.19976797944444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4519,7 +4706,7 @@
       "duration": "",
       "aspect_ratio": "square",
       "commands": [],
-      "hours_old": 52.36743070777778,
+      "hours_old": 57.199767987222224,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4551,39 +4738,7 @@
       "duration": "",
       "aspect_ratio": "square",
       "commands": [],
-      "hours_old": 52.367430711666664,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "image:10180371",
-      "title": "Naval Hospital Twentynine Palms expands specialty hearing care to Bridgeport, China Lake through tele-audiology",
-      "description": "Hospitalman Braylon Pierce receives specialty hearing...",
-      "type": "image",
-      "branch": "Joint",
-      "unit_name": "Naval Hospital Twentynine Palms",
-      "date_published": "Dec 30, 2026 18:34 UTC",
-      "timestamp": "2026-12-30T18:34:44+00:00",
-      "country": "United States",
-      "state": "California",
-      "city": "Bridgeport",
-      "location_display": "Bridgeport, California, United States",
-      "url": "https://www.dvidshub.net/image/10180371/naval-hospital-twentynine-palms-expands-specialty-hearing-care-bridgeport-china-lake-through-tele-audiology",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10180371/122x92_q95.jpg",
-      "keywords": [
-        "military health",
-        "Navy medicine",
-        "Telehealth",
-        "audiology",
-        "dha",
-        "corpsman"
-      ],
-      "credit": "",
-      "duration": "",
-      "aspect_ratio": "square",
-      "commands": [],
-      "hours_old": 52.367430715000005,
+      "hours_old": 57.19976799277778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4615,7 +4770,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 52.367508156666666,
+      "hours_old": 57.1998782475,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4643,7 +4798,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 52.6997615225,
+      "hours_old": 57.53220120305555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4670,7 +4825,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 52.7252418275,
+      "hours_old": 57.557649373333334,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4697,7 +4852,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 52.725241830555554,
+      "hours_old": 57.55764937805556,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4724,7 +4879,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 52.725241833333335,
+      "hours_old": 57.557649382499996,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4751,7 +4906,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 52.72551961388889,
+      "hours_old": 57.55792716472222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4778,7 +4933,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 52.725519616666666,
+      "hours_old": 57.55792716916667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4805,7 +4960,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 52.72551961861111,
+      "hours_old": 57.55792717305555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4832,7 +4987,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 52.72579739916667,
+      "hours_old": 57.55820495527778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4859,7 +5014,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 52.7257974025,
+      "hours_old": 57.558204960833336,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4886,7 +5041,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 52.72607518277778,
+      "hours_old": 57.55848274361111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4913,7 +5068,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 52.72607518583333,
+      "hours_old": 57.55848274805555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4941,7 +5096,7 @@
       "duration": 151,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 52.962048349444444,
+      "hours_old": 57.79438652694444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4968,7 +5123,7 @@
       "duration": 1687,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 53.002049961388884,
+      "hours_old": 57.8344473575,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -4995,7 +5150,7 @@
       "duration": 111,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 53.00232775222222,
+      "hours_old": 57.83472514416667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5022,7 +5177,7 @@
       "duration": 85,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 53.00232776027777,
+      "hours_old": 57.83472515333333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5049,7 +5204,7 @@
       "duration": 70,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 53.00232776666667,
+      "hours_old": 57.83472516194444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5076,7 +5231,7 @@
       "duration": 1408,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 53.002605600555555,
+      "hours_old": 57.83500297055556,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5108,7 +5263,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 53.490008214999996,
+      "hours_old": 58.32237833222222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5140,7 +5295,7 @@
       "duration": 59,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 54.013196326666666,
+      "hours_old": 58.84560307722223,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5172,7 +5327,7 @@
       "duration": 46,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 54.01347411305556,
+      "hours_old": 58.84588086777777,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5204,7 +5359,7 @@
       "duration": 75,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 54.01347412111111,
+      "hours_old": 58.845880880555555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5234,7 +5389,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 54.098094185,
+      "hours_old": 58.93049475027778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5259,7 +5414,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 54.28334151138888,
+      "hours_old": 59.11571161166667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5286,7 +5441,7 @@
       "duration": 10,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 54.607326117777774,
+      "hours_old": 59.4396642975,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5313,7 +5468,7 @@
       "duration": 10,
       "aspect_ratio": "9:16",
       "commands": [],
-      "hours_old": 54.60843722305556,
+      "hours_old": 59.44077540166666,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5345,7 +5500,7 @@
       "duration": 225,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 54.74510564194444,
+      "hours_old": 59.57750294861111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5379,7 +5534,7 @@
       "duration": 129,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 54.87565943166667,
+      "hours_old": 59.70799765472222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5411,7 +5566,7 @@
       "duration": 1064,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 54.93399455638889,
+      "hours_old": 59.76639192138889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5443,7 +5598,7 @@
       "duration": 1181,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 54.93427232777778,
+      "hours_old": 59.7666696875,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5470,7 +5625,7 @@
       "duration": 695,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 54.93427236388889,
+      "hours_old": 59.766669729722224,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5501,7 +5656,7 @@
       "duration": 103,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 55.74538170722222,
+      "hours_old": 60.57771991722222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5535,7 +5690,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 56.68326371388889,
+      "hours_old": 61.51566410638889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5569,7 +5724,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 56.68354149527777,
+      "hours_old": 61.51594188972222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5603,7 +5758,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 56.683541498333334,
+      "hours_old": 61.515941894722225,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5637,7 +5792,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 56.68354150111111,
+      "hours_old": 61.51594189944444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5664,7 +5819,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 60.21945261472222,
+      "hours_old": 65.05182271138888,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5691,7 +5846,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 60.26750822333334,
+      "hours_old": 65.09987834472223,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5720,7 +5875,7 @@
       "duration": 138,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 61.66177058833333,
+      "hours_old": 66.49410879472222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5754,7 +5909,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 64.54875186972222,
+      "hours_old": 69.38115862194445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5788,7 +5943,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 65.73604145916666,
+      "hours_old": 70.56844182444445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5822,7 +5977,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 65.73631924055556,
+      "hours_old": 70.5687196075,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5856,7 +6011,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 65.7363192436111,
+      "hours_old": 70.5687196125,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5890,7 +6045,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 65.73631925944444,
+      "hours_old": 70.56871964277778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5924,7 +6079,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 65.73631926166667,
+      "hours_old": 70.5687196475,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5958,7 +6113,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 65.73631926361111,
+      "hours_old": 70.56871965250001,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -5992,7 +6147,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 65.73631926666667,
+      "hours_old": 70.5687196575,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6026,7 +6181,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 65.73659702444444,
+      "hours_old": 70.56899739611111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6060,7 +6215,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 65.73659702722223,
+      "hours_old": 70.56899740083333,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6094,7 +6249,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 65.73659702916667,
+      "hours_old": 70.56899740527777,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6128,7 +6283,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 65.73659703194444,
+      "hours_old": 70.56899741027777,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6162,7 +6317,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 65.73687481222223,
+      "hours_old": 70.56927519277778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6193,7 +6348,7 @@
       "duration": 73,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 67.36427235111111,
+      "hours_old": 72.1966697575,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6227,7 +6382,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 67.55788341222222,
+      "hours_old": 72.39028073777777,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6259,7 +6414,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 68.06326367777778,
+      "hours_old": 72.89566404166666,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6293,7 +6448,7 @@
       "commands": [
         "INDOPACOM"
       ],
-      "hours_old": 68.20482791388889,
+      "hours_old": 73.03722532333335,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -6325,7 +6480,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 68.4508719825,
+      "hours_old": 73.28327255277777,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6352,7 +6507,7 @@
       "duration": 25,
       "aspect_ratio": "9:16",
       "commands": [],
-      "hours_old": 68.60260393527778,
+      "hours_old": 73.43494214833333,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -6383,7 +6538,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 71.25718622111111,
+      "hours_old": 76.08959373388889,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6414,7 +6569,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 71.25718622444444,
+      "hours_old": 76.08959373916667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6445,7 +6600,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 71.2571862275,
+      "hours_old": 76.08959374416666,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6476,7 +6631,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 71.25718623083333,
+      "hours_old": 76.08959375027777,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6506,7 +6661,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 71.25718623333333,
+      "hours_old": 76.089593755,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6537,7 +6692,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 71.25746399472222,
+      "hours_old": 76.089871505,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6568,7 +6723,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 71.25746401416667,
+      "hours_old": 76.08987153777778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6600,7 +6755,7 @@
       "duration": 228,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 71.85677236972222,
+      "hours_old": 76.68916977694444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6628,7 +6783,7 @@
       "duration": 753,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 72.61760565555556,
+      "hours_old": 77.45000304166668,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6660,7 +6815,7 @@
       "duration": 179,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 72.71538345083333,
+      "hours_old": 77.54778085027777,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6687,7 +6842,7 @@
       "duration": 329,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 73.10760567916667,
+      "hours_old": 77.94000308194445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6714,7 +6869,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 73.12361929916666,
+      "hours_old": 77.95598940305555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6739,7 +6894,7 @@
       "duration": 350,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 75.3604185436111,
+      "hours_old": 80.19282534472222,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -6771,7 +6926,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 76.794730425,
+      "hours_old": 81.62710053666666,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6798,7 +6953,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 77.07250819194444,
+      "hours_old": 81.90487829777777,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6830,7 +6985,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 77.22695264138889,
+      "hours_old": 82.05932274999999,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6855,7 +7010,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 77.33801959888888,
+      "hours_old": 82.17042713694444,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6880,7 +7035,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 77.33809488472221,
+      "hours_old": 82.17053458777778,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6912,7 +7067,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 77.96195265277777,
+      "hours_old": 82.79432276694445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6937,7 +7092,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 78.75587266888888,
+      "hours_old": 83.58831237472222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6964,7 +7119,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 78.7560751513889,
+      "hours_old": 83.58848269722222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -6996,7 +7151,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 78.99000823666667,
+      "hours_old": 83.82237835583334,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7026,7 +7181,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 81.4772304525,
+      "hours_old": 86.30960058861112,
       "is_deployment": true,
       "views": 0,
       "carriers": []
@@ -7053,7 +7208,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 89.84337268277778,
+      "hours_old": 94.67581239611111,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7084,7 +7239,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 94.90948378583334,
+      "hours_old": 99.74192349500001,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7113,7 +7268,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 95.37093727555556,
+      "hours_old": 100.20327549222223,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7144,7 +7299,7 @@
       "duration": 54,
       "aspect_ratio": "16:9",
       "commands": [],
-      "hours_old": 96.95010394666667,
+      "hours_old": 101.78244216555555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7176,7 +7331,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 97.226119365,
+      "hours_old": 102.05848949694445,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7207,7 +7362,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 101.39556382305557,
+      "hours_old": 106.22793396916667,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7237,7 +7392,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 101.60445271722222,
+      "hours_old": 106.43682285111112,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7267,7 +7422,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 103.14837269972223,
+      "hours_old": 107.980812415,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7296,7 +7451,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 103.29500826083334,
+      "hours_old": 108.12737839555555,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7334,7 +7489,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 105.34028602138889,
+      "hours_old": 110.17265615388888,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7359,7 +7514,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 111.37170602416667,
+      "hours_old": 116.20414574111112,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7388,7 +7543,7 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 129.2296440238889,
+      "hours_old": 134.06201531333332,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7417,7 +7572,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 146.08527675861112,
+      "hours_old": 150.9176775822222,
       "is_deployment": false,
       "views": 0,
       "carriers": []
@@ -7446,41 +7601,309 @@
       "duration": "",
       "aspect_ratio": "landscape",
       "commands": [],
-      "hours_old": 146.2593662411111,
-      "is_deployment": false,
-      "views": 0,
-      "carriers": []
-    },
-    {
-      "id": "news:582140",
-      "title": "A Warm Meal at the Pier: How Bataan's Culinary Specialists Make the Holidays Feel Like Home",
-      "description": "The soft hum of kitchen exhaust fans whirring to life pierced the quite of Christmas morning. While most of the crew were still sleeping peacefully under the red lights, the culinary specialists aboard USS Bataan (LHD 5) were already getting started.",
-      "type": "news",
-      "branch": "Navy",
-      "unit_name": "USS Bataan (LHD 5)",
-      "date_published": "Dec 25, 2026 23:16 UTC",
-      "timestamp": "2026-12-25T23:16:14+00:00",
-      "country": "United States",
-      "state": "Virginia",
-      "city": "Norfolk",
-      "location_display": "Norfolk, Virginia, United States",
-      "url": "https://www.dvidshub.net/news/582140/warm-meal-pier-bataans-culinary-specialists-make-holidays-feel-like-home",
-      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2612/10179017/122x92_q95.jpg",
-      "keywords": [
-        "LHD 5",
-        "USS Bataan (LHD 5)"
-      ],
-      "credit": "SN Perry Owens",
-      "duration": "",
-      "aspect_ratio": "",
-      "commands": [],
-      "hours_old": 167.6739282625,
+      "hours_old": 151.09173752777775,
       "is_deployment": false,
       "views": 0,
       "carriers": []
     }
   ],
   "carriers": [
+    {
+      "id": "image:10181381",
+      "title": "USS George H.W. Bush Launches Fighter Jets",
+      "description": "Nimitz-class aircraft carrier USS George H.W. Bush (CVN...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "U.S. Central Command Public Affairs",
+      "date_published": "Jan 02, 2027 01:45 UTC",
+      "timestamp": "2027-01-02T01:45:48+00:00",
+      "country": "Undisclosed Location",
+      "state": "",
+      "city": "",
+      "location_display": "Undisclosed Location",
+      "url": "https://www.dvidshub.net/image/10181381/uss-george-hw-bush-launches-fighter-jets",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2701/10181381/122x92_q95.jpg",
+      "keywords": [
+        "Iran",
+        "CENTCOM",
+        "EpicFury"
+      ],
+      "credit": "NAVCENT Public Affairs",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [
+        "CENTCOM"
+      ],
+      "hours_old": 2.019581524722222,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": [
+        "USS George H.W. Bush (CVN 77)"
+      ]
+    },
+    {
+      "id": "image:10181380",
+      "title": "USS George H.W. Bush Launches Fighter Jets",
+      "description": "Nimitz-class aircraft carrier USS George H.W. Bush (CVN...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "U.S. Central Command Public Affairs",
+      "date_published": "Jan 02, 2027 01:45 UTC",
+      "timestamp": "2027-01-02T01:45:48+00:00",
+      "country": "Undisclosed Location",
+      "state": "",
+      "city": "",
+      "location_display": "Undisclosed Location",
+      "url": "https://www.dvidshub.net/image/10181380/uss-george-hw-bush-launches-fighter-jets",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2701/10181380/122x92_q95.jpg",
+      "keywords": [
+        "Iran",
+        "CENTCOM",
+        "EpicFury"
+      ],
+      "credit": "NAVCENT Public Affairs",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [
+        "CENTCOM"
+      ],
+      "hours_old": 2.0195815369444445,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": [
+        "USS George H.W. Bush (CVN 77)"
+      ]
+    },
+    {
+      "id": "image:10181379",
+      "title": "Aircraft Launch from USS Theodore Roosevelt in Support of Operation Epic Fury",
+      "description": "An F-35C Lightning II assigned to Strike Fighter...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "U.S. Central Command Public Affairs",
+      "date_published": "Jan 02, 2027 01:23 UTC",
+      "timestamp": "2027-01-02T01:23:47+00:00",
+      "country": "Undisclosed Location",
+      "state": "",
+      "city": "",
+      "location_display": "Undisclosed Location",
+      "url": "https://www.dvidshub.net/image/10181379/aircraft-launch-uss-theodore-roosevelt-support-operation-epic-fury",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2701/10181379/122x92_q95.jpg",
+      "keywords": [
+        "Iran",
+        "CENTCOM",
+        "epicfury"
+      ],
+      "credit": "",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [
+        "CENTCOM"
+      ],
+      "hours_old": 2.3844481127777777,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": [
+        "USS Theodore Roosevelt (CVN 71)"
+      ]
+    },
+    {
+      "id": "image:10181378",
+      "title": "Aircraft Launch from USS Theodore Roosevelt in Support of Operation Epic Fury",
+      "description": "An F/A-18E Super Hornet assigned to Strike Fighter...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "U.S. Central Command Public Affairs",
+      "date_published": "Jan 02, 2027 01:23 UTC",
+      "timestamp": "2027-01-02T01:23:46+00:00",
+      "country": "Undisclosed Location",
+      "state": "",
+      "city": "",
+      "location_display": "Undisclosed Location",
+      "url": "https://www.dvidshub.net/image/10181378/aircraft-launch-uss-theodore-roosevelt-support-operation-epic-fury",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2701/10181378/122x92_q95.jpg",
+      "keywords": [
+        "Iran",
+        "CENTCOM",
+        "epicfury"
+      ],
+      "credit": "",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [
+        "CENTCOM"
+      ],
+      "hours_old": 2.384725902777778,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": [
+        "USS Theodore Roosevelt (CVN 71)"
+      ]
+    },
+    {
+      "id": "image:10181377",
+      "title": "Aircraft Launch from USS Theodore Roosevelt in Support of Operation Epic Fury",
+      "description": "An F-35C Lightning II assigned to Strike Fighter...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "U.S. Central Command Public Affairs",
+      "date_published": "Jan 02, 2027 01:23 UTC",
+      "timestamp": "2027-01-02T01:23:46+00:00",
+      "country": "Undisclosed Location",
+      "state": "",
+      "city": "",
+      "location_display": "Undisclosed Location",
+      "url": "https://www.dvidshub.net/image/10181377/aircraft-launch-uss-theodore-roosevelt-support-operation-epic-fury",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2701/10181377/122x92_q95.jpg",
+      "keywords": [
+        "Iran",
+        "CENTCOM",
+        "epicfury"
+      ],
+      "credit": "NAVCENT Public Affairs",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [
+        "CENTCOM"
+      ],
+      "hours_old": 2.384725909722222,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": [
+        "USS Theodore Roosevelt (CVN 71)"
+      ]
+    },
+    {
+      "id": "image:10181376",
+      "title": "Aircraft Launch from USS Theodore Roosevelt in Support of Operation Epic Fury",
+      "description": "U.S. Sailors conduct flight operations on the flight...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "U.S. Central Command Public Affairs",
+      "date_published": "Jan 02, 2027 01:23 UTC",
+      "timestamp": "2027-01-02T01:23:46+00:00",
+      "country": "Undisclosed Location",
+      "state": "",
+      "city": "",
+      "location_display": "Undisclosed Location",
+      "url": "https://www.dvidshub.net/image/10181376/aircraft-launch-uss-theodore-roosevelt-support-operation-epic-fury",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2701/10181376/122x92_q95.jpg",
+      "keywords": [
+        "Iran",
+        "CENTCOM",
+        "epicfury"
+      ],
+      "credit": "NAVCENT Public Affairs",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [
+        "CENTCOM"
+      ],
+      "hours_old": 2.3847259155555554,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": [
+        "USS Theodore Roosevelt (CVN 71)"
+      ]
+    },
+    {
+      "id": "image:10181375",
+      "title": "Aircraft Launch from USS Theodore Roosevelt in Support of Operation Epic Fury",
+      "description": "An F/A-18E Super Hornet assigned to Strike Fighter...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "U.S. Central Command Public Affairs",
+      "date_published": "Jan 02, 2027 01:23 UTC",
+      "timestamp": "2027-01-02T01:23:45+00:00",
+      "country": "Undisclosed Location",
+      "state": "",
+      "city": "",
+      "location_display": "Undisclosed Location",
+      "url": "https://www.dvidshub.net/image/10181375/aircraft-launch-uss-theodore-roosevelt-support-operation-epic-fury",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2701/10181375/122x92_q95.jpg",
+      "keywords": [
+        "Iran",
+        "CENTCOM",
+        "epic fury"
+      ],
+      "credit": "NAVCENT Public Affairs",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [
+        "CENTCOM"
+      ],
+      "hours_old": 2.385003698888889,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": [
+        "USS Theodore Roosevelt (CVN 71)"
+      ]
+    },
+    {
+      "id": "image:10181374",
+      "title": "Aircraft Launch from USS Theodore Roosevelt in Support of Operation Epic Fury",
+      "description": "A U.S. Sailor directs the launch of an F/A-18F Super...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "U.S. Central Command Public Affairs",
+      "date_published": "Jan 02, 2027 01:23 UTC",
+      "timestamp": "2027-01-02T01:23:45+00:00",
+      "country": "Undisclosed Location",
+      "state": "",
+      "city": "",
+      "location_display": "Undisclosed Location",
+      "url": "https://www.dvidshub.net/image/10181374/aircraft-launch-uss-theodore-roosevelt-support-operation-epic-fury",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2701/10181374/122x92_q95.jpg",
+      "keywords": [
+        "Iran",
+        "CENTCOM",
+        "epic fury"
+      ],
+      "credit": "NAVCENT Public Affairs",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [
+        "CENTCOM"
+      ],
+      "hours_old": 2.3850037038888887,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": [
+        "USS Theodore Roosevelt (CVN 71)"
+      ]
+    },
+    {
+      "id": "image:10181373",
+      "title": "Aircraft Launch from USS Theodore Roosevelt in Support of Operation Epic Fury",
+      "description": "A U.S. Sailor directs the launch of an F/A-18F Super...",
+      "type": "image",
+      "branch": "Joint",
+      "unit_name": "U.S. Central Command Public Affairs",
+      "date_published": "Jan 02, 2027 01:23 UTC",
+      "timestamp": "2027-01-02T01:23:44+00:00",
+      "country": "Undisclosed Location",
+      "state": "",
+      "city": "",
+      "location_display": "Undisclosed Location",
+      "url": "https://www.dvidshub.net/image/10181373/aircraft-launch-uss-theodore-roosevelt-support-operation-epic-fury",
+      "thumbnail_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2701/10181373/122x92_q95.jpg",
+      "keywords": [
+        "Iran",
+        "CENTCOM"
+      ],
+      "credit": "NAVCENT Public Affairs",
+      "duration": "",
+      "aspect_ratio": "landscape",
+      "commands": [
+        "CENTCOM"
+      ],
+      "hours_old": 2.3852814933333337,
+      "is_deployment": false,
+      "views": 0,
+      "carriers": [
+        "USS Theodore Roosevelt (CVN 71)"
+      ]
+    },
     {
       "id": "news:582309",
       "title": "USS New Orleans Engineman Selected as Senior Sailor of the Year",
@@ -7506,7 +7929,7 @@
       "duration": "",
       "aspect_ratio": "",
       "commands": [],
-      "hours_old": 33.35969716722222,
+      "hours_old": 38.192052125,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -7541,7 +7964,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 49.430447163888886,
+      "hours_old": 54.26278149944445,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -7570,7 +7993,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 49.443780509166665,
+      "hours_old": 54.27611484055555,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -7599,7 +8022,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 49.44405829166667,
+      "hours_old": 54.27639262444445,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -7628,7 +8051,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 49.46211385083333,
+      "hours_old": 54.29444818638889,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -7664,7 +8087,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 49.942113853888884,
+      "hours_old": 54.77444819166667,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -7700,7 +8123,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 49.96405830250001,
+      "hours_old": 54.7963926425,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -7736,7 +8159,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 49.97794719444445,
+      "hours_old": 54.810281537222224,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -7772,7 +8195,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 49.97822497472222,
+      "hours_old": 54.810559319999996,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -7808,7 +8231,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 49.97850275472222,
+      "hours_old": 54.81083710277778,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -7842,7 +8265,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 50.092241095,
+      "hours_old": 54.92455986138889,
       "is_deployment": true,
       "views": 0,
       "carriers": [
@@ -7878,7 +8301,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 50.12890777222222,
+      "hours_old": 54.96122654194445,
       "is_deployment": true,
       "views": 0,
       "carriers": [
@@ -7914,7 +8337,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 50.1572411125,
+      "hours_old": 54.98955988555556,
       "is_deployment": true,
       "views": 0,
       "carriers": [
@@ -7943,7 +8366,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 81.09284147805555,
+      "hours_old": 85.92513709972224,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -7972,7 +8395,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 81.09311926583332,
+      "hours_old": 85.92541488361111,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8001,7 +8424,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 81.09311926999999,
+      "hours_old": 85.92541488916666,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8030,7 +8453,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 81.09311927361111,
+      "hours_old": 85.92541489472221,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8059,7 +8482,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 81.09311927611111,
+      "hours_old": 85.92541489944443,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8088,7 +8511,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 81.09311927833335,
+      "hours_old": 85.92541490388889,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8117,7 +8540,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 81.14711387166666,
+      "hours_old": 85.97944822416666,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8146,7 +8569,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 81.147113875,
+      "hours_old": 85.97944822944446,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8175,7 +8598,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 81.14711387833333,
+      "hours_old": 85.97944823472223,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8204,7 +8627,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 81.17544721472223,
+      "hours_old": 86.00778157277779,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8233,7 +8656,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 81.17544721777777,
+      "hours_old": 86.00778157750001,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8262,7 +8685,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 81.18850277555555,
+      "hours_old": 86.0208371375,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8291,7 +8714,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 81.18878055611111,
+      "hours_old": 86.02111492,
       "is_deployment": false,
       "views": 0,
       "carriers": [
@@ -8320,7 +8743,7 @@
       "commands": [
         "CENTCOM"
       ],
-      "hours_old": 81.18878055833333,
+      "hours_old": 86.02111492416667,
       "is_deployment": false,
       "views": 0,
       "carriers": [
